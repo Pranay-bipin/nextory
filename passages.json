@@ -1606,5 +1606,206 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The author says the phrase should be treated as one piece of evidence and not as a measurement, to be read with the record and the unresolved issues.<br><br>• <strong>Why Option A is Wrong:</strong> The author says the statements are partly information and partly signal, and does not say they should be ignored or that they are “always” strategic.<br><br>• <strong>Why Option C is Wrong:</strong> The passage says exports rose while talks stalled and that what a deal offers is certainty, not the possibility of trade.<br><br>• <strong>Why Option D is Wrong:</strong> The author distinguishes closeness in text from closeness in substance and says they need not move together.<br><br><strong>💡 Approach:</strong> Agree-with: the author’s concluding stance is balanced; reject absolutes and options that contradict the three-kinds-of-closeness argument."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-02",
+    "date": "2026-12-02",
+    "title": "Delay by Design: The EU AI Act’s Postponed Deadlines",
+    "genre": "Current Affairs / Technology & Regulation",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1002 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "prophylactic",
+          "type": "adjective",
+          "def": "Intended to prevent harm or disease in advance",
+          "ex": "The prophylactic rule aims to stop abuse before it starts."
+        },
+        {
+          "word": "forbearance",
+          "type": "noun",
+          "def": "Patient self-control; restraint in using a right or power",
+          "ex": "The regulator showed forbearance during the transition."
+        },
+        {
+          "word": "moratorium",
+          "type": "noun",
+          "def": "A temporary prohibition or pause on an activity",
+          "ex": "A moratorium on enforcement was announced."
+        },
+        {
+          "word": "codify",
+          "type": "verb",
+          "def": "To arrange laws or rules into a systematic code",
+          "ex": "The act seeks to codify standards for AI."
+        },
+        {
+          "word": "ancillary",
+          "type": "adjective",
+          "def": "Providing necessary support; of secondary importance",
+          "ex": "Ancillary guidance accompanied the rule."
+        },
+        {
+          "word": "proviso",
+          "type": "noun",
+          "def": "A condition attached to an agreement",
+          "ex": "The delay came with a proviso on registration."
+        },
+        {
+          "word": "latitude",
+          "type": "noun",
+          "def": "Scope for freedom of action or choice",
+          "ex": "Firms were given latitude on timing."
+        },
+        {
+          "word": "remit",
+          "type": "noun",
+          "def": "The area of responsibility of a person or body",
+          "ex": "Standards fall within the remit of technical bodies."
+        },
+        {
+          "word": "tenor",
+          "type": "noun",
+          "def": "The general character or drift of something",
+          "ex": "The tenor of the debate was cautious."
+        },
+        {
+          "word": "bespoke",
+          "type": "adjective",
+          "def": "Made to a particular specification",
+          "ex": "Bespoke guidance was issued for small firms."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "jump the gun",
+          "def": "To act too soon or before it is time",
+          "ex": "Some firms jumped the gun on compliance."
+        },
+        {
+          "idiom": "beat the clock",
+          "def": "To finish before a deadline",
+          "ex": "Providers rushed to beat the clock."
+        },
+        {
+          "idiom": "cross the Rubicon",
+          "def": "To take a decisive and irreversible step",
+          "ex": "The law crossed the Rubicon on AI regulation."
+        },
+        {
+          "idiom": "the ink is not yet dry",
+          "def": "Newly agreed and not yet finalised",
+          "ex": "The ink is not yet dry on the compromise."
+        },
+        {
+          "idiom": "a stopgap",
+          "def": "A temporary measure to fill a need",
+          "ex": "The delay was a stopgap."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "put off",
+          "def": "To postpone or delay",
+          "ex": "Regulators put off the rules."
+        },
+        {
+          "verb": "bring forward",
+          "def": "To move to an earlier time",
+          "ex": "The date could be brought forward."
+        },
+        {
+          "verb": "spell out",
+          "def": "To explain in explicit detail",
+          "ex": "The text spells out the duties."
+        },
+        {
+          "verb": "roll back",
+          "def": "To reverse or reduce something",
+          "ex": "Critics fear regulation will be rolled back."
+        },
+        {
+          "verb": "catch up with",
+          "def": "To reach the same level as another",
+          "ex": "Standards must catch up with technology."
+        }
+      ]
+    },
+    "passage": "On 2 December 2026, one of the deadlines in the European Union’s Artificial Intelligence Act falls due: providers of generative AI models that were already on the market before 2 August 2026 have until this date to apply watermarking or other measures that identify AI-generated content, according to the provisional political deal reported by the law firm Pinsent Masons. The date is itself the product of a delay. The Commission had proposed a later date, 2 February 2027, and the European Parliament’s own position had been 2 November 2026. It is one small illustration of what has been a larger story: the Union has spent the past year postponing, adjusting and simplifying the first comprehensive law on artificial intelligence before most of its heaviest obligations have begun to apply.\n\nThe principal change concerns “high-risk” systems, the category that covers uses such as biometrics, critical infrastructure, education, employment, law enforcement and border management. Under the original schedule, the rules for these systems were due to apply from 2 August 2026. The Commission proposed in November 2025, as part of a “digital omnibus” of simplifying measures, to postpone them. The European Parliament adopted its position on 26 March 2026 by 569 votes to 45, with 23 abstentions, and negotiators for Parliament and Council reached a provisional agreement on 7 May. Under the agreement, stand-alone high-risk systems would be covered from 2 December 2027 and high-risk AI embedded in regulated products, such as medical devices, from 2 August 2028. Reports indicate that the Council has since approved the reforms. The stated reason is that the standards, guidance and tools that companies need in order to comply were not ready.\n\nThere is a revealing difference between the Commission’s proposal and the deal that was reached. The Commission had proposed the new dates as backstops: the rules would apply earlier if and when the supporting standards were ready, and no later than the stated dates. The legislators instead chose fixed dates, in the interest, they said, of clarity and predictability. These are two different philosophies of delay. A readiness trigger ties the legal obligation to the condition that justifies the delay, so that the law bites as soon as the practical obstacle is removed. A fixed date offers certainty, since everyone knows when the clock will stop, but it severs the link between the obligation and its reason. If the standards are ready early, companies need not comply until the date; if they are late, the date may arrive before the means of compliance do.\n\nEach approach also creates incentives, and the incentives point in different directions. A trigger tied to readiness gives affected firms a reason to influence what counts as ready, and the body that decides readiness acquires considerable power. Dr Nils Rauer of Pinsent Masons made a version of this point about the Commission’s role when the backstop design was in play: he called the deal a pragmatic step toward legal certainty and a more realistic timeline, but warned that it strengthens the Commission’s role in determining when the regime becomes operational, leaving companies reliant on secondary measures that are not yet finalised. A fixed date, for its part, rewards the firm that waits. If obligations are certain to start on a given day and no earlier, there is little reason to invest in compliance before it, and compliance work may then be compressed into the final months, when consultants and auditors are scarce.\n\nThe same package also shows that delay and tightening can coexist. Providers will have to register high-risk systems in the EU database even if they believe they are exempt from the high-risk category, a measure that makes self-assessment visible to regulators. Exemptions that had been available to small firms are extended to “small mid-cap” companies, overlapping requirements for AI embedded in already-regulated products are removed, and Parliament’s position added a new ban on AI systems that generate sexually explicit images of identifiable real people without their consent, except where effective safeguards prevent it. Critics have taken a sharper view of the whole exercise. A headline on the Tech Policy Press website claims that the delays let high-risk systems dodge oversight, while supporters of the postponement say that rules that cannot be complied with are no protection at all. Both are, in a sense, right about different things: the first about the period during which no rules apply, the second about the quality of the rules that eventually do.\n\nWhat, then, should be made of the delay? One test is to ask what the delay buys. If the extra time is used to produce the standards and guidance whose absence justified the postponement, then it is a way of making the law workable, and it may increase compliance in the end. If it is used mainly to lobby for further relief, it will have become a way of avoiding the law. The difference cannot be seen in the legislation itself; it will be visible only in what happens between now and December 2027. A second test is to ask who bears the risk during the interval. When a rule is postponed, the people it was meant to protect, those subject to automated decisions in hiring, policing or border control, carry the risk of the unregulated period, while the firms it was meant to constrain enjoy the benefit.\n\nNone of this makes postponement indefensible. Regulators in many fields have found that a rule issued before its supporting machinery is ready can be worse than no rule, because it breeds uncertainty and inconsistent enforcement. The question is therefore not whether to delay but how: with fixed dates or triggers, with accompanying safeguards or without them, and with a clear account of what the delay is for, since a delay with no stated purpose is difficult to distinguish from an exemption. Readers who encounter the next deadline, whether a watermarking date or a compliance date, would do well to ask not only when it falls but what has changed since it was first set.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best expresses the central argument of the passage?",
+        "options": [
+          "A) The EU’s postponement of AI rules is a pragmatic and entirely welcome step, because rules that cannot yet be complied with offer no protection and any delay should therefore be supported.",
+          "B) The EU has abandoned regulation of artificial intelligence, since postponing the rules shows that the Union lacks the will to impose obligations on powerful technology firms at all.",
+          "C) How a delay is designed, with fixed dates or readiness triggers and with what safeguards, matters as much as whether to delay, and its worth depends on what the time is used for.",
+          "D) Fixed deadlines are always better than readiness triggers, because predictability is the only quality that a regulatory timetable needs in order to function properly."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The passage compares a trigger-based and a fixed-date design, notes incentives on each side, shows that delay coexists with tightening, and ends by saying the question is how to delay and what the delay is for. The third option states this.<br><br>• <strong>Why Option A is Wrong:</strong> The author calls postponement “not indefensible” but also raises the risk borne by the people the rules were meant to protect; “entirely welcome” and “any delay” are unsupported absolutes.<br><br>• <strong>Why Option B is Wrong:</strong> The package includes new registration duties and a new ban, which contradicts the claim that regulation has been abandoned.<br><br>• <strong>Why Option D is Wrong:</strong> The author describes disadvantages of fixed dates (they reward waiting and sever the link with readiness); “always” and “only” are contradicted.<br><br><strong>💡 Approach:</strong> Central-argument questions: choose the claim that the whole passage supports and that keeps both sides of the trade-off. Absolutes are the usual trap."
+      },
+      {
+        "id": "q2",
+        "question": "Which of the following can be inferred from the passage?",
+        "options": [
+          "A) The European Parliament’s position was that the watermarking deadline should fall on 2 February 2027, the later date proposed by the Commission.",
+          "B) All obligations in the AI Act have been postponed until the end of 2027, so that no obligation applies to any AI system in the interim.",
+          "C) Under the fixed-date design, a firm could comply later than it otherwise might if the supporting standards happen to be ready early.",
+          "D) The Commission opposed any postponement of the high-risk rules and proposed fixed dates in order to prevent the legislators from delaying them."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The passage says that under fixed dates, if the standards are ready early, companies need not comply until the date. So a firm could comply later than it otherwise might.<br><br>• <strong>Why Option A is Wrong:</strong> The Commission proposed 2 February 2027; Parliament’s position was 2 November 2026, so the option reverses the facts.<br><br>• <strong>Why Option B is Wrong:</strong> The passage notes that some obligations have already taken effect and that other changes (registration, a ban) were added; “all” is unsupported.<br><br>• <strong>Why Option D is Wrong:</strong> The Commission itself proposed the postponement, as backstops; it did not oppose delay.<br><br><strong>💡 Approach:</strong> Inference: restate the passage’s logic for the design in question; avoid options that reverse stated facts."
+      },
+      {
+        "id": "q3",
+        "question": "The author contrasts the Commission’s “backstop” proposal with the legislators’ fixed dates in order to:",
+        "options": [
+          "A) show that the two designs link duties to their justification differently and create different incentives",
+          "B) argue that the legislators acted improperly in rejecting the Commission’s proposal on matters that fall within its competence",
+          "C) prove that readiness triggers have been tried in other fields and have always produced faster compliance by firms",
+          "D) suggest that the European Parliament would have preferred to see the high-risk rules applied on their original date"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The passage describes “two different philosophies of delay”, one tying the obligation to the condition that justifies the delay and the other offering certainty, then analyses the incentives of each.<br><br>• <strong>Why Option B is Wrong:</strong> No impropriety is alleged; the author calls both designs defensible in different respects.<br><br>• <strong>Why Option C is Wrong:</strong> No evidence from other fields is cited, and “always” is unsupported.<br><br>• <strong>Why Option D is Wrong:</strong> Parliament’s adopted position itself postponed the rules; the passage does not say it wanted the original date.<br><br><strong>💡 Approach:</strong> Function questions: see what the author does with the contrast in the following sentences. Here it sets up an analysis of incentives."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the author’s suggestion that fixed dates reward the firm that waits?",
+        "options": [
+          "A) Several large providers have publicly stated that they will begin their compliance work well before the dates in the legislation, in order to reassure customers.",
+          "B) Firms that are slow to comply with other EU regulations have in the past been fined heavily, and compliance specialists are often in short supply in the months before deadlines.",
+          "C) Under the fixed-date design, firms that comply early are given a visible certificate that they can use in marketing and in competing for public contracts.",
+          "D) The standards bodies responsible for AI technical standards have said that they expect to publish their work later than they had planned."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The suggestion is that, with certain start dates, firms have little reason to invest early. If early compliance earns a visible certificate that brings commercial advantage, firms have a reason to comply early, which weakens the suggestion.<br><br>• <strong>Why Option A is Wrong:</strong> A few providers’ intentions do not show that early compliance is rewarded generally; the statement concerns what some firms will choose, and the author’s point is about incentives.<br><br>• <strong>Why Option B is Wrong:</strong> This describes the costs of delay (compression of work in the final months), which supports the author’s observation.<br><br>• <strong>Why Option D is Wrong:</strong> Late publication of standards concerns the readiness problem, not the incentive to wait.<br><br><strong>💡 Approach:</strong> Weaken: find the premise (no payoff from early compliance) and select the evidence that supplies a payoff."
+      },
+      {
+        "id": "q5",
+        "question": "Which of the following most closely parallels the difference between a readiness trigger and a fixed date?",
+        "options": [
+          "A) A teacher announces an exam date and lets pupils choose the topics to be tested on the day, so that the pupils can prepare for the paper in their own way.",
+          "B) A builder promises to hand over a house on a fixed date, whatever its state, whereas another will do so when the inspector declares it safe to live in.",
+          "C) A shop sets a price for an item and lowers it on the final day of the sale, whatever the number of items which remain in stock.",
+          "D) A traveller books a ticket for a fixed date and then cancels it when the weather forecast shows rain for the day of departure."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> A fixed handover date gives certainty but severs the obligation from the condition (safety) that justifies waiting; a handover on inspection links the two, as readiness triggers do.<br><br>• <strong>Why Option A is Wrong:</strong> This concerns the choice of topics, not the timing of an obligation.<br><br>• <strong>Why Option C is Wrong:</strong> This concerns pricing and does not involve a link between a condition and a deadline.<br><br>• <strong>Why Option D is Wrong:</strong> A traveller’s cancellation concerns a personal choice, not a design of obligation.<br><br><strong>💡 Approach:</strong> Parallel: abstract the skeleton (date-certain versus condition-triggered) and choose the match."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) A delay in applying a rule can be justified, but its worth depends on what is done with the extra time and on who bears the risk meanwhile.",
+          "B) A rule that cannot be complied with at once should never be issued, because uncertainty is always worse than the absence of any rule.",
+          "C) Postponing the rules is merely a device for avoiding them, since firms always use extra time to seek further relief from regulators.",
+          "D) The people affected by automated decisions bear no risk during a postponement, since firms remain subject to existing laws on discrimination."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The final paragraphs say that postponement is not indefensible, that the test is what the delay buys and who bears the risk in the interval.<br><br>• <strong>Why Option B is Wrong:</strong> The author says rules issued before supporting machinery is ready can be worse than none, but not “never” or “always”.<br><br>• <strong>Why Option C is Wrong:</strong> The author considers it possible that the time will be used to produce standards; “merely” and “always” are contradicted.<br><br>• <strong>Why Option D is Wrong:</strong> The author says the people it was meant to protect carry the risk of the unregulated period.<br><br><strong>💡 Approach:</strong> Agree-with: use the author’s concluding tests; reject absolutes."
+      }
+    ]
   }
 ]
