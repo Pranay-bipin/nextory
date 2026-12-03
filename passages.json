@@ -1807,5 +1807,407 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The final paragraphs say that postponement is not indefensible, that the test is what the delay buys and who bears the risk in the interval.<br><br>• <strong>Why Option B is Wrong:</strong> The author says rules issued before supporting machinery is ready can be worse than none, but not “never” or “always”.<br><br>• <strong>Why Option C is Wrong:</strong> The author considers it possible that the time will be used to produce standards; “merely” and “always” are contradicted.<br><br>• <strong>Why Option D is Wrong:</strong> The author says the people it was meant to protect carry the risk of the unregulated period.<br><br><strong>💡 Approach:</strong> Agree-with: use the author’s concluding tests; reject absolutes."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-03",
+    "date": "2026-12-03",
+    "title": "Is Zero a Contraction? Reading Japan’s Third-Quarter GDP",
+    "genre": "Current Affairs / Economics & Data Reasoning",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1002 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "torpor",
+          "type": "noun",
+          "def": "A state of sluggish inactivity",
+          "ex": "The economy seemed in a torpor after the boom."
+        },
+        {
+          "word": "lassitude",
+          "type": "noun",
+          "def": "A state of physical or mental weariness",
+          "ex": "A general lassitude marked consumer spending."
+        },
+        {
+          "word": "languid",
+          "type": "adjective",
+          "def": "Slow and relaxed; lacking vigour",
+          "ex": "Growth remained languid through the year."
+        },
+        {
+          "word": "enervate",
+          "type": "verb",
+          "def": "To drain of energy or vitality",
+          "ex": "Inflation can enervate household budgets."
+        },
+        {
+          "word": "stasis",
+          "type": "noun",
+          "def": "A state of inactivity in which nothing changes",
+          "ex": "The figures suggested stasis, not decline."
+        },
+        {
+          "word": "atrophy",
+          "type": "verb",
+          "def": "To waste away through lack of use",
+          "ex": "Skills atrophy in a long slump."
+        },
+        {
+          "word": "abate",
+          "type": "verb",
+          "def": "To become less intense or widespread",
+          "ex": "Price pressures have not yet abated."
+        },
+        {
+          "word": "ebb",
+          "type": "verb",
+          "def": "To flow away; to decline gradually",
+          "ex": "Confidence began to ebb in the autumn."
+        },
+        {
+          "word": "subside",
+          "type": "verb",
+          "def": "To become less intense or severe",
+          "ex": "The typhoon effects will subside."
+        },
+        {
+          "word": "dwindle",
+          "type": "verb",
+          "def": "To diminish gradually in size or amount",
+          "ex": "Savings dwindled as prices rose."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "between a rock and a hard place",
+          "def": "Facing two equally unpleasant choices",
+          "ex": "The bank is between a rock and a hard place."
+        },
+        {
+          "idiom": "tighten one’s belt",
+          "def": "To reduce spending",
+          "ex": "Households tightened their belts."
+        },
+        {
+          "idiom": "tread water",
+          "def": "To make no progress while avoiding going backward",
+          "ex": "The economy is treading water."
+        },
+        {
+          "idiom": "run out of steam",
+          "def": "To lose energy or momentum",
+          "ex": "The recovery ran out of steam."
+        },
+        {
+          "idiom": "a rough patch",
+          "def": "A difficult period",
+          "ex": "Japan hit a rough patch in the third quarter."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "hold steady",
+          "def": "To stay at the same level",
+          "ex": "Investment held steady."
+        },
+        {
+          "verb": "weigh on",
+          "def": "To be a burden on something",
+          "ex": "Prices weigh on consumption."
+        },
+        {
+          "verb": "eat into",
+          "def": "To gradually use up or reduce something",
+          "ex": "Inflation eats into savings."
+        },
+        {
+          "verb": "cool off",
+          "def": "To become less intense or active",
+          "ex": "Demand cooled off after the boost."
+        },
+        {
+          "verb": "tip into",
+          "def": "To move into a worse state",
+          "ex": "The economy could tip into recession."
+        }
+      ]
+    },
+    "passage": "On 16 November, Japan’s Cabinet Office reported that the country’s economy shrank by 0.1 per cent, at an annualised rate, in the July–September quarter. Economists polled by Reuters had expected growth of 0.3 per cent. In plain quarter-on-quarter terms the change was almost nothing, a fall of about 0.02 per cent in one report and a flat reading in another, after a strong second quarter that has since been revised upward. It was nonetheless the first contraction in four quarters, and the headlines said so. “Japan’s economy shrinks as inflation bites”, ran one of them. Whether that is the right description of a quarter in which output was virtually unchanged is the question this passage examines.\n\nBegin with the size of the number. A contraction of 0.1 per cent, annualised, is the sort of change that later revisions routinely overturn, since the first estimate rests on incomplete data and is replaced by fuller ones. Annualisation, moreover, magnifies: it restates a quarterly change as if the same pace continued for four quarters, so that a tiny movement over three months becomes a slightly larger number for a year. The sign is what produces the headline, but the sign is the least robust part of a figure this close to zero. A reading of minus 0.1 and a reading of plus 0.1 describe the same economy, and it would be a mistake to treat the first as a downturn and the second as a recovery. One of the economists quoted in the reports, Kento Minami of Daiwa Securities, said that although growth was indeed negative this time, there was “no need to be overly pessimistic about the result”.\n\nThe more informative part of the release is the composition. Private consumption, which accounts for more than half of output, fell by 0.3 per cent, a little worse than the 0.2 per cent decline expected. Business investment rose by 1.6 per cent, on the back, according to the report, of spending on labour-saving technology and artificial-intelligence projects. Domestic demand as a whole added about 0.6 percentage points to growth, but net external demand subtracted about 0.6 points, more than the 0.4-point drag that forecasters had expected, as exports fell and imports rose. The two contributions almost exactly cancel, and that cancellation is the real story of the quarter. Inside a headline of zero lay a rise at home and a fall abroad, each of which can be traced to a different cause.\n\nThe fall in consumption deserves most attention, because it is the part that bears on households. The reports cite persistent price pressures, heavy rain and typhoons, and weaker demand for motor vehicles and air conditioners after a tax and regulatory boost to sales in the previous quarter. These are quite different kinds of cause. Price pressure is a continuing squeeze on purchasing power; the weather is a temporary disturbance; and the payback after a boost is a statistical echo of an earlier quarter’s strength. Masato Koike of the Sompo Institute Plus said that higher prices linked to Middle East tensions will continue to squeeze household spending power. A forecaster who believes that the squeeze is persistent will read the weak consumption figure as a sign of a trend; one who believes that it was mostly weather and payback will read it as noise. The data alone do not decide between them.\n\nThe imports in the external-demand figure tell a related story. According to the report, imports rose as energy purchases recovered after Japan diversified its sources following disruptions in the Middle East. In national accounts, imports are subtracted from growth, and so a country that is paying for more energy appears to grow more slowly, even though the extra energy may be sustaining activity elsewhere in the economy. That does not make the arithmetic misleading, only incomplete: it records the cost of the energy without recording its use. A reader who looks only at the net figure may conclude that trade is weakening when trade is, in part, supplying inputs for production that will appear in later quarters.\n\nThe central bank faces an awkward combination. The Bank of Japan, according to the reports, raised its policy rate in June and September, left it at 1.25 per cent in October, and is widely expected by analysts to raise it again as soon as December. The reason is inflation, driven by energy costs and by the weak yen, which raises import prices. The contraction in output makes the case for a further increase look harder to make, since higher rates tend to restrain spending. Yet the logic of the central bank is not the same as the logic of the headline. A bank that is worried about prices will weigh a flat quarter against inflation that has been above its target for a long time, and may judge that a small and uncertain fall in output is a smaller risk than allowing the expectation of continuing price rises to take hold. Others will say that tightening into weak consumption risks deepening the squeeze that the data show.\n\nOutside the quarter, the picture is neither bleak nor bright. A survey of 37 economists by the Japan Centre for Economic Research projects growth of about 0.9 per cent in the fiscal year 2026 and 1.0 per cent in 2027, which is modest. The International Monetary Fund projects that Japan will fall to sixth place among the world’s economies in nominal dollar terms in 2027, overtaken by India and Britain, a comparison that depends on the exchange rate as much as on the real economy. For a reader trying to judge the quarter, the lesson is to ask three questions of any such headline: how large is the number compared with the usual size of revisions; what are the components, and do they offset each other; and which of the causes are lasting and which are passing. A “contraction” that survives all three is a downturn; one that does not is more likely a moment in a slow-moving story.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best expresses the central argument of the passage?",
+        "options": [
+          "A) The Japanese economy has entered a recession because output fell in the latest quarter, and the Bank of Japan must therefore cancel its planned increases in interest rates.",
+          "B) A contraction headline on a figure this near zero says little; check revisions, offsetting components and lasting causes.",
+          "C) Japan’s economy is growing strongly because business investment is rising quickly, and the fall in consumption in the quarter is of no importance at all for the outlook.",
+          "D) Economic statistics are unreliable in every case, so that no conclusion about the direction of an economy can ever be drawn from a single quarter’s figures, however carefully they are read."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The passage shows that a −0.1% reading is within the scope of revision, that investment and exports offset each other, and that causes of weak consumption differ in permanence, and recommends three questions. The second option captures this.<br><br>• <strong>Why Option A is Wrong:</strong> The author says that treating minus 0.1 as a downturn would be a mistake and does not call for cancelling rate increases.<br><br>• <strong>Why Option C is Wrong:</strong> The author says consumption deserves most attention; “of no importance” contradicts this.<br><br>• <strong>Why Option D is Wrong:</strong> The author says the data are informative if read carefully; “unreliable in every case” and “can never” are extreme.<br><br><strong>💡 Approach:</strong> Central-argument: pick the thesis that keeps the author’s nuance. Verdicts of recession or irrelevance are traps."
+      },
+      {
+        "id": "q2",
+        "question": "Which of the following can be inferred from the figures in the passage?",
+        "options": [
+          "A) Domestic demand added about 0.6 points while net external demand subtracted about 0.6, so they roughly offset.",
+          "B) Private consumption, which makes up less than half of output, fell by 0.3 per cent and was the only component that declined in the quarter.",
+          "C) Business investment fell by 1.6 per cent as firms cut back spending on labour-saving technology and artificial-intelligence projects.",
+          "D) The Bank of Japan raised its policy rate in October to 1.25 per cent and has stated that it will raise it again in December."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The passage reports +0.6 from domestic demand and −0.6 from net external demand; they “almost exactly cancel”.<br><br>• <strong>Why Option B is Wrong:</strong> Consumption accounts for more than half of output, and exports also fell, so it was not the only decline.<br><br>• <strong>Why Option C is Wrong:</strong> Business investment rose by 1.6 per cent.<br><br>• <strong>Why Option D is Wrong:</strong> The Bank raised rates in June and September and left them at 1.25 per cent in October; a December increase is an analysts’ expectation, not a statement by the bank.<br><br><strong>💡 Approach:</strong> Inference: match each figure and direction; distractors reverse a direction or turn an expectation into a commitment."
+      },
+      {
+        "id": "q3",
+        "question": "The author discusses the Bank of Japan in the sixth paragraph chiefly to:",
+        "options": [
+          "A) show that a central bank’s reasoning can differ from the logic of a headline, because it weighs a flat quarter against persistent inflation",
+          "B) criticise the bank for planning to raise interest rates when the economy has just recorded a contraction in output",
+          "C) argue that the bank’s interest-rate decisions are the main cause of the decline in consumption in the quarter",
+          "D) predict that the bank will certainly decide to raise its policy rate to 1.5 per cent at its meeting in December"
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The paragraph says the logic of the central bank is not the same as the logic of the headline and sets out the bank’s likely weighing of inflation against a small fall in output, along with the opposing worry.<br><br>• <strong>Why Option A is Wrong:</strong> The author presents both views and criticises neither.<br><br>• <strong>Why Option B is Wrong:</strong> The consumption decline is attributed to prices, weather and payback; the bank’s decisions are not blamed.<br><br>• <strong>Why Option D is Wrong:</strong> The passage states that analysts expect a rise “as soon as December”; it makes no certain prediction.<br><br><strong>💡 Approach:</strong> Function: look at what the paragraph does with the information; here it contrasts two logics."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the claim that the fall in consumption may be largely noise rather than trend?",
+        "options": [
+          "A) Consumer spending has fallen for four straight quarters, and households expect prices to outrun incomes.",
+          "B) Heavy rain and typhoons in the quarter were more severe than in the same quarter of earlier years and kept many shoppers at home, which cut sales.",
+          "C) Sales of motor vehicles and air conditioners had been unusually strong in the previous quarter owing to a tax and regulatory boost to demand.",
+          "D) Economists polled by Reuters had expected consumption to fall by a little less than it did, as was reported in the official release."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> If consumption has fallen for several quarters and households expect incomes to lag prices, the weakness reflects a persistent squeeze, not noise. This undermines the “noise” reading.<br><br>• <strong>Why Option B is Wrong:</strong> Severe weather supports the noise reading.<br><br>• <strong>Why Option C is Wrong:</strong> A strong previous quarter supports the payback explanation, which is the noise reading.<br><br>• <strong>Why Option D is Wrong:</strong> Slight forecasting error does not bear on whether the cause is lasting.<br><br><strong>💡 Approach:</strong> Weaken: the claim is that the cause is temporary; show that it is persistent."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s warning about reading the net trade figure is most closely paralleled by which of the following?",
+        "options": [
+          "A) A firm’s profit looks lower after heavy spending on machinery that will raise output later.",
+          "B) A student’s grade falls after she moves to a harder course, and the teacher concludes that she has stopped studying altogether this term.",
+          "C) A shop’s sales rise because it opened a second branch, and the owner credits the increase wholly to a new advertising campaign this year.",
+          "D) A runner’s time improves after a change of shoes, so the coach concludes that the shoes are the reason for the improvement."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> Imports are recorded as a subtraction although they supply inputs that raise later output; the cost is counted but not the use. The machinery spending is similar: a cost now, benefits later.<br><br>• <strong>Why Option B is Wrong:</strong> This is an over-reading of a fall, a different error.<br><br>• <strong>Why Option C is Wrong:</strong> This is misattribution of cause, not recording a cost without its use.<br><br>• <strong>Why Option D is Wrong:</strong> This is attribution to a single factor, not the issue of a cost recorded without its benefit.<br><br><strong>💡 Approach:</strong> Parallel: abstract the skeleton (a cost counted now, the benefit appears later)."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) The sign of a growth figure is the most reliable part of it, because a negative result always means that the economy has genuinely weakened.",
+          "B) A small negative figure is best read via revisions, offsetting parts and how lasting the causes are.",
+          "C) The Bank of Japan should wait for several quarters of falling output before it considers any change in interest rates at all.",
+          "D) Imports of energy are a sign of national weakness, since a country that imports more energy is necessarily becoming poorer."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The final paragraph recommends three questions: size relative to revisions, offsetting components, and lasting versus passing causes.<br><br>• <strong>Why Option A is Wrong:</strong> The author calls the sign the least robust part of a figure near zero.<br><br>• <strong>Why Option C is Wrong:</strong> The author does not prescribe policy for the bank and presents both sides.<br><br>• <strong>Why Option D is Wrong:</strong> The author says that the import cost may be supplying production inputs, not signalling weakness.<br><br><strong>💡 Approach:</strong> Agree-with: the closing paragraph states the method; options with absolutes are traps."
+      }
+    ]
+  },
+  {
+    "id": "rc-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Who Is a Forest Dweller? Residence, Cultivation and the Court",
+    "genre": "Current Affairs / Law & Society",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1029 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "adjudicate",
+          "type": "verb",
+          "def": "To make a formal judgment on a disputed matter",
+          "ex": "The committee will adjudicate the claims."
+        },
+        {
+          "word": "usufruct",
+          "type": "noun",
+          "def": "The right to use and enjoy another’s property without damaging it",
+          "ex": "Their usufruct over the forest was never recorded."
+        },
+        {
+          "word": "sedentary",
+          "type": "adjective",
+          "def": "Settled in one place; not migratory",
+          "ex": "Sedentary farming replaced the earlier way of life."
+        },
+        {
+          "word": "itinerant",
+          "type": "adjective",
+          "def": "Travelling from place to place",
+          "ex": "Itinerant herders left no records of residence."
+        },
+        {
+          "word": "statutory",
+          "type": "adjective",
+          "def": "Required or created by law",
+          "ex": "Statutory rights need a recognised process."
+        },
+        {
+          "word": "forfeit",
+          "type": "verb",
+          "def": "To lose a right as a penalty or by failure to act",
+          "ex": "Claimants may forfeit a right through delay."
+        },
+        {
+          "word": "indefeasible",
+          "type": "adjective",
+          "def": "Not capable of being annulled or made void",
+          "ex": "He asserted an indefeasible title to the land."
+        },
+        {
+          "word": "remedial",
+          "type": "adjective",
+          "def": "Intended to correct a fault or wrong",
+          "ex": "A remedial law serves those wronged."
+        },
+        {
+          "word": "litigant",
+          "type": "noun",
+          "def": "A person involved in a lawsuit",
+          "ex": "The litigant lost her appeal."
+        },
+        {
+          "word": "tenure",
+          "type": "noun",
+          "def": "The right or condition of holding land or office",
+          "ex": "Secure tenure encourages long-term care of land."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "the letter of the law",
+          "def": "The strict literal wording of a law",
+          "ex": "The Court looked past the letter of the law."
+        },
+        {
+          "idiom": "red tape",
+          "def": "Excessive official procedure",
+          "ex": "Red tape delayed every claim."
+        },
+        {
+          "idiom": "fall through the cracks",
+          "def": "To be overlooked by a system",
+          "ex": "Mobile communities fell through the cracks."
+        },
+        {
+          "idiom": "draw the line",
+          "def": "To set a limit",
+          "ex": "The Court drew the line at mere cultivation."
+        },
+        {
+          "idiom": "leave no stone unturned",
+          "def": "To try every possible means",
+          "ex": "Officials must leave no stone unturned in verifying claims."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "lay down",
+          "def": "To establish a rule or principle formally",
+          "ex": "The Court laid down a test."
+        },
+        {
+          "verb": "bear on",
+          "def": "To be relevant to",
+          "ex": "Residence bears on eligibility."
+        },
+        {
+          "verb": "weed out",
+          "def": "To remove what is unwanted",
+          "ex": "The test weeds out false claims."
+        },
+        {
+          "verb": "sort out",
+          "def": "To resolve",
+          "ex": "The committee must sort out the backlog."
+        },
+        {
+          "verb": "turn down",
+          "def": "To reject",
+          "ex": "The claim was turned down."
+        }
+      ]
+    },
+    "passage": "In a judgment delivered on 6 November 2026 in A. John Kennedy v. State of Tamil Nadu, a Bench of Justices Vikram Nath and Sandeep Mehta of the Supreme Court of India held that mere cultivation of land within a forest, without residence in the forest, does not confer the status of a Forest Dwelling Scheduled Tribe or of an Other Traditional Forest Dweller under the Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006. The report of the case that this passage draws on is a weekly summary from a legal-news service, and no second account was available; the details below should be read with that caution. The case is useful for a reader because it turns on a question that statutes of this kind often raise: is a right to be earned by what a person does on land, or by who the person is and how he lives?\n\nThe facts, as summarised, concern a claimant who had planted a commercial crop, silk cotton, on forest land. The Court is reported to have said that the planting of such a crop was, on its face, not a right recognised by the Act. The two provisions at the centre of the decision define the classes of person who may claim. Under the definitions in Sections 2(c) and 2(o), a forest dweller must reside in the forest and depend on it for a livelihood. The Court’s reasoning, as reported, is that cultivation is one of the activities through which such people live, but that it cannot stand alone as the test. A person may farm a forest plot while living in a town, and on the Court’s reading that person does not become a forest dweller merely by farming.\n\nIt is worth setting out why the Court’s reading is natural. The Act is a remedial statute, and the purpose it is usually said to serve is to correct what its preamble describes as a historical injustice done to communities whose rights over forest land were never recorded when the State consolidated forests in the colonial and early post-colonial periods. A remedy aimed at a particular injustice is naturally limited to the people who suffered it. If any person who cultivated forest land could claim a right, the class of beneficiaries would expand to include people whose relationship with the forest is commercial and recent, and the protection intended for communities that have lived in and from the forest would be diluted. On this view, residence is not a technicality but the feature that connects the claimant to the injustice the law was passed to repair.\n\nThere is a respectable argument on the other side, which a careful reader should state fairly even if the Court did not adopt it. Residence can be hard to prove for communities that are mobile, that move seasonally between settlements, or that were displaced from forest villages and now live at the edge of the forest. A strict residence test could exclude such people for the very reason that their rights were disturbed in the first place. A test based on activity, on the other hand, is easier to verify on the ground, since cultivation leaves visible marks, whereas residence must be shown by records that many forest communities never had. One may therefore say that each test errs in a different direction: the activity test risks admitting those who do not belong, and the residence test risks excluding those who do. It does not follow that the Court was wrong, only that its choice has a cost, and that the cost falls on the claimants least able to produce documents.\n\nThe distinction between a right and a recognised right matters here as well. The Act does not create rights from nothing; it provides a procedure through which existing claims are verified by Gram Sabhas, the village assemblies, and then passed to higher committees. A claim that is not recognised is not thereby shown to be false, but it has not passed through the process, and a court asked to enforce it has little to enforce. The Court appears to have taken this view of the planting claim, treating it as a claim to benefit from a crop and not as one that arises from the traditional use of the forest. That is a narrower holding than a general statement about every cultivator, and it should be read as such, since the summary gives the commercial character of the crop some weight alongside the lack of residence.\n\nThe second part of the order concerns the machinery, and it is the part that shows the Court’s awareness of delay. According to the summary, the Court directed that a Special Committee be headed by a former Chief Justice of India, B. R. Gavai, and held that the State was primarily responsible for delays in the process. It gave the State thirty days to constitute the Gram Sabhas that remained to be constituted, and five months after that to conclude adjudication of the claims. A direction with such deadlines concedes something to the critics of the strict test: if recognition is to depend on proof of residence and dependence, the process that gathers and weighs that proof must work. A narrow test applied through a slow process produces, in effect, a wider exclusion than the test itself intends.\n\nThe case therefore carries two lessons that are independent of one another. The first is about the interpretation of a remedial statute: the beneficiaries are to be identified by the injustice the law addresses, and a surface activity that can be performed by anyone is a poor guide to it. The second is about the relationship between a legal standard and the machinery that applies it: a standard cannot be judged by its wording alone, since a fair rule applied slowly or without records can work unfairly. A reader who keeps both lessons in view will resist the temptation to describe the decision as either a victory for forest communities or a defeat for them. It is a rule about who may claim, joined to an instruction about how quickly the claims must be heard.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best captures the central point of the passage?",
+        "options": [
+          "A) The Supreme Court has decided that cultivators of forest land have no rights under the Act, and the decision is a defeat for all forest communities.",
+          "B) The Court tied status to residence and dependence, not mere cultivation; the passage weighs that test’s cost and the deadlines.",
+          "C) The Court held that commercial crops can never be grown in forests, because such crops are inconsistent with the purposes of the Act in every circumstance.",
+          "D) Residence tests are always better than tests based on activity, since activity can be faked while where a person lives can be verified easily by officials."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The passage reports the residence-and-dependence test, sets out both sides, and treats the deadlines as part of the decision. The second option covers these.<br><br>• <strong>Why Option A is Wrong:</strong> The author warns against describing the decision as a victory or a defeat, and the holding concerns cultivation without residence, not all cultivators.<br><br>• <strong>Why Option C is Wrong:</strong> The Court held that planting a commercial crop was prima facie not a recognised right, which is narrower than a ban on such crops.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says activity is easier to verify and residence is harder to prove; “always better” reverses this.<br><br><strong>💡 Approach:</strong> Central point: keep the passage’s balance. Absolutes (“no rights”, “never”, “always”) are traps."
+      },
+      {
+        "id": "q2",
+        "question": "Which of the following does the passage NOT attribute to the Supreme Court’s order, as reported in the summary?",
+        "options": [
+          "A) A direction that the State should constitute the remaining Gram Sabhas within thirty days and then conclude adjudication within five months.",
+          "B) A finding that the State was primarily responsible for the delays in the process of recognising claims under the Act.",
+          "C) A statement that cultivation of a commercial crop in the forest was prima facie not a right recognised by the Act.",
+          "D) A ruling that the preamble of the Act is invalid because it describes a historical injustice that never really occurred."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> Nothing in the passage suggests that the Court questioned the preamble. The preamble is cited by the author in explaining why the reading is natural.<br><br>• <strong>Why Option A is Wrong:</strong> This is reported as the direction on timelines.<br><br>• <strong>Why Option B is Wrong:</strong> This is reported as the Court’s finding on responsibility for delay.<br><br>• <strong>Why Option C is Wrong:</strong> This is reported as the Court’s view of the planting claim.<br><br><strong>💡 Approach:</strong> EXCEPT: three options are reported; find the one that is invented."
+      },
+      {
+        "id": "q3",
+        "question": "The author discusses Sections 2(c) and 2(o) in the second paragraph mainly in order to:",
+        "options": [
+          "A) show that the definitions require living in and depending on the forest, so farming alone fails",
+          "B) argue that the provisions of the Act should be repealed because they are too narrow to protect forest communities",
+          "C) prove that the claimant in the case had in fact lived in the forest for several generations before planting the crop",
+          "D) suggest that the Court has ignored the text of the Act and has relied only on general ideas about fairness"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The paragraph says the definitions require residence and dependence, and that cultivation cannot stand alone as the test.<br><br>• <strong>Why Option B is Wrong:</strong> The author does not call for repeal.<br><br>• <strong>Why Option C is Wrong:</strong> The passage mentions no finding about the claimant’s ancestry, and the Court held that mere cultivation without residence was insufficient.<br><br>• <strong>Why Option D is Wrong:</strong> The Court is reported to have relied on the definitions in the Act.<br><br><strong>💡 Approach:</strong> Function: ask what the paragraph proves; here it ties the test to the text."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most strengthen the author’s claim that a residence test risks excluding the very people the Act was meant to help?",
+        "options": [
+          "A) Many forest communities are mobile or were displaced, and few hold records of where they lived.",
+          "B) Several claimants who planted commercial crops on forest land have been recognised by Gram Sabhas as forest dwellers in recent years.",
+          "C) The Act’s preamble was drafted by a committee of experts, and it describes the aims of the law in general language.",
+          "D) The State has constituted most of its Gram Sabhas and has begun to hear claims faster than in earlier years."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> If the people the Act was meant to help are mobile and undocumented, a test that requires proof of residence will fail them. This supports the claim.<br><br>• <strong>Why Option B is Wrong:</strong> This concerns commercial planters, not the excluded communities.<br><br>• <strong>Why Option C is Wrong:</strong> The drafting history of the preamble has no bearing on who is excluded by the test.<br><br>• <strong>Why Option D is Wrong:</strong> Faster hearing helps claimants in general but does not show that residence proof excludes them.<br><br><strong>💡 Approach:</strong> Strengthen: link the test to the group harmed; the supporting fact must be about that group."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s view of the relation between a legal standard and the machinery applying it is best illustrated by which of the following?",
+        "options": [
+          "A) A fair exam rule helps little if results come years late.",
+          "B) A tall building is safe because its plans were approved by an architect with many years of experience.",
+          "C) A law is just because it was passed by a large majority in the legislature after a long debate.",
+          "D) A rule requiring helmets reduces injuries only in cities, since in villages nobody rides a motorcycle."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The author says a fair rule applied slowly or without records can work unfairly. A fair exam rule undone by delay and lost papers is the same point.<br><br>• <strong>Why Option B is Wrong:</strong> This rests on the approval of the design and says nothing of how a standard is applied.<br><br>• <strong>Why Option C is Wrong:</strong> This judges the law by how it was passed, not how it is applied.<br><br>• <strong>Why Option D is Wrong:</strong> This is a claim about the reach of a rule, not about delay in applying it.<br><br><strong>💡 Approach:</strong> Parallel: abstract the skeleton (good rule, bad machinery, unfair result)."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following statements would the author most likely agree?",
+        "options": [
+          "A) The decision should be described as a victory for forest communities, since it sets firm deadlines for the State to complete its work.",
+          "B) A remedial law’s beneficiaries follow from its injustice, and the recognising machinery must work for fairness.",
+          "C) Any person who cultivates land in a forest should be treated as a forest dweller, since cultivation is the surest sign of dependence on the forest.",
+          "D) Courts should never set deadlines for the executive, because delays in administration are not matters that judges can properly address."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> These are the two lessons the author draws in the last paragraph.<br><br>• <strong>Why Option A is Wrong:</strong> The author warns against calling the decision a victory or a defeat.<br><br>• <strong>Why Option C is Wrong:</strong> The author accepts that cultivation alone cannot be the test.<br><br>• <strong>Why Option D is Wrong:</strong> The author treats the deadlines as part of the order and does not question the Court’s power to set them.<br><br><strong>💡 Approach:</strong> Agree-with: the final paragraph gives the two lessons; extreme options are traps."
+      }
+    ]
   }
 ]
