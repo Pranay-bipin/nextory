@@ -2410,5 +2410,206 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The last paragraph says statements are moves and are evidence of what the speaker wants believed, whereas costly actions are the most reliable.<br><br>• <strong>Why Option A is Wrong:</strong> The author finds such claims useful, though different from evidence of the facts.<br><br>• <strong>Why Option C is Wrong:</strong> The author warns against taking claims at face value.<br><br>• <strong>Why Option D is Wrong:</strong> The author does not limit such statements to predicting meeting dates.<br><br><strong>💡 Approach:</strong> Tone/advice: the author is measured, not cynical and not credulous."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Counting the Days: Social Security for Gig Workers",
+    "genre": "Current Affairs / Social Policy & Law",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1009 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "indigent",
+          "type": "adjective",
+          "def": "Poor; needy",
+          "ex": "Indigent workers lack any safety net."
+        },
+        {
+          "word": "penury",
+          "type": "noun",
+          "def": "Extreme poverty",
+          "ex": "Many retire into penury."
+        },
+        {
+          "word": "pittance",
+          "type": "noun",
+          "def": "A very small or inadequate amount of money",
+          "ex": "Riders are paid a pittance per trip."
+        },
+        {
+          "word": "vagary",
+          "type": "noun",
+          "def": "An unexpected and inexplicable change",
+          "ex": "They suffer the vagaries of demand."
+        },
+        {
+          "word": "ersatz",
+          "type": "adjective",
+          "def": "Artificial; used as an inferior substitute",
+          "ex": "Ersatz protection is not real security."
+        },
+        {
+          "word": "beneficent",
+          "type": "adjective",
+          "def": "Doing good; generous",
+          "ex": "A beneficent scheme must also be affordable."
+        },
+        {
+          "word": "perquisite",
+          "type": "noun",
+          "def": "A benefit given in addition to regular pay",
+          "ex": "Insurance is a perquisite of formal jobs."
+        },
+        {
+          "word": "stipend",
+          "type": "noun",
+          "def": "A fixed regular allowance",
+          "ex": "The scheme offers a small stipend."
+        },
+        {
+          "word": "mendicant",
+          "type": "noun",
+          "def": "A person who lives by begging",
+          "ex": "No worker should become a mendicant in old age."
+        },
+        {
+          "word": "flux",
+          "type": "noun",
+          "def": "Continuous change",
+          "ex": "The sector is in constant flux."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "hand to mouth",
+          "def": "Living with barely enough to survive",
+          "ex": "They live hand to mouth."
+        },
+        {
+          "idiom": "make ends meet",
+          "def": "To earn just enough to cover expenses",
+          "ex": "Riders struggle to make ends meet."
+        },
+        {
+          "idiom": "fall between two stools",
+          "def": "To fail by being in neither of two categories",
+          "ex": "Gig workers fall between two stools."
+        },
+        {
+          "idiom": "a safety net",
+          "def": "A protection against hardship",
+          "ex": "The rules aim to create a safety net."
+        },
+        {
+          "idiom": "pull one’s weight",
+          "def": "To do one’s fair share",
+          "ex": "Platforms must pull their weight."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "pay into",
+          "def": "To contribute money to a fund",
+          "ex": "Aggregators pay into the fund."
+        },
+        {
+          "verb": "clock in",
+          "def": "To record the start of work",
+          "ex": "Workers clock in on the app."
+        },
+        {
+          "verb": "opt into",
+          "def": "To choose to take part",
+          "ex": "Workers opt into the scheme."
+        },
+        {
+          "verb": "count towards",
+          "def": "To be included in a total",
+          "ex": "Each earning day counts towards eligibility."
+        },
+        {
+          "verb": "come under",
+          "def": "To be classified within",
+          "ex": "Riders come under the Code."
+        }
+      ]
+    },
+    "passage": "On 8 May 2026 India’s Ministry of Labour notified the Social Security (Central) Rules, 2026, the first set of rules to give practical shape to the provisions on gig and platform workers in the Code on Social Security, 2020. A draft had been published on 30 December 2025. The rules provide that a gig or platform worker aged sixteen or more may register on a designated portal, and that the worker becomes eligible for benefits only after having worked a minimum number of days. The detail of that condition is the subject of this passage, because it shows, in a compact form, a problem that every scheme of social protection for irregular workers must solve: how to decide who counts as a worker, and how to do so without making the test either too easy to satisfy or too hard to administer.\n\nThe eligibility conditions, as described by the law-firm and legislative-research sources consulted, are these. A worker must have worked for at least 90 days with a single aggregator, or at least 120 days across more than one aggregator, in the preceding financial year. A day counts if the worker earned income from the aggregator on that day. The difference between 90 and 120 is the most instructive feature of the rule. It recognises that many gig workers work for several platforms at once, a practice usually called multi-homing, and that a worker who divides time between several platforms will have fewer days on any one of them. The higher figure for multiple aggregators is a concession to that fact, but it is also a charge: such a worker must do more days in total to qualify than a worker who stays with a single platform.\n\nWhy should the multi-homing worker be asked for more? One answer is administrative. A day with a single aggregator is recorded by that aggregator, and the total can be read from one set of records. A day across several aggregators requires that the records be added together, and the risk of counting the same day twice is greater, since a worker may take a delivery for one platform and a ride for another on the same day. By raising the threshold for the second case, the rule builds in a margin against double counting. A second answer is that the rule is attempting to measure attachment to the sector, and a worker who works on a platform for ninety days is plainly attached to it, whereas a worker who is on three platforms for forty days each is harder to judge. Neither answer makes the higher figure right; they explain why a rule-maker might have chosen it.\n\nCounting days rather than hours or earnings is also a choice, and not a neutral one. A day counts if any income was earned that day, so a worker who spends one hour on a delivery and a worker who spends twelve hours both receive one day. This has the advantage of being simple to verify: the aggregator needs only to report whether the worker earned on that date. It also treats a part-time or supplementary worker, who dips into platform work for a few hours after another job, as equal to a full-time worker for the purpose of the threshold. The result is a test that is easy to administer and rough as a measure of dependence. A test based on earnings would be a better measure of dependence but would require more data and would be harder to audit, and a test based on hours would depend on records that platforms may not hold.\n\nThe administrative provisions show the same preference for what can be verified. Under the rules, aggregators are to share the details of existing workers within 45 days and to keep them updated in real time or daily. A circular from the Ministry on 1 June 2026 required aggregators to be onboarded on the eShram portal by 21 June 2026, with penalties under section 133 of the Code for failure, and several major platforms were reported to have completed onboarding. These provisions put the burden of data on the aggregators, which hold the records, and not on the workers, who often do not. A scheme that depended on workers proving their own days would exclude many of them for the lack of paper, and the design is evidently intended to avoid that.\n\nThe rules have not been without criticism. In observations dated 28 October 2026, PRS Legislative Research is reported to have noted that some provisions may go beyond the powers delegated by the parent law, and that there are gaps in the rules. It cited, as examples of possible excess, the provisions on a crèche allowance and on the denial of cash benefits under the employees’ state insurance scheme. The significance of such a criticism is not that the benefits are undesirable but that a rule-making body is limited to the authority which the legislature gave it, and a rule that goes beyond that authority may be open to challenge in court. A worker who relies on a benefit that is later struck down gains nothing from its having been generous.\n\nThe passage began by describing a problem of definition, and it can end by restating it as a trade-off between coverage and cost. A threshold that is low brings more workers in, at higher cost to the scheme and greater room for people who are only marginally attached to the sector. A threshold that is high lowers the cost and concentrates the benefit, but excludes workers whose work is irregular for reasons that are themselves a feature of gig employment. No number resolves this trade-off in a way that all would accept. What the rules do offer is a particular judgment about where to strike the balance, and a method of counting that is easy to audit. Whether that judgment is the right one will depend on evidence which has not yet been gathered: how many workers, in practice, reach 90 or 120 days, and who they are.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best summarises the central argument of the passage?",
+        "options": [
+          "A) The gig-worker rules are designed to give every worker full benefits at once, and any worker who fails to qualify has been treated unfairly by the rules.",
+          "B) The rules should be struck down because they go beyond the power given by the Code, so no worker is entitled to any benefit from them.",
+          "C) The thresholds in the rules are well designed, since a test of 90 or 120 days measures every worker’s dependence on platforms with complete accuracy.",
+          "D) The day-count test trades precision for auditability and coverage for cost; its merit awaits evidence."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The passage shows that counting days is easy to audit but rough as a measure, describes the coverage-cost trade-off, and ends by saying the answer depends on evidence not yet gathered.<br><br>• <strong>Why Option A is Wrong:</strong> The rules do not give every worker full benefits at once; they set a threshold.<br><br>• <strong>Why Option B is Wrong:</strong> The passage says the criticism concerns possible excess of power, but does not say that the rules should be struck down.<br><br>• <strong>Why Option C is Wrong:</strong> The author says the day test is rough as a measure of dependence.<br><br><strong>💡 Approach:</strong> Central argument: keep the trade-off and the open question; absolutes are traps."
+      },
+      {
+        "id": "q2",
+        "question": "Which of the following can be inferred from the passage?",
+        "options": [
+          "A) A worker with 100 days across two platforms satisfies the condition, since 100 exceeds the 90 needed for a single platform.",
+          "B) A worker with 100 days on a single platform fails, since 120 days are needed in every case.",
+          "C) A worker earning income on 95 days with one aggregator qualifies, however short each day.",
+          "D) A worker who works 120 days across several platforms but earns income on none of those days satisfies the condition."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> A day counts if any income is earned that day, regardless of hours, so 95 earning days with one aggregator exceeds 90.<br><br>• <strong>Why Option A is Wrong:</strong> The 90-day figure applies to a single aggregator; across several, 120 days are needed.<br><br>• <strong>Why Option B is Wrong:</strong> A single aggregator needs only 90 days, so 100 days qualifies; 120 days apply only across several platforms.<br><br>• <strong>Why Option D is Wrong:</strong> A day counts only if income was earned, so zero-earning days do not count.<br><br><strong>💡 Approach:</strong> Inference: apply the rules literally; note that hours do not matter, only earning days."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s mention of double counting in the third paragraph serves to:",
+        "options": [
+          "A) prove that platforms deliberately record the same day twice to increase the number of workers who qualify",
+          "B) explain why more days might be asked of multi-homers, without endorsing the figure",
+          "C) argue that multi-homing workers should be excluded from the scheme because their records cannot be audited",
+          "D) show that the 120-day figure was chosen only because the draft rules had already published that number"
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The paragraph offers two possible reasons and ends by saying neither makes the figure right.<br><br>• <strong>Why Option A is Wrong:</strong> The passage speaks of risk of double counting, not deliberate recording.<br><br>• <strong>Why Option C is Wrong:</strong> The passage does not argue for exclusion.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says nothing about the draft’s numbers explaining the figure.<br><br><strong>💡 Approach:</strong> Function: the author explains and withholds endorsement."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the claim that counting days is a rough measure of dependence?",
+        "options": [
+          "A) Nearly all earning days involve a full shift, and part-time platform work is very rare.",
+          "B) Most workers on platforms hold a second job and use platform work only for occasional extra income in the evenings.",
+          "C) Platforms hold detailed records of hours worked by each worker, and these records are routinely shared with the Ministry.",
+          "D) Aggregators have completed onboarding on the eShram portal ahead of the date fixed by the Ministry’s circular."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> If almost every earning day is a full shift, a day is a good proxy for dependence, and the roughness disappears.<br><br>• <strong>Why Option B is Wrong:</strong> This strengthens the roughness claim.<br><br>• <strong>Why Option C is Wrong:</strong> This would make an hours test feasible, but does not show that a day count is accurate.<br><br>• <strong>Why Option D is Wrong:</strong> Onboarding speed has no bearing on how well a day measures dependence.<br><br><strong>💡 Approach:</strong> Weaken: remove the gap between a counted day and actual dependence."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s reasoning about putting the data burden on aggregators is most closely paralleled by which of the following?",
+        "options": [
+          "A) A school asks every student to bring a certificate to prove attendance, though most students keep no records.",
+          "B) A tax office asks every citizen to compute the tax due, though most do not understand the rules for the computation.",
+          "C) A bank holding a customer’s records supplies them, so the customer need not prove them.",
+          "D) A court asks the claimant to collect all the evidence, though the other party holds most of the relevant documents."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The design places the burden on the party that holds the records, so that workers who lack paper are not excluded. The bank example does the same.<br><br>• <strong>Why Option A is Wrong:</strong> This places the burden on the party lacking records, the opposite design.<br><br>• <strong>Why Option B is Wrong:</strong> This also places the burden on the party that lacks the means.<br><br>• <strong>Why Option D is Wrong:</strong> This places the burden on the party without the documents, again the opposite.<br><br><strong>💡 Approach:</strong> Parallel: the skeleton is ‘burden on the record-holder’; three options reverse it."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) A low threshold is always better than a high one, since bringing more workers in is the only aim a social security scheme should have.",
+          "B) A rule that exceeds delegated power is acceptable if its benefits are generous, because workers gain whatever the courts decide later.",
+          "C) Multi-homing is a mere inconvenience for the scheme, so rules should ignore it and treat every platform in the same way.",
+          "D) No threshold can settle the coverage–cost trade-off for everyone, so the choice of one is a judgment that evidence should later test."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The final paragraph says that no number resolves the trade-off in a way all would accept, and that the judgment depends on evidence not yet gathered.<br><br>• <strong>Why Option A is Wrong:</strong> The author says a low threshold raises costs and brings in marginal workers.<br><br>• <strong>Why Option B is Wrong:</strong> The author says a worker gains nothing from a benefit later struck down.<br><br>• <strong>Why Option C is Wrong:</strong> The author treats multi-homing as central to the design of the thresholds.<br><br><strong>💡 Approach:</strong> Agree-with: the final paragraph’s trade-off is the author’s position."
+      }
+    ]
   }
 ]
