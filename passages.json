@@ -2611,5 +2611,206 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The final paragraph says that no number resolves the trade-off in a way all would accept, and that the judgment depends on evidence not yet gathered.<br><br>• <strong>Why Option A is Wrong:</strong> The author says a low threshold raises costs and brings in marginal workers.<br><br>• <strong>Why Option B is Wrong:</strong> The author says a worker gains nothing from a benefit later struck down.<br><br>• <strong>Why Option C is Wrong:</strong> The author treats multi-homing as central to the design of the thresholds.<br><br><strong>💡 Approach:</strong> Agree-with: the final paragraph’s trade-off is the author’s position."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-07",
+    "date": "2026-12-07",
+    "title": "Not on Fire, But Mind the Roof: The Quantum-Encryption Warning",
+    "genre": "Current Affairs / Technology & Security",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1061 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "intractable",
+          "type": "adjective",
+          "def": "Hard to control or solve",
+          "ex": "The problem was believed intractable."
+        },
+        {
+          "word": "inexorable",
+          "type": "adjective",
+          "def": "Impossible to stop or prevent",
+          "ex": "Quantum progress seems inexorable."
+        },
+        {
+          "word": "harbinger",
+          "type": "noun",
+          "def": "A sign that something is coming",
+          "ex": "The test was a harbinger of change."
+        },
+        {
+          "word": "imminent",
+          "type": "adjective",
+          "def": "About to happen",
+          "ex": "An imminent breach alarmed banks."
+        },
+        {
+          "word": "pre-empt",
+          "type": "verb",
+          "def": "To forestall by acting first",
+          "ex": "Firms moved to pre-empt the threat."
+        },
+        {
+          "word": "obsolescence",
+          "type": "noun",
+          "def": "The process of becoming outdated",
+          "ex": "Planned obsolescence affects old algorithms."
+        },
+        {
+          "word": "circumspect",
+          "type": "adjective",
+          "def": "Wary and unwilling to take risks",
+          "ex": "Agencies were circumspect in their wording."
+        },
+        {
+          "word": "susceptible",
+          "type": "adjective",
+          "def": "Likely to be affected by something",
+          "ex": "Old devices are susceptible to attack."
+        },
+        {
+          "word": "adversary",
+          "type": "noun",
+          "def": "An opponent or enemy",
+          "ex": "An adversary may store the data."
+        },
+        {
+          "word": "clandestine",
+          "type": "adjective",
+          "def": "Kept secret, often for illicit purposes",
+          "ex": "The clandestine recording went unnoticed."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "the writing on the wall",
+          "def": "A clear sign of what will happen",
+          "ex": "Quantum progress is the writing on the wall."
+        },
+        {
+          "idiom": "batten down the hatches",
+          "def": "To prepare for trouble",
+          "ex": "Agencies battened down the hatches."
+        },
+        {
+          "idiom": "better safe than sorry",
+          "def": "Caution is wiser than risk",
+          "ex": "Better safe than sorry, they migrated early."
+        },
+        {
+          "idiom": "a double-edged sword",
+          "def": "Something with both good and bad effects",
+          "ex": "AI is a double-edged sword for security."
+        },
+        {
+          "idiom": "move the goalposts",
+          "def": "To change the criteria unfairly",
+          "ex": "Critics said the agency moved the goalposts."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "switch over",
+          "def": "To change from one thing to another",
+          "ex": "Firms must switch over to new algorithms."
+        },
+        {
+          "verb": "cut off",
+          "def": "To isolate or stop access",
+          "ex": "Unfixable systems are cut off."
+        },
+        {
+          "verb": "phase in",
+          "def": "To introduce gradually",
+          "ex": "The rules will be phased in."
+        },
+        {
+          "verb": "sign off on",
+          "def": "To approve officially",
+          "ex": "Officials signed off on the plan."
+        },
+        {
+          "verb": "hold up",
+          "def": "To delay",
+          "ex": "Costs may hold up the migration."
+        }
+      ]
+    },
+    "passage": "In the first week of December 2026, a daily news digest reported that the United States National Security Agency had told the agencies that operate national security systems to move to cryptography able to withstand quantum computers, and that systems which could not be upgraded at once should be isolated and monitored. Eight technology companies, among them Apple, Google, Microsoft and OpenAI, were reported to have endorsed the call in a joint statement, urging organisations to switch “as soon as possible”. The same digest noted that the NSA and two other agencies had also said that recent advances in artificial intelligence were not an immediate and widespread threat to encryption, and remarked that this sat uneasily with its own headline, which said that discoveries by AI laboratories threaten the encryption now in use. This passage relies on that digest, a secondary account, together with a White House fact sheet on an executive order of June 2026; the December details should be treated with corresponding caution. The apparent tension between urgency and reassurance is the question worth examining.\n\nThe urgency has a long-standing logic that has little to do with any particular laboratory announcement. Most of the public-key encryption now in use depends on mathematical problems, such as factoring large numbers, that are believed to be intractable for ordinary computers. A sufficiently large quantum computer is expected to solve them quickly. No such machine is known to exist, and estimates of when one might appear differ widely. Why then hurry? The answer lies in a feature of the threat that distinguishes it from most others: an adversary can record encrypted traffic today and decrypt it later, when the machine becomes available. This is often described as harvest now, decrypt later. For information that must stay secret for decades, such as intelligence sources or weapons designs, the relevant deadline is not the date on which the quantum computer arrives but that date minus the number of years the secret must be kept. A secret that is to remain confidential for twenty years is already at risk if the machine is fifteen years away.\n\nThe June 2026 executive order, as summarised by the White House, reflects this reasoning in its structure. It placed the Office of Management and Budget and the National Cyber Director in charge of an accelerated national migration, asked Commerce, the NSA and the Department of Homeland Security for practical guidance, required each agency to name a migration lead, and called for a pilot project to be completed by 31 December 2027. Dates in 2030 and 2031 were set for different classes of high-value asset, depending on use. The fact sheet gave no cost figures. The absence is worth noting, because migration is not merely a matter of installing a new algorithm. Systems must first be found, since an organisation often does not know where its cryptography is embedded, and then be tested, since new algorithms are larger and slower, and some devices cannot be updated at all. The instruction to isolate and monitor what cannot be fixed is an acknowledgement of that last category.\n\nWhy, then, should the same agencies say that AI is not an immediate and widespread threat? The two statements are about different things. The urgency concerns a future capability, quantum computing, against which the defence is to replace the mathematics. The reassurance concerns a present capability, AI-assisted attack, and says that it has not yet made current encryption broadly breakable. A person can consistently hold both beliefs: that the building is not on fire and that it should be given a new roof before the rains. What would be inconsistent is to use the reassurance as a reason for delay. The danger of the reassurance is rhetorical rather than logical, since an organisation hearing that there is no immediate threat may conclude that nothing needs to be done, when the migration is slow enough that it must begin before any threat becomes immediate.\n\nThe headline that the digest criticised illustrates a different problem, the compression of a nuanced statement into an alarming one. A headline serves a reader who has seconds, and it must choose. In choosing the claim that discoveries threaten encryption, it described a possibility as a fact and removed the qualifier about immediacy that the agencies had included. It would be wrong, however, to treat the agencies’ qualification as the final word on the matter. Agencies are cautious institutions, and a statement that something is not an immediate and widespread threat leaves open that it may be a limited threat, or a threat to some systems and not others, or an immediate threat to be addressed in confidence. A careful reader will therefore avoid two errors: taking the headline as evidence that encryption has been broken, and taking the reassurance as evidence that no problem exists.\n\nThe joint endorsement by eight companies deserves a measured reading too. Large technology firms operate the systems through which much of the world’s encrypted traffic passes, and they bear the practical burden of migration. Their endorsement of a rapid switch can be read as a sign that engineers within them judge the risk to be real. It can also be read as a way of sharing the burden, since a government instruction to switch gives each firm a reason to justify the expense to its own shareholders, and it spreads the competitive cost across all of them at once. These readings are not exclusive. A statement can be sincere and also convenient, and the reader’s task is to notice both features without assuming that either cancels the other.\n\nTaken together, the reports describe a problem of timing under uncertainty. The quantum threat is uncertain in date but certain in direction, and the cost of acting too early is a period of expense and inconvenience, whereas the cost of acting too late may be the exposure of information that can never be made secret again. When costs are so unequal, a prudent institution acts before the evidence is conclusive, and the executive order’s phased dates, running to 2030 and 2031, can be read as an attempt to begin early without pretending that the problem has arrived. The proper measure of the policy will be less what officials say about the threat than how much of the existing cryptography has actually been replaced by the dates they have set.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best expresses the central argument of the passage?",
+        "options": [
+          "A) Because AI has not yet made encryption breakable, the agencies’ call for migration is premature and the companies backing it are acting only for their own gain.",
+          "B) Quantum computers already exist in several countries, so all current encryption has been broken and every secret now in storage is certainly exposed.",
+          "C) Urgency about future quantum risk and reassurance about present AI attacks coexist, since migration is slow and late action costs more.",
+          "D) Headlines about encryption are always misleading, so readers should ignore news about cryptography and rely only on statements issued by government agencies."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The passage separates a future capability (quantum) from a present one (AI), says both beliefs can be held, and argues that unequal costs justify early action.<br><br>• <strong>Why Option A is Wrong:</strong> The author says the reassurance should not be used as a reason for delay and calls the companies’ motives sincere and convenient, not merely selfish.<br><br>• <strong>Why Option B is Wrong:</strong> The passage says no such machine is known to exist.<br><br>• <strong>Why Option D is Wrong:</strong> The author criticises one headline, not all, and warns against treating agency statements as the final word.<br><br><strong>💡 Approach:</strong> Central argument: pick the option that reconciles the apparent contradiction; absolutes are traps."
+      },
+      {
+        "id": "q2",
+        "question": "According to the passage, the “harvest now, decrypt later” threat implies that:",
+        "options": [
+          "A) encrypted traffic is safe until the day a quantum computer is built, since nothing can be decrypted before that date",
+          "B) a long-lived secret’s deadline falls before the machine arrives, by the years it must be kept",
+          "C) a secret that must be kept for twenty years is safe if the quantum computer is expected to arrive in fifteen years",
+          "D) only information held by intelligence agencies is at risk, because private firms do not record or store encrypted traffic"
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The passage says the relevant deadline is the machine’s arrival minus the years the secret must be kept.<br><br>• <strong>Why Option A is Wrong:</strong> The point of the threat is that traffic recorded today can be decrypted later.<br><br>• <strong>Why Option C is Wrong:</strong> The passage says such a secret is already at risk if the machine is fifteen years away.<br><br>• <strong>Why Option D is Wrong:</strong> The passage does not limit the risk to intelligence agencies; it uses them as an example.<br><br><strong>💡 Approach:</strong> Detail: apply the stated rule literally and test each option against the example."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s analogy of a building that is not on fire but should be given a new roof before the rains is intended to show that:",
+        "options": [
+          "A) a present and a future threat can differ, and the second justifies action even if the first is absent",
+          "B) the agencies have been exaggerating the quantum danger, since a roof can be repaired at any time without any special preparation",
+          "C) encryption has already failed, in the way that a building which is on fire cannot be saved by any later repair",
+          "D) the migration to new cryptography should be postponed until the evidence of danger has become fully conclusive to everyone"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The statement that there is no present fire corresponds to the AI reassurance; the roof corresponds to quantum migration.<br><br>• <strong>Why Option B is Wrong:</strong> The analogy supports acting early, not exaggeration.<br><br>• <strong>Why Option C is Wrong:</strong> The building is explicitly not on fire.<br><br>• <strong>Why Option D is Wrong:</strong> The analogy argues for acting before the rains, not waiting.<br><br><strong>💡 Approach:</strong> Function: map the analogy’s parts onto the argument (fire = AI now; roof = quantum later)."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the author’s claim that acting early is prudent because the costs of acting too late are far greater?",
+        "options": [
+          "A) The new algorithms are slower and larger, and some devices cannot be updated, so migration will take many years to finish.",
+          "B) Eight large technology companies have endorsed a rapid switch in a joint statement, and they run much of the encrypted traffic in the world.",
+          "C) No code-breaking quantum computer can be built for centuries, and no secret lasts so long.",
+          "D) The executive order requires each agency to name a migration lead and sets 2030 and 2031 as dates for different classes of high-value asset."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> If the machine is centuries away and no secret lasts so long, delay costs little and early expense is not justified. This undermines the argument.<br><br>• <strong>Why Option A is Wrong:</strong> This strengthens the case for starting early.<br><br>• <strong>Why Option B is Wrong:</strong> This supports the prudence argument.<br><br>• <strong>Why Option D is Wrong:</strong> This describes the policy and has no bearing on the relative costs.<br><br><strong>💡 Approach:</strong> Weaken: attack the premise that late action is costly."
+      },
+      {
+        "id": "q5",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) A statement can be sincere and convenient, and a reader should notice both.",
+          "B) A reassurance from an agency means that the problem has been solved, so organisations may stop planning for migration at once.",
+          "C) The measure of the policy is what officials say about the threat, not how much cryptography has actually been replaced.",
+          "D) A headline that compresses a nuanced statement is useful, since readers who have only seconds should be told only the worst case."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The author says the companies’ endorsement can be both sincere and convenient and that the reader should notice both.<br><br>• <strong>Why Option B is Wrong:</strong> The author warns against taking the reassurance as proof that no problem exists.<br><br>• <strong>Why Option C is Wrong:</strong> The author says the proper measure is how much has actually been replaced.<br><br>• <strong>Why Option D is Wrong:</strong> The author criticises the compression of a nuanced statement into an alarming one.<br><br><strong>💡 Approach:</strong> Agree-with: the author models balanced reading; extreme options are traps."
+      },
+      {
+        "id": "q6",
+        "question": "Which of the following is NOT stated or implied in the passage?",
+        "options": [
+          "A) Migration involves first finding where cryptography is embedded in systems, and an organisation often does not know this.",
+          "B) The fact sheet on the executive order gives no cost figures, which is notable because migration involves more than installing an algorithm.",
+          "C) The December details of the NSA instruction come from a secondary digest and should therefore be treated with caution.",
+          "D) The NSA has proved that AI laboratories have already broken the encryption in use, so every system must be replaced within a month."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The passage says the agencies called AI not an immediate and widespread threat, and no deadline of a month is mentioned.<br><br>• <strong>Why Option A is Wrong:</strong> This is stated in the third paragraph.<br><br>• <strong>Why Option B is Wrong:</strong> This is stated in the third paragraph.<br><br>• <strong>Why Option C is Wrong:</strong> This is stated in the opening paragraph.<br><br><strong>💡 Approach:</strong> EXCEPT: three options are in the passage; one invents a fact."
+      }
+    ]
   }
 ]
