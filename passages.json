@@ -3013,5 +3013,246 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The final paragraph says the combination looks contradictory only if policy is thought to have one lever.<br><br>• <strong>Why Option A is Wrong:</strong> The author rejects the idea that the combination is contradictory.<br><br>• <strong>Why Option B is Wrong:</strong> The author says one must ask what the decision was meant to tell different audiences.<br><br>• <strong>Why Option D is Wrong:</strong> The passage describes a case where markets reacted against the expected direction, so “always” is wrong.<br><br><strong>💡 Approach:</strong> Agree-with: the final paragraph answers it; absolutes are traps."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Paying for Standing Trees: What Would Prove That It Works?",
+    "genre": "Current Affairs / Environment & Policy Evaluation",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1032 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "additionality",
+          "type": "noun",
+          "def": "The extra benefit that results because of an intervention",
+          "ex": "Additionality is the test of a payment scheme.",
+          "meaning": "The extra benefit that results because of an intervention",
+          "example": "Additionality is the test of a payment scheme."
+        },
+        {
+          "word": "counterfactual",
+          "type": "noun",
+          "def": "What would have happened in the absence of an event",
+          "ex": "The counterfactual cannot be observed.",
+          "meaning": "What would have happened in the absence of an event",
+          "example": "The counterfactual cannot be observed."
+        },
+        {
+          "word": "leakage",
+          "type": "noun",
+          "def": "Displacement of an activity to another place, undoing a gain",
+          "ex": "Leakage moved clearing to unenrolled land.",
+          "meaning": "Displacement of an activity to another place, undoing a gain",
+          "example": "Leakage moved clearing to unenrolled land."
+        },
+        {
+          "word": "custodian",
+          "type": "noun",
+          "def": "A person who guards or looks after something",
+          "ex": "Villagers are custodians of the forest.",
+          "meaning": "A person who guards or looks after something",
+          "example": "Villagers are custodians of the forest."
+        },
+        {
+          "word": "perverse",
+          "type": "adjective",
+          "def": "Contrary to what is expected or beneficial",
+          "ex": "A perverse incentive rewards the threat.",
+          "meaning": "Contrary to what is expected or beneficial",
+          "example": "A perverse incentive rewards the threat."
+        },
+        {
+          "word": "fiduciary",
+          "type": "adjective",
+          "def": "Involving trust, especially in the handling of others’ interests",
+          "ex": "The agency holds a fiduciary duty.",
+          "meaning": "Involving trust, especially in the handling of others’ interests",
+          "example": "The agency holds a fiduciary duty."
+        },
+        {
+          "word": "latent",
+          "type": "adjective",
+          "def": "Existing but not yet developed or visible",
+          "ex": "Latent demand for clearing remains.",
+          "meaning": "Existing but not yet developed or visible",
+          "example": "Latent demand for clearing remains."
+        },
+        {
+          "word": "proxy",
+          "type": "noun",
+          "def": "A measurable stand-in for something not directly measurable",
+          "ex": "Enrolment is a poor proxy for conservation.",
+          "meaning": "A measurable stand-in for something not directly measurable",
+          "example": "Enrolment is a poor proxy for conservation."
+        },
+        {
+          "word": "attrition",
+          "type": "noun",
+          "def": "A gradual reduction in numbers",
+          "ex": "Attrition shrank the sample.",
+          "meaning": "A gradual reduction in numbers",
+          "example": "Attrition shrank the sample."
+        },
+        {
+          "word": "remunerate",
+          "type": "verb",
+          "def": "To pay for services or work",
+          "ex": "Owners are remunerated for standing trees.",
+          "meaning": "To pay for services or work",
+          "example": "Owners are remunerated for standing trees."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "a moot point",
+          "def": "A matter open to debate",
+          "ex": "Whether the plateau is real is a moot point.",
+          "meaning": "A matter open to debate",
+          "example": "Whether the plateau is real is a moot point."
+        },
+        {
+          "idiom": "the proof of the pudding",
+          "def": "The true test of something is its results",
+          "ex": "The proof of the pudding is in the forest cover.",
+          "meaning": "The true test of something is its results",
+          "example": "The proof of the pudding is in the forest cover."
+        },
+        {
+          "idiom": "two sides of the same coin",
+          "def": "Aspects that are inseparable though opposed",
+          "ex": "Efficiency and fairness are two sides of the same coin.",
+          "meaning": "Aspects that are inseparable though opposed",
+          "example": "Efficiency and fairness are two sides of the same coin."
+        },
+        {
+          "idiom": "cut both ways",
+          "def": "To have both positive and negative effects",
+          "ex": "The incentive cuts both ways.",
+          "meaning": "To have both positive and negative effects",
+          "example": "The incentive cuts both ways."
+        },
+        {
+          "idiom": "a drop in the ocean",
+          "def": "A very small part of what is needed",
+          "ex": "The payment is a drop in the ocean.",
+          "meaning": "A very small part of what is needed",
+          "example": "The payment is a drop in the ocean."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "single out",
+          "def": "To choose for special attention",
+          "ex": "Risk models single out vulnerable land.",
+          "meaning": "To choose for special attention",
+          "example": "Risk models single out vulnerable land."
+        },
+        {
+          "verb": "sign up",
+          "def": "To enrol",
+          "ex": "Villages signed up for the scheme.",
+          "meaning": "To enrol",
+          "example": "Villages signed up for the scheme."
+        },
+        {
+          "verb": "hold out",
+          "def": "To remain firm or refuse",
+          "ex": "Some owners held out.",
+          "meaning": "To remain firm or refuse",
+          "example": "Some owners held out."
+        },
+        {
+          "verb": "level off",
+          "def": "To stop rising or falling",
+          "ex": "Enrolment levelled off.",
+          "meaning": "To stop rising or falling",
+          "example": "Enrolment levelled off."
+        },
+        {
+          "verb": "tease out",
+          "def": "To extract with effort",
+          "ex": "Researchers tease out the effect of payments.",
+          "meaning": "To extract with effort",
+          "example": "Researchers tease out the effect of payments."
+        }
+      ]
+    },
+    "passage": "In the hills of Meghalaya, a government agency pays villagers to leave trees standing. According to a current-affairs digest drawing on a newspaper report, the Meghalaya Basin Development Authority pays Garo and Khasi communities at a normal rate of ten thousand rupees per hectare of enrolled forest, under a scheme called GREEN Meghalaya. The authority is working with the Inclusion Economics group at Yale University, and the digest says that a randomised controlled trial is under way across just under six hundred villages, divided into three groups. The same report says that results are not yet in, and that early indications suggest enrolment may be levelling off. The research partners’ own description, which is more cautious, says that the study tests whether machine-learning predictions of deforestation risk can be used to target the payments, and that it will measure enrolment, deforestation, household welfare and groundwater shortages. This passage uses both accounts; the village count and the payment rate rest on the digest alone.\n\nThe idea behind such payments is simple, and its difficulty is easily overlooked. Forests supply services, among them water retention, carbon storage and habitat, for which the people who own the land are not paid. If the owner can earn more by clearing the land for farming or timber than by leaving it standing, the forest is likely to be cleared, and the world loses a benefit for which no one has paid. A payment that matches or exceeds the value of clearing should change the owner’s decision. The scheme is therefore a way of making the benefit of conservation visible to the owner as income. The difficulty is that the payment can only change a decision which was in doubt. If an owner would have kept the forest in any case, because the land is steep, remote, sacred or simply unprofitable to clear, then the payment buys nothing that would not have existed without it.\n\nEconomists call this the problem of additionality: the conservation that results from the payment, over and above what would have happened without it. It is hard to measure because the counterfactual cannot be observed. One cannot see the same forest both with and without the payment. A simple comparison of enrolled and unenrolled land will mislead, since the owners who choose to enrol are different from those who do not, and may be precisely those who were least likely to clear. If the enrolled land shows less deforestation, that may reflect the character of the owners and not the effect of the payment. This is why the design of the Meghalaya study matters. By assigning villages to groups by chance, the researchers make the groups alike in every respect except the treatment, so that a difference in outcomes can be attributed to the treatment and not to the people who happened to select it.\n\nThe partners’ chosen question adds a second layer. A programme with a limited budget must decide whom to pay. If payments are open to all, much of the money goes to owners who would have conserved anyway, and little reaches those who would have cleared. If payments are targeted to land at high risk of clearing, the same money buys more conservation. Machine-learning predictions from satellite and administrative data are one way of estimating that risk. The potential gain is real, but so is a difficulty that the numbers alone do not resolve. Targeting by risk pays most to those who are most likely to destroy the forest, and pays little to the communities that have protected theirs for generations. A scheme that is efficient in this sense may seem unjust to those who have behaved well, and may reward the threat of clearing. Whether the efficiency gain outweighs that objection is a question of values, not of measurement.\n\nThe report of a possible plateau in enrolment should be read with similar care. A levelling off could mean that the scheme has reached all the owners it can persuade, and that the rest are unmoved by ten thousand rupees. It could mean that the payment rate is too low against the returns from clearing land in some villages. It could mean that administrative limits, such as the capacity to verify claims, have slowed the process, or that the early enrolments came from the most willing villages and the later ones are harder. Each explanation has a different implication for policy, and the early report does not distinguish among them. A plateau in a count is a fact; the reason for it is a hypothesis, and a randomised comparison across the three groups is exactly the kind of evidence needed to test it.\n\nThere is a further point on the outcomes the study will measure. Enrolment is easy to count, but it is only a means to an end. A village may enrol land and still lose trees elsewhere, if the owners clear unenrolled land instead, a displacement known as leakage. It may enrol the forest and receive the money while the trees fail to be measured accurately. The inclusion of deforestation, welfare and groundwater in the study’s outcomes is therefore significant. It suggests that the researchers wish to know not only whether people take the money, but whether trees remain, whether households are better off, and whether the water situation improves. These are slower and more costly outcomes to measure, and they are the ones that justify the scheme.\n\nFor a reader, the case offers a general lesson about evidence in public policy. The announcement of a scheme, the number of enrolments, and the amount paid out are measures of activity, not of effect. The proper test of such a programme is whether the world is different because of it, and answering that requires a comparison that is fair, a design in which chance and not choice decides who is treated, and a willingness to wait for results that may not flatter the scheme. The Meghalaya trial is not yet complete. Until it is, the sensible position is neither to praise the programme for its payments nor to dismiss it for its plateau, but to recognise how much remains unknown and to be clear about what would settle it.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best expresses the central argument of the passage?",
+        "options": [
+          "A) Paying people to keep forests standing is a failed policy, because owners who would have conserved their land anyway will simply collect the money.",
+          "B) Because enrolment appears to be levelling off in Meghalaya, the scheme should be ended at once and its funds given to other programmes.",
+          "C) Activity measures such as enrolment and payments show that the scheme works, so the trial in Meghalaya is a formality that adds nothing.",
+          "D) Judging a payment scheme needs a fair comparison of effects, such as randomised assignment, since enrolment and payouts show activity, not impact."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The passage explains additionality, the problem of the unobservable counterfactual and why randomisation helps, and concludes that activity is not effect.<br><br>• <strong>Why Option A is Wrong:</strong> The author raises additionality as a difficulty, not as proof of failure, and notes that results are not yet in.<br><br>• <strong>Why Option B is Wrong:</strong> The author says the plateau has several possible explanations and that the sensible position is neither to dismiss nor to praise.<br><br>• <strong>Why Option C is Wrong:</strong> The author says activity measures are not measures of effect.<br><br><strong>💡 Approach:</strong> Central argument: pick the claim that holds the whole evidence logic; verdicts are traps."
+      },
+      {
+        "id": "q2",
+        "question": "According to the passage, why would a simple comparison of enrolled and unenrolled land mislead?",
+        "options": [
+          "A) Because enrolled land is always larger than unenrolled land, which distorts the totals of trees remaining in each group",
+          "B) Because enrollers differ from non-enrollers and may be those least likely to clear anyway",
+          "C) Because the payment of ten thousand rupees is too small to affect the decisions of any owner in any village",
+          "D) Because satellite data cannot be used to count trees in areas where the cover of clouds is heavy in the monsoon"
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The third paragraph says self-selected enrollers differ from others and may be the least likely to clear, so differences may reflect the owners, not the payment.<br><br>• <strong>Why Option A is Wrong:</strong> Nothing about land size appears in the passage.<br><br>• <strong>Why Option C is Wrong:</strong> The passage does not say the payment is too small for all; it gives that as one possible explanation of a plateau.<br><br>• <strong>Why Option D is Wrong:</strong> Cloud cover is not mentioned.<br><br><strong>💡 Approach:</strong> Detail: locate the stated reason, and reject invented ones."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s remark that targeting by risk “pays most to those who are most likely to destroy the forest” is intended to:",
+        "options": [
+          "A) identify an ethical cost of an efficient design, which can be resolved only by a judgment of values and not by measurement",
+          "B) prove that the machine-learning predictions used by the researchers are inaccurate and should be abandoned by the programme",
+          "C) show that the communities which have protected forests for generations have no claim to any payment under the scheme",
+          "D) argue that the trial should be cancelled because it would reward those who have cleared forest in the past"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The paragraph concludes that whether the efficiency gain outweighs the objection is a question of values, not of measurement.<br><br>• <strong>Why Option B is Wrong:</strong> The author does not question the accuracy of the predictions; the point concerns fairness.<br><br>• <strong>Why Option C is Wrong:</strong> The author says the efficiency may seem unjust to those who behaved well, which is the opposite.<br><br>• <strong>Why Option D is Wrong:</strong> The author does not call for cancelling the trial.<br><br><strong>💡 Approach:</strong> Function: ask what the remark adds, namely the fairness cost of an efficient design."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the author’s concern about additionality in an open (untargeted) payment scheme?",
+        "options": [
+          "A) Most enrolled land was steep, remote and unprofitable to clear, and its owners had no plans to cut the trees on it.",
+          "B) Satellite data on forest cover are available only for the last five years in most of the state of Meghalaya.",
+          "C) Nearly all owners offered payment were about to clear for profitable farming.",
+          "D) Researchers found that enrolment levelled off in several villages after the first year of the scheme."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The concern is that payments go to owners who would have conserved anyway. If almost all would have cleared, payments change decisions, and the worry disappears.<br><br>• <strong>Why Option A is Wrong:</strong> This strengthens the concern.<br><br>• <strong>Why Option B is Wrong:</strong> Data availability does not bear on whether owners would have conserved.<br><br>• <strong>Why Option D is Wrong:</strong> A plateau does not speak to whether payments change decisions.<br><br><strong>💡 Approach:</strong> Weaken: break the premise that many recipients would have conserved anyway."
+      },
+      {
+        "id": "q5",
+        "question": "The difficulty the author describes in judging a scheme by its enrolment numbers is most closely paralleled by which of the following?",
+        "options": [
+          "A) A shop is judged by its sales, because sales are the only measure that a shopkeeper can ever determine.",
+          "B) A school is judged by its admissions, which say nothing of what pupils learn.",
+          "C) A road is judged by its length, because longer roads carry more traffic than shorter ones in every case.",
+          "D) A museum is judged by its age, since the oldest museums always have the largest collections of exhibits."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> Enrolment counts activity, not effect; admissions count intake, not learning.<br><br>• <strong>Why Option A is Wrong:</strong> This rests on the claim that sales are the only measure, which is not the passage’s logic.<br><br>• <strong>Why Option C is Wrong:</strong> This claim about length and traffic is an absolute generalisation unrelated to the passage’s reasoning.<br><br>• <strong>Why Option D is Wrong:</strong> Age and collection size are unrelated to the distinction between activity and effect.<br><br><strong>💡 Approach:</strong> Parallel: abstract the skeleton (a count of intake or activity mistaken for results)."
+      },
+      {
+        "id": "q6",
+        "question": "Which of the following is NOT stated or implied in the passage?",
+        "options": [
+          "A) The village count and the payment rate rest on a single current-affairs digest, which is reported to draw on a newspaper article.",
+          "B) The research partners say they will measure enrolment, deforestation, household welfare and groundwater shortages.",
+          "C) Leakage means that owners may clear unenrolled land instead, so enrolled land alone can give a misleading picture.",
+          "D) The trial results had been published and showed that the scheme saved a large area of forest from clearing in three years."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The passage says results are not yet in and that the trial is incomplete.<br><br>• <strong>Why Option A is Wrong:</strong> This is stated in the opening paragraph.<br><br>• <strong>Why Option B is Wrong:</strong> This is stated in the opening paragraph.<br><br>• <strong>Why Option C is Wrong:</strong> This is stated in the sixth paragraph.<br><br><strong>💡 Approach:</strong> EXCEPT: three options are in the passage; one reverses a fact."
+      }
+    ]
   }
 ]
