@@ -2812,5 +2812,206 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The passage says the agencies called AI not an immediate and widespread threat, and no deadline of a month is mentioned.<br><br>• <strong>Why Option A is Wrong:</strong> This is stated in the third paragraph.<br><br>• <strong>Why Option B is Wrong:</strong> This is stated in the third paragraph.<br><br>• <strong>Why Option C is Wrong:</strong> This is stated in the opening paragraph.<br><br><strong>💡 Approach:</strong> EXCEPT: three options are in the passage; one invents a fact."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-08",
+    "date": "2026-12-08",
+    "title": "More Than a Number: Reading the RBI’s 50-Basis-Point Hike",
+    "genre": "Current Affairs / Economics & Monetary Policy",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1024 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "hawkish",
+          "type": "adjective",
+          "def": "Favouring tighter monetary policy to curb inflation",
+          "ex": "The committee sounded hawkish."
+        },
+        {
+          "word": "dovish",
+          "type": "adjective",
+          "def": "Favouring easier monetary policy to support growth",
+          "ex": "A dovish tone eased bond yields."
+        },
+        {
+          "word": "sanguine",
+          "type": "adjective",
+          "def": "Optimistic, especially in a difficult situation",
+          "ex": "He was sanguine about growth."
+        },
+        {
+          "word": "quiescent",
+          "type": "adjective",
+          "def": "In a state of inactivity or dormancy",
+          "ex": "Core prices were quiescent for years."
+        },
+        {
+          "word": "incipient",
+          "type": "adjective",
+          "def": "Just beginning to appear",
+          "ex": "Incipient wage pressures worried officials."
+        },
+        {
+          "word": "rampant",
+          "type": "adjective",
+          "def": "Spreading uncontrolled",
+          "ex": "Rampant price rises hurt savers."
+        },
+        {
+          "word": "galvanise",
+          "type": "verb",
+          "def": "To shock or excite into action",
+          "ex": "The data galvanised the committee."
+        },
+        {
+          "word": "insidious",
+          "type": "adjective",
+          "def": "Spreading harmfully in a gradual way",
+          "ex": "Inflation is an insidious tax."
+        },
+        {
+          "word": "tenacious",
+          "type": "adjective",
+          "def": "Holding firmly; persistent",
+          "ex": "Food inflation proved tenacious."
+        },
+        {
+          "word": "restive",
+          "type": "adjective",
+          "def": "Unable to remain still or silent; impatient",
+          "ex": "Markets grew restive before the decision."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "nip in the bud",
+          "def": "To stop something at an early stage",
+          "ex": "The hike aims to nip inflation in the bud."
+        },
+        {
+          "idiom": "ahead of the curve",
+          "def": "In advance of others or of events",
+          "ex": "The bank wants to stay ahead of the curve."
+        },
+        {
+          "idiom": "a shot across the bow",
+          "def": "A warning of more serious action",
+          "ex": "The rise was a shot across the bow."
+        },
+        {
+          "idiom": "rock the boat",
+          "def": "To disturb a stable situation",
+          "ex": "The Governor chose not to rock the boat."
+        },
+        {
+          "idiom": "steer a middle course",
+          "def": "To avoid extremes",
+          "ex": "The committee steered a middle course."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "firm up",
+          "def": "To become more certain or stronger",
+          "ex": "Expectations firmed up after the hike."
+        },
+        {
+          "verb": "trade off",
+          "def": "To exchange one thing for another",
+          "ex": "Growth was traded off against prices."
+        },
+        {
+          "verb": "factor in",
+          "def": "To include as a consideration",
+          "ex": "The bank factored in crude prices."
+        },
+        {
+          "verb": "play out",
+          "def": "To develop to a conclusion",
+          "ex": "The effects will play out over months."
+        },
+        {
+          "verb": "dial back",
+          "def": "To reduce the intensity of something",
+          "ex": "Officials may dial back later."
+        }
+      ]
+    },
+    "passage": "On 4 December 2026 the Reserve Bank of India’s Monetary Policy Committee, which had met from 2 to 4 December, raised the repo rate by 50 basis points to 6 per cent. Press reports said that the Street had expected a rise of 25 basis points, and that economists were divided between 25 and 50. The move followed a 25-point rise to 5.50 per cent in October, which makes the cumulative increase in this cycle 75 basis points. The central bank kept its stance at “calibrated tightening”, which one report read as a hint of further rises if conditions worsened. The central question for a reader is why a committee should choose the larger of two plausible moves, and what that choice communicates beyond the number itself. This passage draws on several Indian news reports of the decision; no figure in it comes from the committee’s own statement, and where reports differed, the point has been left out.\n\nThe reasons given were these. Retail inflation had risen above the upper tolerance limit of 6 per cent, set by the inflation-targeting framework, in October. According to a report quoting the Governor’s statement, this had made price pressures “more entrenched and broad-based”. The pressure came mainly from food, fuel and related commodities, but core inflation, which leaves out the volatile items, had also risen steadily. The committee projected consumer inflation of 5.3 per cent for the year, with risks evenly balanced, yet expected it to stay at or near 6 per cent for the next three quarters. Growth, by contrast, was projected at 7.5 per cent for the year, with the caveat that it might moderate somewhat in the second half because of weak rural demand. The picture is one of inflation that is too high and growth that is strong but not uniformly so.\n\nAn apparent puzzle lies in the inflation numbers. A projection of 5.3 per cent for the year seems comfortable when set beside a tolerance limit of 6, and it is difficult to reconcile with an expectation of about 6 per cent for three consecutive quarters. The answer is that an annual average conceals the path. Where inflation was low early in the year and is high late in it, the average can sit below the limit while the current rate is above it, and the second figure is the one that shapes behaviour. Households and firms form expectations from the prices they pay now, not from an average that includes months already past. A committee concerned with expectations will therefore give more weight to the recent and prospective readings than to the annual figure, and the larger hike is consistent with that weighting.\n\nWhy act by 50 and not by 25? One argument is that of front-loading. Monetary policy works with a lag, and the effect of a rate rise on prices comes months later. If inflation is judged to be becoming entrenched, a series of small steps risks letting expectations settle at a higher level before the policy has had any effect, and a single larger step may achieve with less total tightening what many small ones would achieve more slowly. The cost of this approach is that a larger step may overshoot, depressing demand more than the circumstances require, especially where, as here, part of the inflation comes from supply sources such as food and fuel, which interest rates do not directly affect. Critics of the larger move would say that rates cannot make crops grow or lower the price of crude, and that the committee has accepted a real cost to demand for a limited benefit.\n\nDefenders would reply that the supply-side explanation is incomplete. Rising core inflation suggests that the pressure is not confined to the volatile items, and that price increases are spreading through the economy. Once that happens, the origin of the first shock matters less than the fact that wages and prices are beginning to follow one another upward. On this view, the committee was not trying to lower the price of crude but to prevent a food-and-fuel shock from becoming a general rise in the cost of everything. The disagreement between the two camps is therefore partly an empirical one, about how far the spread has gone, and the available reports do not settle it.\n\nThe reaction of markets adds a further twist. One report said that a leading banking index rose by more than a thousand points on the day of the announcement, despite the hike being larger than most had expected. That would seem odd if a bigger rate rise were simply bad news for lenders and borrowers. A plausible explanation is that markets value certainty and credibility. A committee that moves decisively reduces the chance that it will have to move repeatedly, and it signals that it takes its inflation mandate seriously. The surprise was in the size, but the information conveyed was that the uncertainty about the committee’s resolve had been reduced. This is one report’s account of the market reaction, however, and the passage does not claim that this was the cause of the rise.\n\nAnother report said that the same policy cut the minimum daily cash reserve ratio requirement for banks from 99 per cent to 90 per cent, and that this single account should be treated with caution. If correct, it means that the central bank tightened the price of money while loosening one of the conditions on the supply of it, a combination that looks contradictory only if monetary policy is thought to have one lever. The rate sets the cost of borrowing; the reserve requirement affects how easily banks can manage their daily liquidity. A central bank may reasonably wish to make borrowing more expensive while ensuring that the banking system does not suffer unnecessary strain in meeting its daily obligations. The lesson of the whole episode is that a rate decision is a message as well as an instrument, and that to read it well one must ask not only how large it was but also what it was meant to tell different audiences, and what else was done on the same day.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best captures the central point of the passage?",
+        "options": [
+          "A) The RBI’s 50-basis-point hike was clearly wrong, because inflation arises mainly from food and fuel, which interest rates cannot affect in any way.",
+          "B) A rate decision is a message as well as an instrument, so one must ask why the larger move was chosen and what it tells different audiences.",
+          "C) The RBI raised the repo rate to 6 per cent only because markets expected 25 basis points and the Governor wished to surprise them.",
+          "D) Annual inflation projections are meaningless, so the committee should have ignored them altogether and used only the latest monthly reading of inflation."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The passage weighs the arguments for and against the larger hike, the market reaction and the liquidity move, and concludes that a rate decision is a message as well as an instrument.<br><br>• <strong>Why Option A is Wrong:</strong> The author presents critics and defenders and does not call the hike wrong.<br><br>• <strong>Why Option C is Wrong:</strong> The surprise is mentioned, but the passage gives reasons based on inflation expectations and does not say the aim was to surprise.<br><br>• <strong>Why Option D is Wrong:</strong> The author says the average conceals the path, not that projections are meaningless.<br><br><strong>💡 Approach:</strong> Central point: choose the thesis that holds the whole argument, not one strand."
+      },
+      {
+        "id": "q2",
+        "question": "How does the passage reconcile a 5.3 per cent annual inflation projection with an expectation of roughly 6 per cent for the next three quarters?",
+        "options": [
+          "A) By noting that an annual average can sit below the limit while current rates stay above",
+          "B) By showing that the projection of 5.3 per cent was an error which the committee later corrected in its statement",
+          "C) By arguing that inflation will fall sharply in the final quarter, which will bring the average below the limit",
+          "D) By claiming that the tolerance limit of 6 per cent does not apply to projections made by the committee"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The passage says an annual average conceals the path: low early and high late gives a low average and a high current rate, and expectations follow the latter.<br><br>• <strong>Why Option B is Wrong:</strong> No correction is mentioned.<br><br>• <strong>Why Option C is Wrong:</strong> The passage does not predict a sharp fall in the last quarter.<br><br>• <strong>Why Option D is Wrong:</strong> The passage makes no such claim about the limit.<br><br><strong>💡 Approach:</strong> Inference/explanation: the passage’s own resolution is the average-versus-path point."
+      },
+      {
+        "id": "q3",
+        "question": "The author mentions that rate rises cannot make crops grow or lower the price of crude in order to:",
+        "options": [
+          "A) prove that the committee was wrong to raise rates by 50 basis points when it could have raised them by 25",
+          "B) show that the Governor has misunderstood the sources of inflation in the economy and has ignored food prices",
+          "C) state the critics’ strongest objection, which defenders answer by citing rising core inflation",
+          "D) argue that the central bank should have used the cash reserve ratio and not the repo rate to control prices"
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The sentence is presented as what critics would say, and the next paragraph gives the defenders’ reply.<br><br>• <strong>Why Option A is Wrong:</strong> It is a critics’ point and not the author’s verdict.<br><br>• <strong>Why Option B is Wrong:</strong> The Governor’s statement acknowledged food and fuel as drivers.<br><br>• <strong>Why Option D is Wrong:</strong> The reserve-ratio point appears later and is not presented as an alternative to the rate.<br><br><strong>💡 Approach:</strong> Function: identify whose voice the sentence is in and what follows it."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the defenders’ argument that the hike was needed to stop a supply shock from becoming general inflation?",
+        "options": [
+          "A) Core inflation has been steady and low for two years, and wage growth remains modest.",
+          "B) Households report that they expect prices to keep rising, and many firms say they plan to raise their own prices in coming months.",
+          "C) Economists had been divided before the meeting on whether the committee would raise rates by 25 or by 50 basis points.",
+          "D) Monetary policy is known to work with a lag, so the effect of the October rise may not yet be visible in the data."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The defenders rely on rising core inflation and spreading price increases. If core inflation is steady and wages modest, there is no sign of spread.<br><br>• <strong>Why Option B is Wrong:</strong> This supports the spreading-inflation view.<br><br>• <strong>Why Option C is Wrong:</strong> Disagreement among economists does not bear on whether a spread has occurred.<br><br>• <strong>Why Option D is Wrong:</strong> Lags bear on timing, and if anything support caution about judging the earlier rise.<br><br><strong>💡 Approach:</strong> Weaken: remove the evidence on which the defenders’ case depends."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s account of why markets might have welcomed a bigger-than-expected hike is best paralleled by which of the following?",
+        "options": [
+          "A) A doctor’s decisive treatment reassures patients because it lowers the chance that repeated treatments will be needed later.",
+          "B) A restaurant raises its prices more than its rivals, and customers are pleased because the food then tastes better.",
+          "C) A teacher announces an unexpected test, and pupils are glad because they now have less time left to prepare.",
+          "D) A bank lowers its deposit rate suddenly, and savers are delighted because their returns are reduced from the following month."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> A bigger-than-expected move that reduces uncertainty about the need to move again is like decisive treatment that reduces the chance of repeats.<br><br>• <strong>Why Option B is Wrong:</strong> There is no credibility or repeated-action logic in this case.<br><br>• <strong>Why Option C is Wrong:</strong> The reaction in this case does not follow from reduced uncertainty.<br><br>• <strong>Why Option D is Wrong:</strong> The reaction in this case is illogical, unlike the passage’s reasoning.<br><br><strong>💡 Approach:</strong> Parallel: abstract to ‘a larger single step reduces the expectation of repeated steps’."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) The reserve-ratio report, if correct, means that the central bank’s policy was contradictory and therefore ineffective in controlling inflation.",
+          "B) A rate decision should be judged only by its size, because the signals it sends are of no interest to those who borrow.",
+          "C) A rate rise and a looser reserve rule can coexist, since they act on borrowing cost and bank liquidity.",
+          "D) Markets always react to central bank decisions in the same direction as the economists who predicted the decision."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The final paragraph says the combination looks contradictory only if policy is thought to have one lever.<br><br>• <strong>Why Option A is Wrong:</strong> The author rejects the idea that the combination is contradictory.<br><br>• <strong>Why Option B is Wrong:</strong> The author says one must ask what the decision was meant to tell different audiences.<br><br>• <strong>Why Option D is Wrong:</strong> The passage describes a case where markets reacted against the expected direction, so “always” is wrong.<br><br><strong>💡 Approach:</strong> Agree-with: the final paragraph answers it; absolutes are traps."
+      }
+    ]
   }
 ]
