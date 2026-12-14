@@ -3254,5 +3254,246 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The passage says results are not yet in and that the trial is incomplete.<br><br>• <strong>Why Option A is Wrong:</strong> This is stated in the opening paragraph.<br><br>• <strong>Why Option B is Wrong:</strong> This is stated in the opening paragraph.<br><br>• <strong>Why Option C is Wrong:</strong> This is stated in the sixth paragraph.<br><br><strong>💡 Approach:</strong> EXCEPT: three options are in the passage; one reverses a fact."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Tax Cuts and the Question to India Inc: Who Owes What?",
+    "genre": "Current Affairs / Economics & Public Policy",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1048 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "quid pro quo",
+          "type": "noun",
+          "def": "Something given in return for something else",
+          "ex": "The tax cut carried an implied quid pro quo.",
+          "meaning": "Something given in return for something else",
+          "example": "The tax cut carried an implied quid pro quo."
+        },
+        {
+          "word": "forgo",
+          "type": "verb",
+          "def": "To go without; to give up",
+          "ex": "The treasury will forgo revenue.",
+          "meaning": "To go without; to give up",
+          "example": "The treasury will forgo revenue."
+        },
+        {
+          "word": "windfall",
+          "type": "noun",
+          "def": "An unexpected gain, often money",
+          "ex": "Lower tax became a windfall for owners.",
+          "meaning": "An unexpected gain, often money",
+          "example": "Lower tax became a windfall for owners."
+        },
+        {
+          "word": "complacent",
+          "type": "adjective",
+          "def": "Smug and uncritical; satisfied with the situation",
+          "ex": "Firms grew complacent about the home market.",
+          "meaning": "Smug and uncritical; satisfied with the situation",
+          "example": "Firms grew complacent about the home market."
+        },
+        {
+          "word": "pecuniary",
+          "type": "adjective",
+          "def": "Relating to money",
+          "ex": "The pecuniary benefit stayed with owners.",
+          "meaning": "Relating to money",
+          "example": "The pecuniary benefit stayed with owners."
+        },
+        {
+          "word": "exhort",
+          "type": "verb",
+          "def": "To urge strongly",
+          "ex": "The Prime Minister exhorted firms to hire.",
+          "meaning": "To urge strongly",
+          "example": "The Prime Minister exhorted firms to hire."
+        },
+        {
+          "word": "rhetoric",
+          "type": "noun",
+          "def": "Language meant to persuade, often lacking substance",
+          "ex": "Without data the debate became rhetoric.",
+          "meaning": "Language meant to persuade, often lacking substance",
+          "example": "Without data the debate became rhetoric."
+        },
+        {
+          "word": "discretionary",
+          "type": "adjective",
+          "def": "Available for use at one’s own judgment",
+          "ex": "Discretionary spending rose with incomes.",
+          "meaning": "Available for use at one’s own judgment",
+          "example": "Discretionary spending rose with incomes."
+        },
+        {
+          "word": "beholden",
+          "type": "adjective",
+          "def": "Owing something to another",
+          "ex": "Firms are not beholden to the state.",
+          "meaning": "Owing something to another",
+          "example": "Firms are not beholden to the state."
+        },
+        {
+          "word": "bellwether",
+          "type": "noun",
+          "def": "An indicator of future trends",
+          "ex": "Wages are a bellwether of the economy.",
+          "meaning": "An indicator of future trends",
+          "example": "Wages are a bellwether of the economy."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "carrot and stick",
+          "def": "A mix of reward and punishment to influence behaviour",
+          "ex": "The policy offered a carrot but no stick.",
+          "meaning": "A mix of reward and punishment to influence behaviour",
+          "example": "The policy offered a carrot but no stick."
+        },
+        {
+          "idiom": "put on the spot",
+          "def": "To force someone to answer an awkward question",
+          "ex": "The speech put industry on the spot.",
+          "meaning": "To force someone to answer an awkward question",
+          "example": "The speech put industry on the spot."
+        },
+        {
+          "idiom": "a bitter pill to swallow",
+          "def": "Something unpleasant that must be accepted",
+          "ex": "Weak wage data were a bitter pill to swallow.",
+          "meaning": "Something unpleasant that must be accepted",
+          "example": "Weak wage data were a bitter pill to swallow."
+        },
+        {
+          "idiom": "have a stake in",
+          "def": "To have an interest in the outcome",
+          "ex": "Workers have a stake in profits.",
+          "meaning": "To have an interest in the outcome",
+          "example": "Workers have a stake in profits."
+        },
+        {
+          "idiom": "pay lip service",
+          "def": "To profess support without acting on it",
+          "ex": "Some firms pay lip service to hiring.",
+          "meaning": "To profess support without acting on it",
+          "example": "Some firms pay lip service to hiring."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "pass on",
+          "def": "To transfer to another",
+          "ex": "Firms did not pass on the benefit.",
+          "meaning": "To transfer to another",
+          "example": "Firms did not pass on the benefit."
+        },
+        {
+          "verb": "account for",
+          "def": "To explain or make up a part",
+          "ex": "Profits account for the gap.",
+          "meaning": "To explain or make up a part",
+          "example": "Profits account for the gap."
+        },
+        {
+          "verb": "follow through",
+          "def": "To carry out fully",
+          "ex": "Few firms followed through on promises.",
+          "meaning": "To carry out fully",
+          "example": "Few firms followed through on promises."
+        },
+        {
+          "verb": "hold back",
+          "def": "To restrain or withhold",
+          "ex": "Weak demand held back hiring.",
+          "meaning": "To restrain or withhold",
+          "example": "Weak demand held back hiring."
+        },
+        {
+          "verb": "make up for",
+          "def": "To compensate for",
+          "ex": "Higher profits cannot make up for low pay.",
+          "meaning": "To compensate for",
+          "example": "Higher profits cannot make up for low pay."
+        }
+      ]
+    },
+    "passage": "At the annual general meeting of the Federation of Indian Chambers of Commerce and Industry in New Delhi on 19 November 2026, Prime Minister Narendra Modi put two questions to the assembled business leaders: “Did you hire more employees? Did you increase their salaries?” According to press reports, he also invited them to “write to me openly”, urged them to examine their contribution to investment and jobs, and cautioned them against relying only on India’s large consumer market. The questions refer to a decision taken seven years earlier. In September 2019 the government cut the basic corporate tax rate from 30 per cent to 22 per cent, and the reports note that individuals earning up to twelve lakh rupees a year have since received income-tax relief. The questions raise an issue that outlasts the speech: when a government gives up revenue in order to help business, what may it fairly expect in return, and how would anyone know whether it has received it?\n\nA columnist for Moneylife, writing on 24 November, argued that the Prime Minister was right to fault industry for weak wage growth and weak job creation, but that the government shared the blame. She wrote that the 2019 cut had been presented as a stimulus to growth, yet had mainly lifted profits and share prices. She cited, with attribution to the Economic Survey for 2024-25, a figure that deserves close attention: corporate profits grew by 22.3 per cent in 2023-24, while employment grew by only 1.5 per cent. She also reported that the Finance Minister had estimated the revenue forgone, from the corporate cut and other relief, at about 1.45 lakh crore rupees, and that the benchmark share index rose by 5.3 per cent on the day the cut was announced. These figures are the columnist’s, drawn from the sources she names, and have not been independently checked for this passage.\n\nThe figures suggest an inference, but not as strong an inference as they appear to. A profit growth of 22.3 per cent beside employment growth of 1.5 per cent does indicate that, in that year, the gains of firms were not matched by gains in hiring. It does not show that the tax cut caused the gap. Profits rise for many reasons: falling input costs, rising demand, improved efficiency, or a recovery from a poor previous year. A cut in the rate of tax raises the profit that remains after tax, but it does not obviously increase the profit that is earned before tax, and the Survey figure, as quoted, does not say which of these was measured. A single year, moreover, can be an unrepresentative one. To test the claim that the cut had failed to produce jobs, one would need to compare the years since 2019 with a plausible account of what would have happened without it, and that comparison is the difficult part.\n\nThe defence that industry might offer, though the reports do not record that it did so, would run along these lines. A cut in the corporate tax rate is designed to raise the return on investment, and its main intended channel is to encourage firms to build capacity, which in time creates jobs. On this view, it is a mistake to expect wage rises to follow directly from lower tax. Wages in a firm depend on the productivity of its workers, on the supply of labour available to it, and on its competitive position, and a firm that raises pay beyond what these allow will lose to rivals. The government’s own expectation, in other words, may have mistaken the mechanism: the tax cut was meant to work by investment, and the question about salaries asks it to work by generosity.\n\nThe critics’ reply is that the defence concedes the point. If the intended channel is investment, then the question is whether investment rose, and the Prime Minister’s warning against reliance on the domestic consumer base suggests that he doubts that it did to the extent hoped. Where firms enjoy a large market without needing to expand, they have little reason to invest, and a tax cut then simply increases what owners can distribute or retain. That is the sense in which an economist might say that income is shifting from wages towards profits: not that firms have behaved improperly, but that the share of output going to capital has grown against the share going to labour. Whether that has happened to any large extent in India is an empirical matter on which a column and a speech cannot settle the question, and the passage does not claim that it has.\n\nOne feature of the episode is its unusual form of accountability. The Prime Minister did not announce a penalty or a new rule. He asked a question in public, and invited a written reply. It is a method that relies on reputation. A firm that has hired and raised pay can say so with pride, and one that has not faces the discomfort of being observed. The weakness is that such a method can produce answers that are impossible to compare: each firm may describe its own record in its own terms, and without common measures the exercise becomes one of rhetoric. The columnist’s suggestion that officials should face the same consequences as companies points to the other side of the same difficulty, which is that no one is currently required to report in a standard way what became of the revenue given up.\n\nThe case therefore carries a lesson that does not depend on one’s view of the 2019 decision. A policy is best judged against the mechanism by which it was supposed to work, and this requires that the mechanism be stated in advance, in terms that can be measured. If a tax cut is to be justified by investment and jobs, then investment and jobs, not profits or share prices, are the numbers by which it should be assessed, over a period long enough to separate its effect from other changes. A government that declines to specify the test, and then complains that the result is not what it wanted, has made a mistake that is partly its own. So has an industry that accepts the benefit while denying that any obligation came with it.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best expresses the central argument of the passage?",
+        "options": [
+          "A) The 2019 corporate tax cut was a failure, since profits rose by 22.3 per cent while employment rose by only 1.5 per cent in 2023-24.",
+          "B) Industry has been irresponsible in its use of the tax cut, and the government should therefore impose penalties on firms that failed to raise wages.",
+          "C) A policy should be judged against a stated, measurable mechanism, so the tax cut’s test is investment and jobs, not profits or share prices.",
+          "D) The Prime Minister’s questions to industry were unfair, because wages in any firm depend only on productivity and are never a matter for policy."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The final paragraph says a policy is best judged against its mechanism, stated in advance and measurable; investment and jobs are the relevant numbers.<br><br>• <strong>Why Option A is Wrong:</strong> The passage says the figures do not prove the cut caused the gap; “failure” is overreach.<br><br>• <strong>Why Option B is Wrong:</strong> No penalty is proposed, and the passage says the firms are not accused of improper behaviour.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says wages depend on several factors, but does not say they are only productivity or that policy has no relevance.<br><br><strong>💡 Approach:</strong> Central argument: take the thesis that survives both sides; verdicts and absolutes are traps."
+      },
+      {
+        "id": "q2",
+        "question": "According to the passage, why is the comparison of 22.3 per cent profit growth with 1.5 per cent employment growth weaker evidence than it appears?",
+        "options": [
+          "A) It covers one year and shows no cause, since profits rise for many reasons",
+          "B) It was taken from the Economic Survey, which is known to publish incorrect figures about profits in every year",
+          "C) It shows that employment grew faster than profits, which contradicts the claim that the benefits went to owners",
+          "D) It measures profits only before tax, so the effect of the tax cut cannot appear in any of the numbers"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The third paragraph says one year may be unrepresentative and that profits rise for many reasons, so causation is not shown.<br><br>• <strong>Why Option B is Wrong:</strong> The passage does not say the Survey is unreliable; it says the figures are not independently checked.<br><br>• <strong>Why Option C is Wrong:</strong> Profit growth was higher than employment growth, not lower.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says the Survey figure does not say which measure was used; it does not say before tax.<br><br><strong>💡 Approach:</strong> Detail/inference: use the stated reasons, not invented ones."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s statement that the government’s expectation “may have mistaken the mechanism” is best understood as meaning that:",
+        "options": [
+          "A) the government wished to cut taxes for firms and made a mistake in the arithmetic of the revenue that it would forgo",
+          "B) the cut was intended to raise salaries directly, and firms ignored this intention because they preferred to raise dividends",
+          "C) industry had misread the speech and believed that a new tax would be imposed on firms that did not raise wages",
+          "D) the cut was meant to work through investment, but the question assumes it would work through wages"
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The paragraph says the cut was designed to work by raising investment returns, while the salaries question expects it to work by generosity.<br><br>• <strong>Why Option A is Wrong:</strong> The passage reports a revenue estimate but alleges no arithmetic mistake.<br><br>• <strong>Why Option B is Wrong:</strong> The passage says the mechanism was investment, not direct salary rises.<br><br>• <strong>Why Option C is Wrong:</strong> No such misreading by industry is reported.<br><br><strong>💡 Approach:</strong> Inference: identify the two mechanisms contrasted in the paragraph."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the critics’ claim that the tax cut mainly raised what owners retain and did not lead to investment?",
+        "options": [
+          "A) Share prices rose by more than five per cent on the day the cut was announced, as markets responded to the change in the tax rate.",
+          "B) Business investment rose sharply after 2019, mostly among firms that gained most from the cut.",
+          "C) Employment in industry grew slowly in the year 2023-24, and many firms said that they had no plans to hire in the near future.",
+          "D) The Finance Minister estimated that the government would give up about 1.45 lakh crore rupees in revenue because of the cut."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> If investment rose sharply, especially among the main beneficiaries, the claim that the cut mainly raised retained profits is weakened.<br><br>• <strong>Why Option A is Wrong:</strong> A share-price rise is consistent with the critics’ view.<br><br>• <strong>Why Option C is Wrong:</strong> Slow hiring is consistent with the critics’ view.<br><br>• <strong>Why Option D is Wrong:</strong> A revenue estimate does not speak to whether investment resulted.<br><br><strong>💡 Approach:</strong> Weaken: provide evidence that investment, the intended channel, did respond."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s concern about asking firms to describe their own records is most closely paralleled by which of the following?",
+        "options": [
+          "A) Pupils grade their own papers in terms they prefer, so marks cannot be compared.",
+          "B) A bus company publishes its timetable and the exact times of departure for every route that it operates in the city.",
+          "C) A hospital is inspected every year by an independent body that uses the same checklist for all hospitals in the state.",
+          "D) A school asks all pupils to sit one common examination, and the marks are published in a standard format for everyone."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> Self-reporting without common measures produces records that cannot be compared. Self-graded papers do the same.<br><br>• <strong>Why Option B is Wrong:</strong> Publishing a timetable is a standard, checkable record, the opposite case.<br><br>• <strong>Why Option C is Wrong:</strong> A common checklist is a common measure.<br><br>• <strong>Why Option D is Wrong:</strong> A common examination and a standard format are common measures.<br><br><strong>💡 Approach:</strong> Parallel: abstract the skeleton (self-reporting without a common yardstick)."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) Profits and share prices are the best measures of a tax cut’s success, because they show how markets judge a policy.",
+          "B) A government that gives up revenue should expect nothing in return, since firms owe no obligations to the public at all.",
+          "C) A government should state a measurable test in advance, and industry cannot take the benefit while denying obligation.",
+          "D) The tax cut of 2019 has been proved to have caused the shift of income from wages towards profits in the economy."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The last paragraph says the government has made a partly self-inflicted mistake by not specifying the test, and that industry also errs in denying any obligation.<br><br>• <strong>Why Option A is Wrong:</strong> The author says investment and jobs, not profits or share prices, should be the measure.<br><br>• <strong>Why Option B is Wrong:</strong> The author says industry errs in accepting the benefit while denying any obligation.<br><br>• <strong>Why Option D is Wrong:</strong> The author says the passage does not claim that the shift has happened to any large extent, and no proof is offered.<br><br><strong>💡 Approach:</strong> Agree-with: the final paragraph sets the author’s position; absolutes and proofs are traps."
+      }
+    ]
   }
 ]
