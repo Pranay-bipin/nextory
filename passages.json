@@ -3495,5 +3495,246 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The last paragraph says the government has made a partly self-inflicted mistake by not specifying the test, and that industry also errs in denying any obligation.<br><br>• <strong>Why Option A is Wrong:</strong> The author says investment and jobs, not profits or share prices, should be the measure.<br><br>• <strong>Why Option B is Wrong:</strong> The author says industry errs in accepting the benefit while denying any obligation.<br><br>• <strong>Why Option D is Wrong:</strong> The author says the passage does not claim that the shift has happened to any large extent, and no proof is offered.<br><br><strong>💡 Approach:</strong> Agree-with: the final paragraph sets the author’s position; absolutes and proofs are traps."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-11",
+    "date": "2026-12-11",
+    "title": "The River That Runs Low: When the Ganges Treaty Lapses",
+    "genre": "Current Affairs / International Relations & Resources",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1101 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "riparian",
+          "type": "adjective",
+          "def": "Relating to the banks of a river; of a state sharing a river",
+          "ex": "Riparian states must share the river.",
+          "meaning": "Relating to the banks of a river; of a state sharing a river",
+          "example": "Riparian states must share the river."
+        },
+        {
+          "word": "abeyance",
+          "type": "noun",
+          "def": "A state of temporary disuse or suspension",
+          "ex": "The treaty may be held in abeyance.",
+          "meaning": "A state of temporary disuse or suspension",
+          "example": "The treaty may be held in abeyance."
+        },
+        {
+          "word": "recourse",
+          "type": "noun",
+          "def": "A source of help in a difficulty",
+          "ex": "Without arbitration, there is little recourse.",
+          "meaning": "A source of help in a difficulty",
+          "example": "Without arbitration, there is little recourse."
+        },
+        {
+          "word": "equitable",
+          "type": "adjective",
+          "def": "Fair and impartial",
+          "ex": "They sought an equitable distribution.",
+          "meaning": "Fair and impartial",
+          "example": "They sought an equitable distribution."
+        },
+        {
+          "word": "apportion",
+          "type": "verb",
+          "def": "To divide and allocate in shares",
+          "ex": "The treaty apportions flow by bands.",
+          "meaning": "To divide and allocate in shares",
+          "example": "The treaty apportions flow by bands."
+        },
+        {
+          "word": "reciprocity",
+          "type": "noun",
+          "def": "The practice of exchanging things for mutual benefit",
+          "ex": "Cooperation depends on reciprocity.",
+          "meaning": "The practice of exchanging things for mutual benefit",
+          "example": "Cooperation depends on reciprocity."
+        },
+        {
+          "word": "lapse",
+          "type": "verb",
+          "def": "To expire or come to an end",
+          "ex": "The agreement will lapse in December.",
+          "meaning": "To expire or come to an end",
+          "example": "The agreement will lapse in December."
+        },
+        {
+          "word": "contingent",
+          "type": "adjective",
+          "def": "Dependent on something else",
+          "ex": "The guarantee is contingent on review.",
+          "meaning": "Dependent on something else",
+          "example": "The guarantee is contingent on review."
+        },
+        {
+          "word": "stipulation",
+          "type": "noun",
+          "def": "A condition required as part of an agreement",
+          "ex": "The stipulation was never met.",
+          "meaning": "A condition required as part of an agreement",
+          "example": "The stipulation was never met."
+        },
+        {
+          "word": "salient",
+          "type": "adjective",
+          "def": "Most noticeable or important",
+          "ex": "The salient fact is the lack of arbitration.",
+          "meaning": "Most noticeable or important",
+          "example": "The salient fact is the lack of arbitration."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "the ball is in someone’s court",
+          "def": "It is up to that person to act next",
+          "ex": "The ball is now in India’s court.",
+          "meaning": "It is up to that person to act next",
+          "example": "The ball is now in India’s court."
+        },
+        {
+          "idiom": "hold water",
+          "def": "To be valid or reasonable",
+          "ex": "The argument does not hold water.",
+          "meaning": "To be valid or reasonable",
+          "example": "The argument does not hold water."
+        },
+        {
+          "idiom": "a bone of contention",
+          "def": "A subject of dispute",
+          "ex": "Water has long been a bone of contention.",
+          "meaning": "A subject of dispute",
+          "example": "Water has long been a bone of contention."
+        },
+        {
+          "idiom": "mend fences",
+          "def": "To repair a damaged relationship",
+          "ex": "Both sides must mend fences.",
+          "meaning": "To repair a damaged relationship",
+          "example": "Both sides must mend fences."
+        },
+        {
+          "idiom": "dig in one’s heels",
+          "def": "To refuse to change one’s position",
+          "ex": "Both governments dug in their heels.",
+          "meaning": "To refuse to change one’s position",
+          "example": "Both governments dug in their heels."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "run dry",
+          "def": "To stop flowing or being supplied",
+          "ex": "The river runs dry in spring.",
+          "meaning": "To stop flowing or being supplied",
+          "example": "The river runs dry in spring."
+        },
+        {
+          "verb": "draw on",
+          "def": "To use as a resource",
+          "ex": "Many users draw on the Ganges.",
+          "meaning": "To use as a resource",
+          "example": "Many users draw on the Ganges."
+        },
+        {
+          "verb": "hand over",
+          "def": "To give up control of something",
+          "ex": "India will not hand over control of the barrage.",
+          "meaning": "To give up control of something",
+          "example": "India will not hand over control of the barrage."
+        },
+        {
+          "verb": "fall back on",
+          "def": "To turn to when other options fail",
+          "ex": "They fell back on custom.",
+          "meaning": "To turn to when other options fail",
+          "example": "They fell back on custom."
+        },
+        {
+          "verb": "tide over",
+          "def": "To help through a difficult period",
+          "ex": "A short extension could tide over the dry season.",
+          "meaning": "To help through a difficult period",
+          "example": "A short extension could tide over the dry season."
+        }
+      ]
+    },
+    "passage": "The Ganges Water Sharing Treaty, signed by India and Bangladesh in 1996 for a period of thirty years, expired on 12 December 2026. According to reports published on 11 December by Outlook India and The Quint, no replacement had been agreed and no formal negotiation on one had begun. The treaty governs the water that India diverts and releases at the Farakka Barrage, a short way upstream of the Bangladesh border, during the dry season from 1 January to 31 May. Both reports describe a dispute in which each government has a coherent case and in which the real question is less who is right than who bears the risk when the river runs low. This passage examines how the treaty distributed that risk, why a lapse matters, and why the two governments describe the same facts so differently. The details below come from those two reports and, where they differ in small respects, the passage follows the more specific account.\n\nThe treaty does not allocate a fixed quantity of water per year, which would be a simple arrangement, but a formula based on the flow actually available at Farakka in each ten-day period. According to the reports, when the flow is 70,000 cusecs or less, the two countries share it equally. When it lies between 70,000 and 75,000, Bangladesh receives 35,000 cusecs and India the remainder. When it exceeds 75,000, India receives 40,000 and Bangladesh the balance. A flow-based formula has an important property: it shares scarcity as well as plenty. When the river is full, each side gets more; when it is low, each side gets less. Neither is promised a number that the river cannot supply. That is what makes the arrangement fair in a certain sense and also what makes it fragile, since a country that is poorly placed to cope with a low flow may regard equal sharing of a small quantity as unequal in its effects.\n\nThe treaty adds two protections for the critical weeks. For three alternate ten-day periods between 11 March and 10 May, each country is guaranteed 35,000 cusecs, and a flow below 50,000 cusecs obliges the two sides to consult urgently. The reports also describe a review clause, calling for a review every five years, and a provision that, if adjustments cannot be agreed after a review, India must release at least ninety per cent of Bangladesh’s calculated share. Outlook India adds that this is a conditional commitment and not an unconditional minimum. This last point is the centre of Bangladesh’s concern. An earlier arrangement, agreed in 1977, is said to have guaranteed Bangladesh at least eighty per cent of its scheduled share under specified conditions. Dhaka’s Water Resources Minister has proposed a new treaty with a similar guarantee clause, speaking, in the words reported, as a country that is “lower riparian”, which is to say downstream.\n\nIndia’s position, as described, is that a formula negotiated thirty years ago needs revision. The demands on the Ganges basin have grown: agriculture, industry, towns, power generation and the navigation needs of the port of Kolkata all draw on the river, and states such as Bihar and West Bengal have their own claims. The reports note that Bihar has opposed renewal on current terms. New Delhi also points to the Joint Rivers Commission, set up in 1972, as the proper forum for discussion, and a reply from India’s Jal Shakti Minister on 4 December reportedly affirmed cooperation without mentioning the treaty. The head of Bangladesh’s technical committee has said that “the ball is now in their court”. Each statement, taken separately, is reasonable. The Indian government could not responsibly commit water on terms that ignore growth in demand; the Bangladeshi government could not responsibly accept terms that leave it without protection when the river is low.\n\nTwo structural features make the lapse more consequential than an ordinary expiry. According to The Quint, unlike the 1960 Indus Waters Treaty, the Ganges treaty has no provision for arbitration or adjudication; disputes go to a Joint Committee, then to the Joint Rivers Commission, and then to the governments themselves. A treaty that relies entirely on negotiation depends on both parties wishing to negotiate, so that when one party declines to engage, nothing in the instrument compels it. In addition, the same report says that neither country belongs to the 1997 United Nations convention on shared watercourses, which would otherwise offer general rules. The absence of both means that, once the treaty lapses, there is no agreed standard to which either side can point other than custom and goodwill. Whether goodwill is enough is itself a matter on which the two governments disagree.\n\nThe reports also record disagreement over what the data show. A 2019 study, cited in The Quint, found that Bangladesh received less than its guaranteed allocation in the critical dry periods about two-thirds of the time, over the years from 1997 to 2016. A Bangladeshi engineer is quoted as saying that dry-season flow at one gauging point has fallen from about 6,500 cusecs to about 400. These figures, if correct, would support the view that the formula has not protected the downstream country. Defenders of the Indian position might reply that they show the effect of a declining river, and of other causes of low flow, and not of bad faith or a flaw in the treaty. A treaty cannot allocate water that does not arrive, and a quarrel over whether the shortfall is due to the instrument or to the river is difficult to settle without agreed data. Even the former Indian prime minister who signed the treaty has urged that the historical flow records be reassessed.\n\nA political scientist cited by The Quint, Ashok Swain, is reported as saying that the obstacle is “political rather than hydrological”, and as suggesting that India has more to lose than Bangladesh if the treaty is allowed to lapse. That is one opinion, and the other reports do not endorse it. What the episode illustrates in general is that long-term arrangements for shared resources face a difficulty which short-term ones do not: they bind the parties to a world they cannot foresee. Thirty years is long enough for demand, climate and politics to change beyond recognition, and the renegotiation that results is as much a contest over how to divide the risk of the unknown as over water. The best arrangements, which are those that survive such change, tend to contain clear review procedures, agreed data and a method of settling disputes, and the lapse of this one shows how much depends on those features being present.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best captures the central point of the passage?",
+        "options": [
+          "A) India is wholly responsible for the lapse, because it has refused to negotiate and has ignored every request made by Bangladesh over the past year.",
+          "B) Both positions are reasonable; the dispute is over who bears low-flow risk, and the treaty lacks tools to settle it.",
+          "C) The treaty was always unworkable, since a formula based on flow cannot allocate water fairly between a downstream country and an upstream country.",
+          "D) Bangladesh’s data prove that India has acted in bad faith, and the lapse of the treaty will therefore end all cooperation over shared rivers."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The passage presents each side’s case as coherent, frames the dispute as one about risk when flows are low, and stresses the lack of arbitration and agreed data.<br><br>• <strong>Why Option A is Wrong:</strong> The author says each statement is reasonable and does not assign sole blame.<br><br>• <strong>Why Option C is Wrong:</strong> The author says the flow-based formula has the property of sharing scarcity as well as plenty; “unworkable” is not claimed.<br><br>• <strong>Why Option D is Wrong:</strong> The author says defenders may attribute the shortfall to a declining river and does not claim proof of bad faith.<br><br><strong>💡 Approach:</strong> Central point: the balanced thesis wins; blame and absolutes are traps."
+      },
+      {
+        "id": "q2",
+        "question": "If the treaty formula described in the passage applied to a ten-day period in which the flow at Farakka was 80,000 cusecs, the allocation would be:",
+        "options": [
+          "A) India 45,000 cusecs and Bangladesh 35,000 cusecs, because Bangladesh’s share is fixed in the middle band",
+          "B) India 35,000 cusecs and Bangladesh 45,000 cusecs, because the lower riparian country receives the larger share above the bands",
+          "C) India 50,000 cusecs and Bangladesh 30,000 cusecs, because the exact flow exceeds 75,000 by a margin of five thousand",
+          "D) India 40,000 cusecs and Bangladesh 40,000 cusecs, the balance after India’s share"
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> Above 75,000, India receives 40,000 and Bangladesh the balance, 80,000 − 40,000 = 40,000.<br><br>• <strong>Why Option A is Wrong:</strong> The fixed 35,000 for Bangladesh applies only between 70,000 and 75,000.<br><br>• <strong>Why Option B is Wrong:</strong> The formula gives India 40,000 above 75,000, not 35,000.<br><br>• <strong>Why Option C is Wrong:</strong> India’s share above 75,000 is 40,000, not 50,000.<br><br><strong>💡 Approach:</strong> Numerical inference: locate the band (above 75,000) and apply the rule."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s statement that a flow-based formula is “fair in a certain sense and also fragile” suggests that:",
+        "options": [
+          "A) it shares plenty and scarcity equally, but equal shares may be unequal in effect",
+          "B) it guarantees each country a fixed quantity every year, and the river’s supply cannot be relied on to meet it in dry years",
+          "C) it favours India in all circumstances, because the upstream country always controls the quantity that the barrage releases",
+          "D) it can be applied only when the flow exceeds 75,000 cusecs, since lower flows are not covered by any provision of the treaty"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The paragraph says equal sharing of a small quantity may be unequal in effect for a country poorly placed to cope.<br><br>• <strong>Why Option B is Wrong:</strong> The treaty does not allocate fixed annual quantities.<br><br>• <strong>Why Option C is Wrong:</strong> The passage does not say the formula favours India in all circumstances.<br><br>• <strong>Why Option D is Wrong:</strong> The formula covers flows at and below 70,000 cusecs.<br><br><strong>💡 Approach:</strong> Inference: find the double-edged property the paragraph names."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the claim that the treaty’s lack of an arbitration provision makes the lapse more consequential?",
+        "options": [
+          "A) Bangladesh missed its guaranteed allocation in the critical periods about two-thirds of the time between 1997 and 2016, according to a 2019 study.",
+          "B) Neither India nor Bangladesh has joined the 1997 United Nations convention on shared watercourses, which sets general rules for such rivers.",
+          "C) Both countries have long settled all disputes over rivers by agreement, and each has a strong interest in negotiating whenever a dispute arises.",
+          "D) Bihar has opposed renewal of the treaty on its current terms, and West Bengal has raised concerns about its own water needs."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> If both parties reliably negotiate, the absence of compulsion matters less, so a lapse is less dangerous. This weakens the claim.<br><br>• <strong>Why Option A is Wrong:</strong> This strengthens the concern about the instrument’s protection.<br><br>• <strong>Why Option B is Wrong:</strong> This is given in the passage as a further gap, supporting the claim.<br><br>• <strong>Why Option D is Wrong:</strong> Internal opposition makes agreement harder, which supports the claim.<br><br><strong>💡 Approach:</strong> Weaken: show that the missing mechanism is not needed."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s observation that long-term arrangements “bind the parties to a world they cannot foresee” is best illustrated by which of the following?",
+        "options": [
+          "A) A shopkeeper changes prices every week, so customers cannot predict what an item will cost in any particular month.",
+          "B) A thirty-year lease fixes rent now, though the neighbourhood will change.",
+          "C) A school sets one examination for all pupils, so that every pupil is judged by the same questions in the same year.",
+          "D) A traveller buys a ticket for tomorrow’s train, and arrives at the station an hour before the departure time."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> A long fixed-term agreement that cannot adjust to unforeseen changes is the same structure as the thirty-year treaty.<br><br>• <strong>Why Option A is Wrong:</strong> Weekly price changes are the opposite of a binding long-term arrangement.<br><br>• <strong>Why Option C is Wrong:</strong> A common examination has no long-term unforeseeable element.<br><br>• <strong>Why Option D is Wrong:</strong> A short-term ticket has no unforeseeable long-term change.<br><br><strong>💡 Approach:</strong> Parallel: abstract to ‘a fixed long-term term set in advance, outlived by changed conditions’."
+      },
+      {
+        "id": "q6",
+        "question": "Which of the following is NOT stated or implied in the passage?",
+        "options": [
+          "A) The treaty’s review clause requires India, after an unsuccessful review, to release at least a stated share of Bangladesh’s calculated allocation.",
+          "B) The Joint Rivers Commission was set up in 1972 and is described by New Delhi as the proper forum for discussion.",
+          "C) The Quint reported that the Ganges treaty, unlike the Indus Waters Treaty, has no arbitration or adjudication provision.",
+          "D) Both governments have agreed in writing to extend the treaty for thirty years and have announced the date of the next round."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The passage says no replacement had been agreed and no formal negotiation had begun.<br><br>• <strong>Why Option A is Wrong:</strong> This is stated in the third paragraph, with the caveat that it is conditional.<br><br>• <strong>Why Option B is Wrong:</strong> This is stated in the fourth paragraph.<br><br>• <strong>Why Option C is Wrong:</strong> This is stated in the fifth paragraph.<br><br><strong>💡 Approach:</strong> EXCEPT: three options are in the passage; one is invented."
+      }
+    ]
   }
 ]
