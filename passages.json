@@ -4218,7 +4218,7 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The final paragraph says the amendment should be understood by keeping those three parts apart so that each objection can be placed.<br><br>• <strong>Why Option A is Wrong:</strong> The author warns that it would be a mistake to read the episode that way.<br><br>• <strong>Why Option B is Wrong:</strong> The author says reasonable people weigh the question of old data differently.<br><br>• <strong>Why Option D is Wrong:</strong> The author does not condemn the freeze as unfair to every state; the passage presents arguments on both sides.<br><br><strong>💡 Approach:</strong> Agree-with: the final paragraph gives the author’s analytical stance; absolutes are traps."
       }
     ]
-  }.
+  },
   {
     "id": "rc-2026-12-14",
     "date": "2026-12-14",
@@ -4698,6 +4698,1211 @@
         ],
         "answer": 1,
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The sixth paragraph says the result after fourteen games is a better guide than any one game, and the seventh says a short match leaves room for doubt.<br><br>• <strong>Why Option A is Wrong:</strong> The author says the margin in a short match cannot show unqualified superiority.<br><br>• <strong>Why Option C is Wrong:</strong> The author says a single-source claim of this kind should be treated carefully.<br><br>• <strong>Why Option D is Wrong:</strong> The author does not say that time pressure is the only cause, and takes Gukesh’s comment on danger seriously.<br><br><strong>💡 Approach:</strong> Agree-with: combine the sixth and seventh paragraphs; extremes are traps."
+      }
+    ]
+  },
+  {
+    "id": "rc-2026-12-16",
+    "date": "2026-12-16",
+    "title": "Resign and Return: Is the Anti-Defection Law Being Circumvented?",
+    "genre": "Current Affairs / Polity & Constitutional Law",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1191 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "circumvent",
+          "type": "verb",
+          "def": "To find a way around a rule",
+          "ex": "Members circumvent the law by resigning.",
+          "meaning": "To find a way around a rule",
+          "example": "Members circumvent the law by resigning."
+        },
+        {
+          "word": "defection",
+          "type": "noun",
+          "def": "Abandonment of a party or cause",
+          "ex": "Defection toppled the government.",
+          "meaning": "Abandonment of a party or cause",
+          "example": "Defection toppled the government."
+        },
+        {
+          "word": "mandate",
+          "type": "noun",
+          "def": "Authority given by voters to an elected body",
+          "ex": "The mandate belongs to the voters.",
+          "meaning": "Authority given by voters to an elected body",
+          "example": "The mandate belongs to the voters."
+        },
+        {
+          "word": "whip",
+          "type": "noun",
+          "def": "A directive from a party requiring members to vote a certain way",
+          "ex": "The whip was defied.",
+          "meaning": "A directive from a party requiring members to vote a certain way",
+          "example": "The whip was defied."
+        },
+        {
+          "word": "infructuous",
+          "type": "adjective",
+          "def": "Producing no result; pointless",
+          "ex": "The petition was not infructuous.",
+          "meaning": "Producing no result; pointless",
+          "example": "The petition was not infructuous."
+        },
+        {
+          "word": "acquiesce",
+          "type": "verb",
+          "def": "To accept without protest",
+          "ex": "The Speaker acquiesced in the resignations.",
+          "meaning": "To accept without protest",
+          "example": "The Speaker acquiesced in the resignations."
+        },
+        {
+          "word": "turncoat",
+          "type": "noun",
+          "def": "A person who changes sides",
+          "ex": "The party called them turncoats.",
+          "meaning": "A person who changes sides",
+          "example": "The party called them turncoats."
+        },
+        {
+          "word": "sanction",
+          "type": "noun",
+          "def": "A penalty for breaking a rule",
+          "ex": "Disqualification is the sanction.",
+          "meaning": "A penalty for breaking a rule",
+          "example": "Disqualification is the sanction."
+        },
+        {
+          "word": "loophole",
+          "type": "noun",
+          "def": "A gap in a law that allows evasion",
+          "ex": "Critics call it a loophole.",
+          "meaning": "A gap in a law that allows evasion",
+          "example": "Critics call it a loophole."
+        },
+        {
+          "word": "expedient",
+          "type": "adjective",
+          "def": "Convenient but possibly improper",
+          "ex": "It was politically expedient.",
+          "meaning": "Convenient but possibly improper",
+          "example": "It was politically expedient."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "jump ship",
+          "def": "To leave an organisation, especially when in trouble",
+          "ex": "Members jumped ship to the ruling party.",
+          "meaning": "To leave an organisation, especially when in trouble",
+          "example": "Members jumped ship to the ruling party."
+        },
+        {
+          "idiom": "cross the floor",
+          "def": "To join the opposing party in a legislature",
+          "ex": "He crossed the floor after the vote.",
+          "meaning": "To join the opposing party in a legislature",
+          "example": "He crossed the floor after the vote."
+        },
+        {
+          "idiom": "open the floodgates",
+          "def": "To allow a large number of things to happen",
+          "ex": "Critics fear it will open the floodgates.",
+          "meaning": "To allow a large number of things to happen",
+          "example": "Critics fear it will open the floodgates."
+        },
+        {
+          "idiom": "hedge one’s bets",
+          "def": "To avoid committing to one side",
+          "ex": "He hedged his bets on the by-poll.",
+          "meaning": "To avoid committing to one side",
+          "example": "He hedged his bets on the by-poll."
+        },
+        {
+          "idiom": "a Pyrrhic victory",
+          "def": "A win that costs more than it gains",
+          "ex": "A by-poll win can be a Pyrrhic victory.",
+          "meaning": "A win that costs more than it gains",
+          "example": "A by-poll win can be a Pyrrhic victory."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "step down",
+          "def": "To resign from a position",
+          "ex": "He stepped down from the house.",
+          "meaning": "To resign from a position",
+          "example": "He stepped down from the house."
+        },
+        {
+          "verb": "win over",
+          "def": "To persuade to one’s side",
+          "ex": "The party won over rival members.",
+          "meaning": "To persuade to one’s side",
+          "example": "The party won over rival members."
+        },
+        {
+          "verb": "rule on",
+          "def": "To give a formal decision about",
+          "ex": "The Court will rule on the question.",
+          "meaning": "To give a formal decision about",
+          "example": "The Court will rule on the question."
+        },
+        {
+          "verb": "throw out",
+          "def": "To dismiss or reject",
+          "ex": "The plea was thrown out.",
+          "meaning": "To dismiss or reject",
+          "example": "The plea was thrown out."
+        },
+        {
+          "verb": "fall foul of",
+          "def": "To come into conflict with",
+          "ex": "They did not fall foul of the Schedule.",
+          "meaning": "To come into conflict with",
+          "example": "They did not fall foul of the Schedule."
+        }
+      ]
+    },
+    "passage": "Six members of the Tamil Nadu legislative assembly, elected on the ticket of the All India Anna Dravida Munnetra Kazhagam in April 2026, resigned their seats between 25 May and 29 June, joined the ruling party, the Tamilaga Vettri Kazhagam, led by Chief Minister C. Joseph Vijay, and, in two cases, won the by-elections for the seats that they had vacated, on 6 October, as candidates of their new party. According to reports of the Supreme Court order of 26 October, carried by PTI, a bench led by the Chief Justice of India, Surya Kant, dismissed a plea against the Madras High Court’s refusal to interfere, remarking that “somebody resigns and becomes minister, it’s part of political process”. A report in The Hindu of 18 December, as summarised by a study digest, adds that the Supreme Court has since agreed to examine whether legislators can get around the Tenth Schedule by cross-voting, resigning and then winning by-polls. This passage is concerned with the question of whether the law that was meant to prevent defection has been circumvented, and with how a person might reason about it without assuming the answer.\n\nThe Tenth Schedule of the Constitution, commonly called the anti-defection law, provides that a member of a legislature is disqualified if he voluntarily gives up the membership of the party on whose ticket he was elected, or if he votes or abstains from voting contrary to the party’s direction without permission. The law was added in 1985 to stop members from changing sides for personal gain, and thereby toppling governments or undermining the mandate that voters gave to a party. Its mechanism is disqualification: a member who defects loses the seat, and, under the law as it has been applied, the question is decided by the presiding officer of the house. The Schedule says nothing of a member who resigns. A member who resigns is not disqualified, since he has left the house by his own choice, and he is free to seek election again.\n\nThe six cases fall into the space that this silence leaves. According to the reports, the six had been among twenty-five members of the AIADMK who defied the party’s whip in a confidence vote on 13 May. Petitions were filed for their disqualification, and, as reported, those against fourteen of the defiers, including the two members named Vijayabhaskar, were later withdrawn without condition. A disqualification petition by the party’s whip nevertheless remained pending. The six then resigned, which, if the resignations were accepted, would end their membership by another route. The Speaker accepted them, and the Madras High Court, on 13 October, held that the resignations were genuine and voluntary, upheld the Speaker’s acceptance, and directed him to decide the pending disqualification petition within two months. The Supreme Court’s remark of 26 October came in an appeal against that order.\n\nThe legal reasoning, as reported, rests on a distinction between two processes. Resignation is a voluntary act by which a member leaves the house; disqualification is a penalty imposed on one who has broken the law’s rules. According to the report of the Court’s order, the bench said that accepting resignations did not make the disqualification petition pointless, and that the Speaker had still to decide it. Two different consequences follow, which is why the distinction matters. The question that remains open is whether a disqualification petition can still be decided against a person who has already left, and the Court said that the Speaker must still decide it. A member who resigns, and is not disqualified, can stand again at once, as two of the six did successfully.\n\nWhy, then, is the pattern disturbing to some observers? The argument that a critic would make, though the reports do not attribute it to any named person, is that the practical effect of resigning and standing again is to move from one party to another with the voters’ approval obtained after the fact. The voters of the constituency have, on this view, been given a chance to confirm the change, and the by-election is the democratic answer to a defection. Against this stands a second consideration: a by-election is expensive, and it is held after a change of allegiance which the voters did not authorise when they cast the first vote. It can also be won by the incumbent’s new party using the advantages of being in government. A rule that works only for those who are able to win again may therefore rest on the same advantage as the defection that it appears to cure.\n\nThe defenders of the Court’s approach have an answer of their own. A law that punishes defection must not penalise honest disagreement, and a member who finds that he can no longer support his party is entitled to leave. The cost of leaving, under the practice of resignation, is that the member gives up his seat and must face the electorate again, which is a real cost and a real risk; two of the six are reported to have won the by-elections on 6 October, and the sources consulted do not give the outcome for the others. A rule that ended by-elections for those who resign would convert a political penalty into a legal prohibition. The Court’s remark that resignation followed by a ministerial post is part of the political process is, in this reading, an acknowledgement that the Constitution leaves some matters to the electorate.\n\nA third group of proposals, which the digest mentions as the subject of a different petition, addresses the same problem through the price of resignation. A public-interest petition before the Madras High Court sought an “election expenditure security” deposit from a member who resigns, with disqualification for five years; the High Court dismissed it on 24 September, according to the report. Such proposals illustrate the nature of the difficulty. A deposit or a ban would raise the cost of resigning, but they would also change the law, and it is for the legislature, not a court, to decide whether to do so. The fact that the proposals were made suggests that some who observe the practice think that the present balance gives too little weight to the original mandate.\n\nWhat can a reader safely conclude? Not that the Court was right or wrong, since its reasoning has been reported only in brief and the later matter on cross-voting and by-polls is still to be heard. What can be said is that the law and the practice have separated: a statute designed for one pattern of behaviour, defection while holding the seat, has met another that its words do not cover, and each side can describe the result as either a safeguard of freedom or a loophole. The proper test of a rule of this kind is the question of what it protects: the freedom of the member to change his mind, or the mandate of the voter who elected him. A rule that protects the first at the expense of the second, or the reverse, will always attract criticism, and the sensible approach is to ask which of the two a particular reform would improve.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best captures the central point of the passage?",
+        "options": [
+          "A) The law and the practice of resigning and re-contesting have separated; the dispute is over protecting the member’s freedom or the voter’s mandate.",
+          "B) The Supreme Court has held that resigning and re-contesting is unlawful, and all six former members have therefore been disqualified from the assembly.",
+          "C) The Tenth Schedule bars all members from changing their party, so the resignations of the six were illegal and the by-elections should be set aside.",
+          "D) The by-elections prove that voters approve of defection, so the anti-defection law is unnecessary and should be repealed by the legislature at once."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The passage describes how the statute’s words do not cover resignation, sets out both sides’ arguments, and ends on the choice between freedom of the member and mandate of the voter.<br><br>• <strong>Why Option B is Wrong:</strong> The Court’s remark favoured the political process, and the disqualification petition remained to be decided.<br><br>• <strong>Why Option C is Wrong:</strong> The Schedule penalises voluntary giving up of membership and defiance of the whip while a member; it says nothing of resignation.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says only two of the six won by-elections and does not claim voters approve of defection.<br><br><strong>💡 Approach:</strong> Central point: choose the option that holds both sides and the gap in the law."
+      },
+      {
+        "id": "q2",
+        "question": "According to the passage, why does the distinction between resignation and disqualification matter?",
+        "options": [
+          "A) A resigning member is automatically disqualified for five years, which is why the Madras High Court dismissed the petition of 24 September.",
+          "B) A disqualified member can stand again at once, but a resigning member must wait for the presiding officer to decide a petition.",
+          "C) A resigner may stand again at once; a disqualified member suffers a penalty under the Schedule.",
+          "D) Resignation and disqualification are identical in law, so a Speaker’s acceptance of a resignation ends any petition for disqualification."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The second and fourth paragraphs say a resigning member is free to seek election again, while disqualification is a penalty for breaching the law’s rules.<br><br>• <strong>Why Option A is Wrong:</strong> The five-year ban was a proposal in a petition that the High Court dismissed; it is not the law.<br><br>• <strong>Why Option B is Wrong:</strong> This reverses the position of the two members.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says the Court held that accepting the resignations did not make the petition pointless.<br><br><strong>💡 Approach:</strong> Detail: find the distinction as the passage states it."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s statement that a rule might “rest on the same advantage as the defection that it appears to cure” suggests that:",
+        "options": [
+          "A) the by-election is always won by the party that holds power, so no member who resigns has ever lost an election",
+          "B) defection can never be cured by any law, because every member is free to change his mind at any time he wishes",
+          "C) the voters of a constituency have no right to confirm or reject a change of allegiance made by their member",
+          "D) a rule that works only for those able to win again favours the powerful, as defection does"
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The paragraph says a by-election may be won by the incumbent’s new party with the advantages of government, so the cure favours those with the advantage.<br><br>• <strong>Why Option A is Wrong:</strong> The passage says only that it can be won this way; it does not say every resigner wins.<br><br>• <strong>Why Option B is Wrong:</strong> The author does not say that defection can never be cured.<br><br>• <strong>Why Option C is Wrong:</strong> The author says voters are given a chance to confirm the change, so this reverses the point.<br><br><strong>💡 Approach:</strong> Inference: restate the sentence in plain terms (the remedy favours the powerful)."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the defenders’ argument that resigning and standing again imposes a real cost that deters casual defection?",
+        "options": [
+          "A) Members who resign must give up their seat and their salary until the by-election, and an unsuccessful candidate loses both permanently.",
+          "B) Members who resign to join the governing party almost always win the by-election.",
+          "C) The Madras High Court directed the Speaker to decide the pending disqualification petition within two months of its order.",
+          "D) The Speaker accepted all six resignations on the day they were submitted, without any inquiry."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> If resigners almost always win, the cost is mostly theoretical, and the deterrence argument is weakened.<br><br>• <strong>Why Option A is Wrong:</strong> This describes a cost and so supports the defenders.<br><br>• <strong>Why Option C is Wrong:</strong> A timeline for a petition does not bear on the cost of resigning.<br><br>• <strong>Why Option D is Wrong:</strong> The speed of acceptance does not bear on the cost of resigning.<br><br><strong>💡 Approach:</strong> Weaken: show that the claimed cost rarely materialises."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s concern that a law may not “cover” a new pattern of behaviour is most closely paralleled by which of the following?",
+        "options": [
+          "A) A rule bans vehicles in a park, and someone rides an electric scooter the wording does not mention.",
+          "B) A rule bans smoking in a park, and a person smokes there and is promptly fined by an official on duty.",
+          "C) A rule opens a park at six in the morning, and a gate-keeper opens it ten minutes late on a rainy day.",
+          "D) A rule closes a park at night, and a visitor leaves it at the closing time without being asked to leave."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> A rule designed for one kind of conduct meets another that its words do not clearly reach, as the Schedule does with resignation.<br><br>• <strong>Why Option B is Wrong:</strong> Here the rule plainly covers the conduct, so there is no gap.<br><br>• <strong>Why Option C is Wrong:</strong> This is lateness in applying a rule, not a gap in its wording.<br><br>• <strong>Why Option D is Wrong:</strong> This is ordinary compliance and shows no gap.<br><br><strong>💡 Approach:</strong> Parallel: abstract the skeleton (a rule’s wording meets a case it did not anticipate)."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) The Court was clearly wrong, because a rule that allows members to resign and be re-elected defeats the purpose of the Tenth Schedule.",
+          "B) Any reform that raised the cost of resigning would be unconstitutional, because the legislature has no power to change the Tenth Schedule.",
+          "C) A reform should be tested by whether it improves the member’s freedom or the voter’s mandate.",
+          "D) The six members should be disqualified immediately, because their resignations were insincere and were made in order to join another party."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The final paragraph recommends asking which of the two a reform would improve.<br><br>• <strong>Why Option A is Wrong:</strong> The author says the Court’s reasoning is reported only in brief and does not call it wrong.<br><br>• <strong>Why Option B is Wrong:</strong> The author says it is for the legislature, not a court, to change the law, and does not call reform unconstitutional.<br><br>• <strong>Why Option D is Wrong:</strong> The Court held the resignations genuine and voluntary, and the author draws no conclusion on sincerity.<br><br><strong>💡 Approach:</strong> Agree-with: the closing paragraph gives the author’s test; absolutes and verdicts are traps."
+      }
+    ]
+  },
+  {
+    "id": "rc-2026-12-17",
+    "date": "2026-12-17",
+    "title": "Policy for Money or for People? Remittances and Migrant Welfare",
+    "genre": "Current Affairs / Economy & Society",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1141 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "diaspora",
+          "type": "noun",
+          "def": "People who have spread from their original homeland",
+          "ex": "The diaspora sends money home.",
+          "meaning": "People who have spread from their original homeland",
+          "example": "The diaspora sends money home."
+        },
+        {
+          "word": "remittance",
+          "type": "noun",
+          "def": "A sum of money sent to another place",
+          "ex": "Remittances exceeded expectations.",
+          "meaning": "A sum of money sent to another place",
+          "example": "Remittances exceeded expectations."
+        },
+        {
+          "word": "precarious",
+          "type": "adjective",
+          "def": "Not secure; dependent on chance",
+          "ex": "Migrant work is precarious.",
+          "meaning": "Not secure; dependent on chance",
+          "example": "Migrant work is precarious."
+        },
+        {
+          "word": "intermediary",
+          "type": "noun",
+          "def": "A person who acts as a link between parties",
+          "ex": "Unregistered intermediaries exploit workers.",
+          "meaning": "A person who acts as a link between parties",
+          "example": "Unregistered intermediaries exploit workers."
+        },
+        {
+          "word": "portable",
+          "type": "adjective",
+          "def": "Able to be carried or moved",
+          "ex": "Benefits should be portable.",
+          "meaning": "Able to be carried or moved",
+          "example": "Benefits should be portable."
+        },
+        {
+          "word": "exploitative",
+          "type": "adjective",
+          "def": "Unfairly taking advantage of someone",
+          "ex": "Exploitative contracts persist.",
+          "meaning": "Unfairly taking advantage of someone",
+          "example": "Exploitative contracts persist."
+        },
+        {
+          "word": "aggregate",
+          "type": "noun",
+          "def": "A total formed by adding parts together",
+          "ex": "The aggregate hides the distribution.",
+          "meaning": "A total formed by adding parts together",
+          "example": "The aggregate hides the distribution."
+        },
+        {
+          "word": "dignity",
+          "type": "noun",
+          "def": "The state of being worthy of respect",
+          "ex": "Policy should respect dignity.",
+          "meaning": "The state of being worthy of respect",
+          "example": "Policy should respect dignity."
+        },
+        {
+          "word": "destitute",
+          "type": "adjective",
+          "def": "Without the basic necessities of life",
+          "ex": "Some returnees are destitute.",
+          "meaning": "Without the basic necessities of life",
+          "example": "Some returnees are destitute."
+        },
+        {
+          "word": "itinerant",
+          "type": "adjective",
+          "def": "Travelling from place to place for work",
+          "ex": "Itinerant labour lacks protection.",
+          "meaning": "Travelling from place to place for work",
+          "example": "Itinerant labour lacks protection."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "send money home",
+          "def": "To transfer earnings to one’s family",
+          "ex": "Workers send money home every month.",
+          "meaning": "To transfer earnings to one’s family",
+          "example": "Workers send money home every month."
+        },
+        {
+          "idiom": "fall through the cracks",
+          "def": "To be missed by a system meant to help",
+          "ex": "Women migrants fall through the cracks.",
+          "meaning": "To be missed by a system meant to help",
+          "example": "Women migrants fall through the cracks."
+        },
+        {
+          "idiom": "cost an arm and a leg",
+          "def": "To be very expensive",
+          "ex": "Recruiters’ fees cost an arm and a leg.",
+          "meaning": "To be very expensive",
+          "example": "Recruiters’ fees cost an arm and a leg."
+        },
+        {
+          "idiom": "a blind spot",
+          "def": "An area one fails to notice",
+          "ex": "Welfare is a blind spot of policy.",
+          "meaning": "An area one fails to notice",
+          "example": "Welfare is a blind spot of policy."
+        },
+        {
+          "idiom": "the other side of the coin",
+          "def": "The contrasting aspect of a matter",
+          "ex": "Hardship is the other side of the coin.",
+          "meaning": "The contrasting aspect of a matter",
+          "example": "Hardship is the other side of the coin."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "send back",
+          "def": "To return",
+          "ex": "Some workers are sent back.",
+          "meaning": "To return",
+          "example": "Some workers are sent back."
+        },
+        {
+          "verb": "take advantage of",
+          "def": "To exploit",
+          "ex": "Agents take advantage of workers.",
+          "meaning": "To exploit",
+          "example": "Agents take advantage of workers."
+        },
+        {
+          "verb": "look after",
+          "def": "To care for",
+          "ex": "States must look after their citizens abroad.",
+          "meaning": "To care for",
+          "example": "States must look after their citizens abroad."
+        },
+        {
+          "verb": "keep track of",
+          "def": "To monitor",
+          "ex": "Officials cannot keep track of agents.",
+          "meaning": "To monitor",
+          "example": "Officials cannot keep track of agents."
+        },
+        {
+          "verb": "sign up for",
+          "def": "To enrol in",
+          "ex": "Few migrants sign up for insurance.",
+          "meaning": "To enrol in",
+          "example": "Few migrants sign up for insurance."
+        }
+      ]
+    },
+    "passage": "Two Hindu opinion pieces of 18 December, written for International Migrants Day, whose arguments are summarised in a study digest on which this passage relies, ask a question that India’s economic debate seldom asks aloud: is the country’s approach to its migrants a policy for people, or a policy for the money that they send home? According to the digest, which cites the International Organization for Migration’s World Migration Report 2026, India is the world’s largest country of origin of migrants, with about 18.5 million emigrants and a diaspora of more than 35 million. Personal transfers to India are reported, citing the Reserve Bank, to have reached 151.8 billion dollars in 2025-26, and the digest says that they helped to hold the current account deficit to 0.6 per cent of gross domestic product. These figures are as reported in a secondary source and have not been checked against the originals for this passage. Their significance for the argument is plain: a country that receives so much from its emigrants has a strong interest in their welfare, and the question is whether its institutions show that interest.\n\nThe first piece, as summarised, argues that migration is treated mainly as a source of remittances, visas and border control, and not as part of people’s aspirations and dignity. The evidence cited for this is a set of gaps. The Emigration Act of 1983 is still the governing law, and a new Overseas Mobility Bill, drafted in 2025, remains pending. The Parliamentary Standing Committee on External Affairs is reported to have found 3,505 unregistered recruitment agents on the government’s eMigrate portal in January 2026, which implies a large number of intermediaries operating outside the system that is supposed to regulate them. The Ministry of External Affairs is reported to have counted 10,152 Indian prisoners abroad in February 2025. And the share of remittances is described: advanced economies provide 51.2 per cent of transfers and the Gulf Cooperation Council countries 37.9 per cent. The last figure, taken with the first, suggests that a large share of India’s external earnings comes from the same corridors where complaints of exploitation are most often heard, although the digest does not say so itself.\n\nThe relationship between these two facts deserves a closer look, because it shows how a favourable aggregate can hide an unfavourable distribution. A rise in remittances may be good news for the balance of payments and for the families who receive the money. It is not necessarily good news for the person who sends it. If a worker earns more abroad by working longer hours in worse conditions, with a contract that gives him little protection, the remittance figure rises while his welfare may fall. An aggregate that counts only the money cannot distinguish between a worker who sends home more because he is better paid and one who sends home more because he is working harder for the same rate. The first piece’s complaint, in these terms, is that policy has been tuned to the aggregate, and that the aggregate does not measure what matters to the people concerned.\n\nThe second piece, on the relation between climate and labour, adds a further dimension. According to the digest, it argues that climate stress pushes people to migrate for work, that such migration can help households adapt, but that it can also deepen debt, increase the burden on women and add to occupational risk, since climate hazards follow workers abroad. The example given is heat exposure in West Asia. The ILO is reported to link livelihood loss in Bangladesh, Nepal and Indonesia to migration towards West Asia and Malaysia, and the India–UAE corridor is said to include about 3.25 million migrants and the India–Saudi Arabia corridor about 1.95 million. In Nepal, the piece notes, agriculture employed 2 per cent of the population in 2023 but contributed 23.1 per cent of output, and remittances were 26.55 per cent of output. This comparison of the 2 per cent and the 23.1 per cent is worth careful reading: it means that a small group of workers produces a large share of output in what is, presumably, a sector under strain, or else that the employment figure is a narrow one. The digest does not say which.\n\nDomestic migration appears too, and the evidence there is not more encouraging. The South India Interstate Migration Survey of 2026 is reported to have found that 86.4 per cent of the migrant workers surveyed had no written contract and that 1 per cent had accident insurance. A related figure comes from the public distribution system: under One Nation One Ration Card, inter-state transactions are reported to have been only 0.32 per cent of all transactions in 2024. The latter number can be read in two ways. It may show that the portability of benefits, which was meant to help migrants, is hardly used, or it may show that migrants are a small fraction of the population of ration-card holders. A single percentage cannot decide between the two readings, and the careful reader will want to know how many migrants there are, and how many of them use the scheme, before drawing a conclusion.\n\nThe remedies proposed, as the digest summarises them, are consistent with the diagnosis: pass the Overseas Mobility Bill, regulate recruitment, give workers social security that can be carried from one place to another, strengthen diplomatic protection, and support women migrants and those who return. These are measures that would improve the worker’s position without reducing the remittances. It would be wrong to say that they would have no cost: regulation of recruiters can raise the price of hiring, and enforceable safety standards, such as those for heat, can make some employers hesitate to hire. In a world where migrant labour competes with local labour, a more protected worker is also a more expensive one. The argument that policy should put people first must therefore accept that some of the flows that now exist might fall, and that those who would have gone abroad on worse terms may be left with fewer choices.\n\nWhat the pieces teach, in the end, is a point about measurement. A country’s policy follows what it measures, and a country that measures remittances will, over time, favour whatever raises them. This need not be through any intention to harm. It arises because a number that is published each quarter attracts attention, while a worker’s accident, a withheld wage or a contract that was never signed is recorded, if at all, in a place where few people look. A policy that puts people first would therefore need two things that are separate from its regulations: figures on the conditions of migrants that are as regular and as visible as figures on their money, and a willingness to ask of a rise in remittances who has paid for it.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best expresses the central argument of the passage?",
+        "options": [
+          "A) India should stop its citizens from migrating abroad for work, because migration lowers remittances and increases the risks faced by workers.",
+          "B) Remittances are harmful to the Indian economy, because they raise the exchange rate and discourage the production of goods at home.",
+          "C) The Overseas Mobility Bill will solve every problem faced by migrant workers, so its passage should be the only priority of migration policy.",
+          "D) Policy follows what it measures, so remittance-watching may neglect welfare unless conditions are measured too."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The final paragraph says policy follows what is measured, that remittances attract attention while welfare goes unrecorded, and that welfare figures are needed.<br><br>• <strong>Why Option A is Wrong:</strong> The passage does not argue against migration; it argues for putting people first.<br><br>• <strong>Why Option B is Wrong:</strong> The passage does not call remittances harmful; it says the aggregate hides the distribution.<br><br>• <strong>Why Option C is Wrong:</strong> The passage lists the Bill among several remedies and does not claim it solves every problem.<br><br><strong>💡 Approach:</strong> Central argument: choose the thesis about measurement, which ties the paragraphs together."
+      },
+      {
+        "id": "q2",
+        "question": "According to the passage, why can a rise in remittances be misleading as a sign of migrants’ welfare?",
+        "options": [
+          "A) Remittances are sent only by workers who have no contracts, so every rise shows that more migrants lack legal protection abroad.",
+          "B) A worker may send home more because he works longer hours in worse conditions, so the aggregate cannot show whether he is better off.",
+          "C) Remittances are counted twice in the balance of payments, so the reported figure always exceeds the money actually sent home by workers.",
+          "D) A rise in remittances always follows a fall in wages, because workers who earn less abroad send more money to their families."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The third paragraph says a worker may send more because he works harder for the same rate, so the aggregate cannot distinguish better pay from worse conditions.<br><br>• <strong>Why Option A is Wrong:</strong> The passage does not say all remitters lack contracts.<br><br>• <strong>Why Option C is Wrong:</strong> No double counting is mentioned.<br><br>• <strong>Why Option D is Wrong:</strong> “Always” is unsupported; the passage says only that the aggregate cannot distinguish.<br><br><strong>💡 Approach:</strong> Detail: find the stated mechanism; avoid absolutes."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s remark on the Nepali figures (2 per cent of employment, 23.1 per cent of output) is intended to:",
+        "options": [
+          "A) show the figures can be read two ways, and the digest does not say which is right",
+          "B) prove that agriculture in Nepal produces more output than all other sectors in the economy put together",
+          "C) argue that Nepali workers who migrate are paid less than those from India who work in the same countries",
+          "D) demonstrate that remittances to Nepal are lower than those sent to India as a share of national output"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The paragraph says it means either a small group produces a large share in a strained sector or the employment figure is narrow, and that the digest does not say which.<br><br>• <strong>Why Option B is Wrong:</strong> The passage does not compare agriculture with all other sectors.<br><br>• <strong>Why Option C is Wrong:</strong> No comparison of pay is made.<br><br>• <strong>Why Option D is Wrong:</strong> Nepal’s remittances are given as 26.55 per cent of output; no comparison with India is made.<br><br><strong>💡 Approach:</strong> Function: note the author’s caution about reading a single comparison."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the author’s concern that high remittances can coexist with poor welfare for migrants?",
+        "options": [
+          "A) Migrant workers in the Gulf countries have, in the last decade, sent home more money than workers in any other region.",
+          "B) The Standing Committee found 3,505 unregistered recruitment agents operating through the eMigrate portal in January 2026.",
+          "C) Surveys show the biggest remitters have written contracts, safe housing and insurance.",
+          "D) The Overseas Mobility Bill has been pending since 2025 and has not yet been introduced for debate in either house."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> If the biggest remitters are the best protected, high remittances would go with good welfare, undermining the concern.<br><br>• <strong>Why Option A is Wrong:</strong> A regional ranking of remittances says nothing about welfare.<br><br>• <strong>Why Option B is Wrong:</strong> This supports the concern about weak regulation.<br><br>• <strong>Why Option D is Wrong:</strong> A pending bill does not bear on the link between remittances and welfare.<br><br><strong>💡 Approach:</strong> Weaken: break the link between the aggregate and distress."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s observation that a single percentage (0.32 per cent) cannot decide between two readings is best paralleled by which of the following?",
+        "options": [
+          "A) A school reports that all its pupils passed, which shows conclusively that every pupil understood the whole of the syllabus.",
+          "B) A shop finds few customers use its loyalty card: the card is unattractive, or most customers are new.",
+          "C) A factory reports a rise in output, which proves that its workers have become more skilled in the last year.",
+          "D) A bank reports that deposits fell, and the manager states that the cause was undoubtedly a rise in the rate of interest."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> One figure is consistent with two explanations, and a further fact is needed to choose, as with the ration-card figure.<br><br>• <strong>Why Option A is Wrong:</strong> This draws a conclusion from a figure, which is the reverse of the passage’s caution.<br><br>• <strong>Why Option C is Wrong:</strong> This claims proof from a single figure.<br><br>• <strong>Why Option D is Wrong:</strong> This asserts a cause with certainty from one figure.<br><br><strong>💡 Approach:</strong> Parallel: the skeleton is ‘one figure, two possible explanations, more data needed’."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) Regulation of recruiters has no cost, and a protected migrant worker is as cheap to employ as an unprotected one in any market.",
+          "B) Remittances should be ignored in policy, since the welfare of migrants is a matter of no interest to the government of India.",
+          "C) Figures on migrants’ conditions are unnecessary, since regular figures on remittances already show how well migrants are treated.",
+          "D) Putting people first may reduce some flows, and conditions should be measured as well as money."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The sixth and seventh paragraphs say protection can raise costs and reduce some flows, and call for visible figures on conditions.<br><br>• <strong>Why Option A is Wrong:</strong> The author says regulation can raise the price of hiring.<br><br>• <strong>Why Option B is Wrong:</strong> The author does not say remittances should be ignored; the argument is about balance.<br><br>• <strong>Why Option C is Wrong:</strong> The author says the aggregate cannot show conditions.<br><br><strong>💡 Approach:</strong> Agree-with: the closing paragraphs state the author’s position."
+      }
+    ]
+  },
+  {
+    "id": "rc-2026-12-18",
+    "date": "2026-12-18",
+    "title": "A River Declared Dead: Pollution, Penalties and a Failing Regulator",
+    "genre": "Current Affairs / Environment & Law",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1086 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "effluent",
+          "type": "noun",
+          "def": "Liquid waste discharged from a factory",
+          "ex": "Untreated effluent entered the river.",
+          "meaning": "Liquid waste discharged from a factory",
+          "example": "Untreated effluent entered the river."
+        },
+        {
+          "word": "tannery",
+          "type": "noun",
+          "def": "A place where animal hides are turned into leather",
+          "ex": "The tannery closed overnight.",
+          "meaning": "A place where animal hides are turned into leather",
+          "example": "The tannery closed overnight."
+        },
+        {
+          "word": "regulatory capture",
+          "type": "noun",
+          "def": "Control of a regulator by the industry it regulates",
+          "ex": "Regulatory capture weakens oversight.",
+          "meaning": "Control of a regulator by the industry it regulates",
+          "example": "Regulatory capture weakens oversight."
+        },
+        {
+          "word": "contaminate",
+          "type": "verb",
+          "def": "To make impure by adding a pollutant",
+          "ex": "Chemicals contaminate the soil.",
+          "meaning": "To make impure by adding a pollutant",
+          "example": "Chemicals contaminate the soil."
+        },
+        {
+          "word": "culpable",
+          "type": "adjective",
+          "def": "Deserving blame",
+          "ex": "The board is culpable.",
+          "meaning": "Deserving blame",
+          "example": "The board is culpable."
+        },
+        {
+          "word": "laxity",
+          "type": "noun",
+          "def": "Lack of strictness",
+          "ex": "Laxity allowed the pollution.",
+          "meaning": "Lack of strictness",
+          "example": "Laxity allowed the pollution."
+        },
+        {
+          "word": "remediation",
+          "type": "noun",
+          "def": "The action of putting right environmental damage",
+          "ex": "Remediation will take years.",
+          "meaning": "The action of putting right environmental damage",
+          "example": "Remediation will take years."
+        },
+        {
+          "word": "stringent",
+          "type": "adjective",
+          "def": "Strict and precise",
+          "ex": "Stringent norms are needed.",
+          "meaning": "Strict and precise",
+          "example": "Stringent norms are needed."
+        },
+        {
+          "word": "lax",
+          "type": "adjective",
+          "def": "Not strict or careful",
+          "ex": "Enforcement was lax.",
+          "meaning": "Not strict or careful",
+          "example": "Enforcement was lax."
+        },
+        {
+          "word": "abate",
+          "type": "verb",
+          "def": "To reduce in intensity",
+          "ex": "Pollution has not abated.",
+          "meaning": "To reduce in intensity",
+          "example": "Pollution has not abated."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "hand in glove",
+          "def": "In close cooperation, often improperly",
+          "ex": "The board worked hand in glove with industry.",
+          "meaning": "In close cooperation, often improperly",
+          "example": "The board worked hand in glove with industry."
+        },
+        {
+          "idiom": "turn a blind eye",
+          "def": "To ignore deliberately",
+          "ex": "Officials turned a blind eye.",
+          "meaning": "To ignore deliberately",
+          "example": "Officials turned a blind eye."
+        },
+        {
+          "idiom": "a wake-up call",
+          "def": "A warning that prompts action",
+          "ex": "The order is a wake-up call.",
+          "meaning": "A warning that prompts action",
+          "example": "The order is a wake-up call."
+        },
+        {
+          "idiom": "pass the buck",
+          "def": "To shift responsibility",
+          "ex": "Agencies pass the buck.",
+          "meaning": "To shift responsibility",
+          "example": "Agencies pass the buck."
+        },
+        {
+          "idiom": "a clean bill of health",
+          "def": "A declaration that something is in good condition",
+          "ex": "The river cannot get a clean bill of health.",
+          "meaning": "A declaration that something is in good condition",
+          "example": "The river cannot get a clean bill of health."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "shut down",
+          "def": "To close",
+          "ex": "The plant was shut down.",
+          "meaning": "To close",
+          "example": "The plant was shut down."
+        },
+        {
+          "verb": "crack down on",
+          "def": "To act firmly against",
+          "ex": "The Court cracked down on the units.",
+          "meaning": "To act firmly against",
+          "example": "The Court cracked down on the units."
+        },
+        {
+          "verb": "bypass",
+          "def": "To go around",
+          "ex": "Effluent bypassed treatment.",
+          "meaning": "To go around",
+          "example": "Effluent bypassed treatment."
+        },
+        {
+          "verb": "sign off on",
+          "def": "To approve",
+          "ex": "Officials signed off on the data.",
+          "meaning": "To approve",
+          "example": "Officials signed off on the data."
+        },
+        {
+          "verb": "clean up",
+          "def": "To remove pollution from",
+          "ex": "The river must be cleaned up.",
+          "meaning": "To remove pollution from",
+          "example": "The river must be cleaned up."
+        }
+      ]
+    },
+    "passage": "On Monday, 14 December 2026, the Supreme Court of India, in a bench of Justices J. B. Pardiwala and K. Vinod Chandran, ordered the immediate closure of 198 tanneries along the Palar river in Tamil Nadu and said that the river appeared to be “completely dead”. According to the report in Bar and Bench, which is the main source for this passage, together with other accounts that agree on the number and on the Court’s language, the bench said that the state’s pollution control board had been “thoroughly useless”, accused such boards of being “hand in glove” with polluting industries, and told the state’s counsel: “We don’t trust you.” The case, Vellore District Environment Monitoring Committee v. The District Collector, has a long history in the Court, and this passage is not concerned with its details. It is concerned with the questions that an order of this force raises for anyone who thinks about how pollution should be controlled: who is to be made to bear the cost, how a regulator can fail, and what a court can reasonably do when it concludes that it has.\n\nThe order, as reported, has several parts. The tanneries are to close immediately and may resume only on full compliance with all directions of the board. The board is to coordinate at once with the members of an Environmental Audit Committee to repair the deficiencies of the common effluent treatment plants. Its chairperson is to begin enforcement the next morning, on reaching Chennai, and to be personally present at the next hearing to report on compliance. If compliance falters, the Court warned, it would remove officials and direct the state to constitute a fresh board. The findings that supported these directions are specific. The audit committee’s report is said to have noted that flow meters at the treatment plants were wrongly calibrated, producing discrepancies in the data, and that openings had been made in compound walls, which allowed untreated effluent to bypass treatment altogether.\n\nThe most striking detail of the hearing, from the point of view of the argument, was an exchange about numbers. The board’s counsel told the Court that only eight of the 198 tanneries were actually discharging trade effluent at the time. The bench, according to the report, refused to distinguish between the eight and the rest. There are two ways to understand its refusal. One is that the Court regarded the figure with suspicion, having just heard that flow meters were miscalibrated and walls breached, and therefore declined to treat the board’s own count as reliable. The other is that the Court took the view that a common treatment plant serves all the units connected to it, so that a failure in the plant is a failure of the whole system, whichever unit happens to be discharging on a given day. The report supports both readings, and the order may rest on either.\n\nA critic of the order could argue that closing 198 units because eight are discharging is a poor fit between the penalty and the fault. It punishes the compliant along with the offenders, and it falls on the people who depend on the tanneries for their wages. The report consulted gives no figure for jobs, and no direction on workers, and the passage does not assume any. The argument is nonetheless the standard one against collective penalties: they weaken the incentive to comply, since a firm that spends money on compliance suffers the same closure as one that does not. In defence of the order, it can be said that a regulator whose own data cannot be trusted has not shown which units comply, and that, until it does, the burden should fall on the industry to prove compliance, not on the river to bear the doubt.\n\nThe Court’s reply to another argument is instructive. It is reported to have rejected the contention that the Palar flows only in the monsoon and that pollution of a dry river is therefore of little concern. Discharge into a dry riverbed, the bench noted, contaminates the soil. The point is a general one about how to measure harm. A river that is dry for much of the year is not an empty drain; its bed is a surface that absorbs what is put on it, and the contamination remains to be washed into the water or the ground when rain arrives. An argument that treats the visible flow as the whole of the river mistakes the part that can be seen for the whole of the system, and it would permit the worst pollution at precisely the times when the river is least able to dilute it.\n\nThe deeper issue is the one that the bench’s language points to: the failure of a regulator. A pollution control board has the power to inspect, to fix standards and to close units that violate them. If it fails to use these powers, because its officials lack resources, or are reluctant to act against influential firms, or have, as the Court suggested, come to terms with the industries they supervise, the law’s promise is hollow however strong its text. Economists call this regulatory capture, and they note that it needs no corruption in the narrow sense. A regulator that depends on the industry for information, and meets the industry’s people more often than it meets the public, may drift towards its point of view. The remedy that the Court threatened, the removal of officials and the constitution of a new board, is an extreme one, and its very extremity is a measure of how far the Court thinks the existing arrangement has failed.\n\nA reader should hold on to three points that remain when the strength of the language is set aside. First, the Court has ordered a remedy that is sharp but conditional: the units may reopen on compliance, and the board is to be held to account in person. Second, the case turns on the reliability of data, and the question of who verifies compliance is as important as the question of who must comply. Third, the order does not settle the trade-off between employment and environment, which is a real one and which the report does not address. A judgment can compel a regulator to act and a firm to comply, but it cannot make the regulator trusted, and in the end the test of the order will be whether, some months from now, the river’s condition can be shown by data that no one disputes.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best captures the central point of the passage?",
+        "options": [
+          "A) The Supreme Court acted unlawfully in ordering the closure of the tanneries, since only eight of them were discharging effluent at the time.",
+          "B) The Palar river is dead because the tanneries closed down, and the closure shows that the pollution control board has done its duty.",
+          "C) The order raises who bears pollution’s cost and what a court can do when a regulator fails, and turns on reliable data.",
+          "D) Pollution control boards should be abolished, since the Court has proved that every board in the country is in the pay of polluting firms."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The passage frames the order as raising questions of cost, regulatory failure and what a court can do, and concludes that data reliability is the test.<br><br>• <strong>Why Option A is Wrong:</strong> The passage presents both the critic’s and the defender’s case and does not call the order unlawful.<br><br>• <strong>Why Option B is Wrong:</strong> The Court said the river appeared dead because of pollution, not because of closure.<br><br>• <strong>Why Option D is Wrong:</strong> The passage does not claim that every board is corrupt and describes capture as not requiring corruption.<br><br><strong>💡 Approach:</strong> Central point: choose the option that covers the whole argument, not one side."
+      },
+      {
+        "id": "q2",
+        "question": "According to the passage, why might the Court have refused to distinguish between the eight tanneries and the rest?",
+        "options": [
+          "A) It may have distrusted the board’s count, or seen a shared plant’s failure as the whole system’s",
+          "B) It had decided in advance that every tannery in the state should close, whatever the findings of the audit committee",
+          "C) The board’s counsel admitted that all 198 tanneries had been discharging untreated effluent into the river each day",
+          "D) The tanneries had asked the Court to treat all units alike, because they wished to share the cost of closure equally"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The third paragraph gives two readings: suspicion of the count, or the shared nature of a common treatment plant.<br><br>• <strong>Why Option B is Wrong:</strong> The passage gives no support for a pre-judgment; it reports specific findings.<br><br>• <strong>Why Option C is Wrong:</strong> The counsel said only eight were actively discharging.<br><br>• <strong>Why Option D is Wrong:</strong> Nothing is said of the tanneries’ request.<br><br><strong>💡 Approach:</strong> Inference: use the two explanations the passage offers."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s discussion of the dry riverbed is intended to show that:",
+        "options": [
+          "A) pollution of a river can be ignored in months when it is dry, because there is no water in the bed to be harmed",
+          "B) visible flow is only part of a river system, since a dry bed still absorbs contamination",
+          "C) the monsoon flushes all pollution out of the river, so pollution is a problem only in the dry months of the year",
+          "D) tanneries should be allowed to operate in the monsoon months, since the flow dilutes whatever they discharge"
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The paragraph says the dry bed absorbs what is put on it and that the visible flow is not the whole river.<br><br>• <strong>Why Option A is Wrong:</strong> The Court rejected this argument.<br><br>• <strong>Why Option C is Wrong:</strong> The passage says contamination remains and is washed into water later.<br><br>• <strong>Why Option D is Wrong:</strong> The passage does not suggest allowing discharge in the monsoon, and says dilution does not remove the harm.<br><br><strong>💡 Approach:</strong> Function: find the general principle the example illustrates."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the critic’s claim that closing all 198 units punishes the compliant along with the offenders?",
+        "options": [
+          "A) Many workers in the tanneries are employed on daily wages and have no other source of income in the districts near the river.",
+          "B) The state’s counsel said that eight of the units were discharging effluent at the time of the hearing before the Court.",
+          "C) The pollution control board has failed to inspect many of the units in the area for several years, according to records.",
+          "D) The units share one plant, and its tampered meters and walls affect every connected unit."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> If the failure is of a shared plant that affects every connected unit, no unit can be shown to be compliant, so the claim of punishing the compliant is weakened.<br><br>• <strong>Why Option A is Wrong:</strong> This strengthens the critic’s point about the cost to workers.<br><br>• <strong>Why Option B is Wrong:</strong> This is the number the critic relies on and so does not weaken the claim.<br><br>• <strong>Why Option C is Wrong:</strong> Failure to inspect does not show that all units failed.<br><br><strong>💡 Approach:</strong> Weaken: remove the premise that some units are demonstrably compliant."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s account of how a regulator may drift towards an industry’s point of view is best illustrated by which of the following?",
+        "options": [
+          "A) An inspector who is bribed by a firm to ignore a violation is dismissed after an investigation and is prosecuted by the state.",
+          "B) An inspector who visits every firm in a district, and records every violation that he finds, is promoted for his thoroughness.",
+          "C) An inspector who relies on a firm for information and meets its managers often comes to share their views.",
+          "D) An inspector who lacks a vehicle cannot visit firms outside the town, and the violations there are not recorded."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> Regulatory capture as described needs no corruption; it arises from dependence for information and frequent contact.<br><br>• <strong>Why Option A is Wrong:</strong> This is bribery, which the passage says is not required for capture.<br><br>• <strong>Why Option B is Wrong:</strong> This is an honest inspector, the opposite case.<br><br>• <strong>Why Option D is Wrong:</strong> This is a lack of resources, not drift towards an industry’s view.<br><br><strong>💡 Approach:</strong> Parallel: capture without corruption is the skeleton."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) The order’s success will be judged by whether, in time, the river’s condition can be shown by data that no one disputes.",
+          "B) The Court’s order has settled the conflict between employment and the environment in favour of the environment for all time.",
+          "C) The Court’s order shows that regulators should never be trusted, so that courts should carry out the inspections of factories themselves.",
+          "D) The order is plainly excessive, because the Court should have waited for the board to decide what to do about the tanneries."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The last paragraph says the test of the order will be whether the river’s condition can be shown by data that no one disputes.<br><br>• <strong>Why Option B is Wrong:</strong> The author says the order does not settle the trade-off.<br><br>• <strong>Why Option C is Wrong:</strong> The author says an order cannot make a regulator trusted, but does not say regulators should never be trusted or courts should inspect.<br><br>• <strong>Why Option D is Wrong:</strong> The author presents both the critic’s and the defender’s case and does not call the order plainly excessive.<br><br><strong>💡 Approach:</strong> Agree-with: the closing paragraph states the author’s test."
+      }
+    ]
+  },
+  {
+    "id": "rc-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Ten Votes Are Not Enough: The Arithmetic of Choosing a UN Chief",
+    "genre": "Current Affairs / International Organisations & Reasoning",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1093 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "deadlock",
+          "type": "noun",
+          "def": "A situation in which no progress is possible",
+          "ex": "The poll ended in deadlock.",
+          "meaning": "A situation in which no progress is possible",
+          "example": "The poll ended in deadlock."
+        },
+        {
+          "word": "veto",
+          "type": "noun",
+          "def": "A right to reject a decision",
+          "ex": "Each permanent member holds a veto.",
+          "meaning": "A right to reject a decision",
+          "example": "Each permanent member holds a veto."
+        },
+        {
+          "word": "caretaker",
+          "type": "noun",
+          "def": "A person temporarily in charge",
+          "ex": "A caretaker would take over.",
+          "meaning": "A person temporarily in charge",
+          "example": "A caretaker would take over."
+        },
+        {
+          "word": "incumbent",
+          "type": "noun",
+          "def": "The current holder of an office",
+          "ex": "The incumbent steps down in December.",
+          "meaning": "The current holder of an office",
+          "example": "The incumbent steps down in December."
+        },
+        {
+          "word": "stalemate",
+          "type": "noun",
+          "def": "A situation in which neither side can progress",
+          "ex": "The stalemate persisted.",
+          "meaning": "A situation in which neither side can progress",
+          "example": "The stalemate persisted."
+        },
+        {
+          "word": "discreet",
+          "type": "adjective",
+          "def": "Careful and prudent in speech and action",
+          "ex": "A discreet diplomat avoids publicity.",
+          "meaning": "Careful and prudent in speech and action",
+          "example": "A discreet diplomat avoids publicity."
+        },
+        {
+          "word": "acquiesce",
+          "type": "verb",
+          "def": "To accept reluctantly without protest",
+          "ex": "Powers may acquiesce in a compromise.",
+          "meaning": "To accept reluctantly without protest",
+          "example": "Powers may acquiesce in a compromise."
+        },
+        {
+          "word": "consensus",
+          "type": "noun",
+          "def": "General agreement",
+          "ex": "Consensus has proved elusive.",
+          "meaning": "General agreement",
+          "example": "Consensus has proved elusive."
+        },
+        {
+          "word": "concoct",
+          "type": "verb",
+          "def": "To invent or devise",
+          "ex": "He accused them of concocting objections.",
+          "meaning": "To invent or devise",
+          "example": "He accused them of concocting objections."
+        },
+        {
+          "word": "elusive",
+          "type": "adjective",
+          "def": "Difficult to find or achieve",
+          "ex": "Agreement remains elusive.",
+          "meaning": "Difficult to find or achieve",
+          "example": "Agreement remains elusive."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "a dark horse",
+          "def": "A little-known competitor who might win",
+          "ex": "A dark horse may yet emerge.",
+          "meaning": "A little-known competitor who might win",
+          "example": "A dark horse may yet emerge."
+        },
+        {
+          "idiom": "back to the drawing board",
+          "def": "To start again after a failure",
+          "ex": "Eleven polls later, it is back to the drawing board.",
+          "meaning": "To start again after a failure",
+          "example": "Eleven polls later, it is back to the drawing board."
+        },
+        {
+          "idiom": "a lame duck",
+          "def": "A person in office with little power because their term is ending",
+          "ex": "The outgoing chief is a lame duck.",
+          "meaning": "A person in office with little power because their term is ending",
+          "example": "The outgoing chief is a lame duck."
+        },
+        {
+          "idiom": "bide one’s time",
+          "def": "To wait for the right moment",
+          "ex": "Some powers bide their time.",
+          "meaning": "To wait for the right moment",
+          "example": "Some powers bide their time."
+        },
+        {
+          "idiom": "horse-trading",
+          "def": "Hard bargaining with concessions",
+          "ex": "The post is the subject of horse-trading.",
+          "meaning": "Hard bargaining with concessions",
+          "example": "The post is the subject of horse-trading."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "step down",
+          "def": "To resign or leave office",
+          "ex": "Guterres will step down.",
+          "meaning": "To resign or leave office",
+          "example": "Guterres will step down."
+        },
+        {
+          "verb": "line up behind",
+          "def": "To support",
+          "ex": "States lined up behind a candidate.",
+          "meaning": "To support",
+          "example": "States lined up behind a candidate."
+        },
+        {
+          "verb": "hold out",
+          "def": "To refuse to give in",
+          "ex": "Some members hold out for concessions.",
+          "meaning": "To refuse to give in",
+          "example": "Some members hold out for concessions."
+        },
+        {
+          "verb": "fall short of",
+          "def": "To fail to reach",
+          "ex": "She fell short of the requirement.",
+          "meaning": "To fail to reach",
+          "example": "She fell short of the requirement."
+        },
+        {
+          "verb": "take over",
+          "def": "To assume control",
+          "ex": "A caretaker would take over.",
+          "meaning": "To assume control",
+          "example": "A caretaker would take over."
+        }
+      ]
+    },
+    "passage": "On Wednesday, 17 December 2026, the United Nations Security Council held its eleventh straw poll to choose a successor to Secretary-General António Guterres, whose ten-year term ends on 31 December, and again failed to produce one. According to Al Jazeera and Euronews, which agree on the figures that follow and which relied on council diplomats speaking anonymously, seven candidates remain in the race, and none has the support of all five permanent members of the Council. The best-placed, Rebeca Grynspan of Costa Rica, who heads the UN’s trade agency, received ten votes of encouragement and two of discouragement from permanent members. Lana Nusseibeh of the United Arab Emirates received eight and one, and Rafael Grossi of Argentina, the head of the UN’s nuclear watchdog, eight and three. Guterres said at a farewell press conference, as paraphrased by Al Jazeera, that without agreement a caretaker would probably be chosen to take over on 1 January. This passage uses the poll to explain a system whose arithmetic is often misunderstood, and to ask what its repeated failure shows.\n\nBegin with the rules, as Euronews describes them. The Security Council has fifteen members, five permanent, each holding a veto, and ten elected for two-year terms. In a straw poll, which is secret and informal, each member says for each candidate whether it “encourages” or “discourages” the candidacy. A candidate needs at least nine encouraging votes, which is the number needed to carry any substantive decision in the Council, and, crucially, no discouraging vote from a permanent member, since such a vote would be a veto if the poll were formal. The two conditions are different in kind. The first is a test of breadth: a majority of the whole Council. The second is a test of tolerance: no one of the five may be strongly opposed.\n\nApply these tests to the reported results. Grynspan satisfies the first, with ten encouraging votes, one more than the minimum, but fails the second, since two permanent members discouraged her. Grossi, with eight encouraging votes, does not reach nine, and he has three discouraging votes from permanent members, which would defeat him even if he did. Nusseibeh, also with eight, has one discouraging vote from a permanent member and so fails both tests. It follows that a candidate can be the most popular in the room and still be unacceptable, and that the number of encouraging votes, which receives the most attention, is the less important figure. In this system a single discouragement from a permanent member outweighs several encouragements from others. The two discouraging votes against Grynspan are therefore worth, in effect, more than the ten in her favour.\n\nWhy have eleven polls produced no result? One explanation is that the permanent members use the process to bargain. A veto-holder may discourage a candidate in order to extract a concession on another matter, and may hold a vote in reserve until the end. On this account, the delay is part of the process and the outcome will come late and suddenly. A second explanation is that the objections are real and are not mere bargaining: the reports note criticism of the United Arab Emirates’ reported role in Sudan’s civil war as an obstacle for Nusseibeh, and the reports give no detail for the other candidates. A third possibility, for which the reports offer no evidence, is that the permanent members disagree about what kind of person the post requires, a forceful public voice or a discreet manager, and no candidate fits the preference of all five. The reports do not decide among these explanations, and probably more than one is at work.\n\nPanama’s ambassador, Eloy Alfaro de Alba, is reported to have said that he did not see how the stalemate could be resolved with the same candidates, and to have accused some unnamed permanent members of “concocting” objections to “perfectly capable” candidates. This is a statement from an elected member who stands outside the veto group, and it should be read as such. It expresses a feeling that is common among states with no veto: that a few countries hold a power that the many cannot overcome. The permanent members would answer that the Secretary-General must be able to deal with all of them, and that a person to whom one of them is strongly opposed would be unable to function. Both claims have force. A Secretary-General without the confidence of the great powers has little influence, and one chosen to suit them may have little independence.\n\nThere are conventions around the process that complicate it further. By tradition the post rotates among regions, and it is Latin America’s turn; there is also pressure to choose a woman, who would be the first in the UN’s eighty-one years. Euronews adds that five new elected members will join the Council in the new year: Portugal, Austria, Kyrgyzstan, Zimbabwe and Trinidad and Tobago. A change in the membership does not alter the five vetoes, but it alters the count of nine, and a candidate who is a few votes short may find the arithmetic different in January. The General Assembly, finally, must approve the Council’s choice. There is a precedent for the Assembly acting when the Council cannot: in 1950, after the Soviet Union refused a second term for Trygve Lie, the Assembly extended his term. Al Jazeera notes that if no successor is chosen by the deadline, the organisation would be without a leader for only the second time in its history, the first being after the death of Dag Hammarskjöld in 1961.\n\nA caretaker, as Euronews describes the idea, would keep the bureaucracy running but would not conduct the quiet diplomacy that the post involves, nor begin new initiatives or appointments. The consequence is that the cost of failure would not be an immediate collapse but a gradual loss of capacity, and this raises the question of why the permanent members would accept it. The answer may be that, for each of them, a weak leader is better than a strong one whom they oppose, which is an uncomfortable conclusion. The poll thus shows something larger than its figures. A system that requires the consent of five powers for every choice protects each of them from an unwelcome outcome, and the price is that it is hard for any outcome to be reached. Whether that is a design flaw or a design purpose depends on whether one thinks the organisation should be led by someone that all five great powers can accept or by the best person available.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best captures the central point of the passage?",
+        "options": [
+          "A) The Secretary-General will be chosen by a vote of the General Assembly, so the failures of the Council’s poll are of no importance to the outcome.",
+          "B) Each permanent member’s veto makes absence of strong opposition matter more than breadth of support, so deadlock follows.",
+          "C) Rebeca Grynspan has been rejected by the Council, so she can no longer be considered a candidate for the post of Secretary-General.",
+          "D) Deadlock in the poll is caused only by the objections of one permanent member, which has used its veto against every candidate in the race."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The passage explains that nine encouraging votes and no permanent-member discouragement are both needed, and that this protects the five powers at the price of deadlock.<br><br>• <strong>Why Option A is Wrong:</strong> The passage says the Assembly must approve the Council’s choice, and the Council’s failure therefore matters.<br><br>• <strong>Why Option C is Wrong:</strong> The reports say she remained the top contender; she has not been rejected.<br><br>• <strong>Why Option D is Wrong:</strong> The passage mentions several possible explanations and does not blame one member.<br><br><strong>💡 Approach:</strong> Central point: pick the option that captures the two-test structure and its consequence."
+      },
+      {
+        "id": "q2",
+        "question": "On the figures in the passage, which statement about the 17 December poll is correct?",
+        "options": [
+          "A) Nusseibeh met both tests, since she had eight encouraging votes and only one discouraging vote from a permanent member.",
+          "B) Grossi met the breadth test with eight votes, since eight is more than half of the fifteen members of the Council.",
+          "C) Grynspan failed the breadth test, since ten encouraging votes is fewer than the nine required for a decision.",
+          "D) Grynspan met the breadth test with ten votes but failed tolerance, as two permanent members discouraged her."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> Nine encouraging votes are required; Grynspan has ten, passing the first test, and two permanent-member discouragements fail the second.<br><br>• <strong>Why Option A is Wrong:</strong> Eight is below nine, and she also has a permanent-member discouragement.<br><br>• <strong>Why Option B is Wrong:</strong> Eight is more than half of fifteen, but the requirement is nine, so Grossi fails.<br><br>• <strong>Why Option C is Wrong:</strong> Ten exceeds nine.<br><br><strong>💡 Approach:</strong> Numerical inference: apply both tests to each candidate’s reported figures."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s statement that two discouraging votes are “worth, in effect, more than the ten in her favour” is meant to show that:",
+        "options": [
+          "A) Grynspan should withdraw from the race, since two of the permanent members have decided that she is not suitable for the post",
+          "B) all permanent members must vote in favour of a candidate before the General Assembly is allowed to consider the matter",
+          "C) the vote count is a poor guide because a veto-holder’s opposition outweighs support from many other members of the Council",
+          "D) the ten elected members of the Council have no influence at all over the choice of the next Secretary-General"
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The sentence means that discouragement from a permanent member can defeat a candidate whatever the number of supporters.<br><br>• <strong>Why Option A is Wrong:</strong> The passage does not recommend withdrawal.<br><br>• <strong>Why Option B is Wrong:</strong> The rule requires no discouragement from a permanent member; it does not require every permanent member to vote in favour.<br><br>• <strong>Why Option D is Wrong:</strong> The elected members’ votes count towards the nine required, so they have some influence.<br><br><strong>💡 Approach:</strong> Function: restate the sentence in plain terms (a veto-holder’s no outweighs numbers)."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the author’s suggestion that the deadlock may be due to real, rather than tactical, objections to candidates?",
+        "options": [
+          "A) Permanent members privately say they would accept anyone in return for concessions elsewhere.",
+          "B) Criticism of the United Arab Emirates’ reported role in Sudan has been made by some of the governments in the Council.",
+          "C) Grynspan has been discouraged by two permanent members in each of the last three polls held by the Council.",
+          "D) The General Assembly extended the term of Trygve Lie in 1950 when the Council could not agree on a successor."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> If objections can be traded for concessions, they are tactical, not real, which weakens the suggestion.<br><br>• <strong>Why Option B is Wrong:</strong> This supports the suggestion that objections are real.<br><br>• <strong>Why Option C is Wrong:</strong> Consistent discouragement does not show whether the cause is tactical.<br><br>• <strong>Why Option D is Wrong:</strong> A historical precedent does not bear on the cause of this deadlock.<br><br><strong>💡 Approach:</strong> Weaken: show that the objections are bargaining chips."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s view that a system requiring consent from five powers “protects each from an unwelcome outcome” at a price is best paralleled by which of the following?",
+        "options": [
+          "A) A committee that decides by a simple majority can take quick decisions, but its members may be outvoted on a matter that they care about.",
+          "B) A committee that is chaired by its oldest member always meets on time, and each meeting is shorter than the last.",
+          "C) A committee that publishes its minutes allows the public to see what was decided, and what each member said during the debate.",
+          "D) A committee needing every member’s approval protects each member from outcomes but finds action hard."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> Unanimity protects each member against an unwelcome decision and makes decisions hard, as the five-power consent does.<br><br>• <strong>Why Option A is Wrong:</strong> Majority rule protects no one in this way and is the opposite case.<br><br>• <strong>Why Option B is Wrong:</strong> The age of the chairman is unrelated.<br><br>• <strong>Why Option C is Wrong:</strong> Publication of minutes concerns transparency, not consent.<br><br><strong>💡 Approach:</strong> Parallel: abstract the skeleton (a veto protects everyone, at the cost of action)."
+      },
+      {
+        "id": "q6",
+        "question": "Which of the following is NOT stated or implied in the passage?",
+        "options": [
+          "A) If no successor is chosen by the end of the year, the UN would be without a leader for only the second time in its history.",
+          "B) The Council has chosen a successor, and the Assembly has approved the choice.",
+          "C) A caretaker would keep the bureaucracy running, but would not conduct quiet diplomacy or begin new initiatives or appointments.",
+          "D) The post is by tradition rotated among regions, and it is Latin America’s turn at present, according to Euronews."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The passage says the Council failed for the eleventh time to choose a successor.<br><br>• <strong>Why Option A is Wrong:</strong> This is stated in the sixth paragraph.<br><br>• <strong>Why Option C is Wrong:</strong> This is stated in the seventh paragraph.<br><br>• <strong>Why Option D is Wrong:</strong> This is stated in the sixth paragraph.<br><br><strong>💡 Approach:</strong> EXCEPT: three options appear in the passage; one reverses a fact."
+      }
+    ]
+  },
+  {
+    "id": "rc-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Taxing the Exit: Why India Revises Its Fuel Export Duty Every Fortnight",
+    "genre": "Current Affairs / Economics & Public Policy",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1059 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "windfall",
+          "type": "noun",
+          "def": "An unexpected gain",
+          "ex": "Windfall gains were taxed.",
+          "meaning": "An unexpected gain",
+          "example": "Windfall gains were taxed."
+        },
+        {
+          "word": "levy",
+          "type": "noun",
+          "def": "A tax or charge imposed",
+          "ex": "A levy was imposed on exports.",
+          "meaning": "A tax or charge imposed",
+          "example": "A levy was imposed on exports."
+        },
+        {
+          "word": "arbitrage",
+          "type": "noun",
+          "def": "Profit from price differences between markets",
+          "ex": "Arbitrage drives exporters abroad.",
+          "meaning": "Profit from price differences between markets",
+          "example": "Arbitrage drives exporters abroad."
+        },
+        {
+          "word": "discretion",
+          "type": "noun",
+          "def": "Freedom to decide what should be done",
+          "ex": "Officials have discretion over the rate.",
+          "meaning": "Freedom to decide what should be done",
+          "example": "Officials have discretion over the rate."
+        },
+        {
+          "word": "diversion",
+          "type": "noun",
+          "def": "The redirection of something to another use",
+          "ex": "Diversion of fuel threatened supply.",
+          "meaning": "The redirection of something to another use",
+          "example": "Diversion of fuel threatened supply."
+        },
+        {
+          "word": "subsidise",
+          "type": "verb",
+          "def": "To support with public money",
+          "ex": "The state subsidises domestic buyers.",
+          "meaning": "To support with public money",
+          "example": "The state subsidises domestic buyers."
+        },
+        {
+          "word": "volatile",
+          "type": "adjective",
+          "def": "Liable to sudden change",
+          "ex": "Crude prices were volatile.",
+          "meaning": "Liable to sudden change",
+          "example": "Crude prices were volatile."
+        },
+        {
+          "word": "punitive",
+          "type": "adjective",
+          "def": "Inflicting punishment",
+          "ex": "A punitive duty would stop exports.",
+          "meaning": "Inflicting punishment",
+          "example": "A punitive duty would stop exports."
+        },
+        {
+          "word": "fiscal",
+          "type": "adjective",
+          "def": "Relating to government revenue",
+          "ex": "Fiscal measures were announced.",
+          "meaning": "Relating to government revenue",
+          "example": "Fiscal measures were announced."
+        },
+        {
+          "word": "calibrate",
+          "type": "verb",
+          "def": "To adjust precisely for a particular purpose",
+          "ex": "The rate is calibrated every fortnight.",
+          "meaning": "To adjust precisely for a particular purpose",
+          "example": "The rate is calibrated every fortnight."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "a double whammy",
+          "def": "Two blows at once",
+          "ex": "Lower prices and a tax were a double whammy.",
+          "meaning": "Two blows at once",
+          "example": "Lower prices and a tax were a double whammy."
+        },
+        {
+          "idiom": "take the edge off",
+          "def": "To reduce the severity of something",
+          "ex": "The cut takes the edge off the burden.",
+          "meaning": "To reduce the severity of something",
+          "example": "The cut takes the edge off the burden."
+        },
+        {
+          "idiom": "a moving target",
+          "def": "Something that keeps changing",
+          "ex": "The price gap is a moving target.",
+          "meaning": "Something that keeps changing",
+          "example": "The price gap is a moving target."
+        },
+        {
+          "idiom": "keep a lid on",
+          "def": "To hold something in check",
+          "ex": "The government wants to keep a lid on prices.",
+          "meaning": "To hold something in check",
+          "example": "The government wants to keep a lid on prices."
+        },
+        {
+          "idiom": "fine-tune",
+          "def": "To make small adjustments for the best result",
+          "ex": "Officials fine-tune the duty.",
+          "meaning": "To make small adjustments for the best result",
+          "example": "Officials fine-tune the duty."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "narrow down",
+          "def": "To reduce the range",
+          "ex": "The gap narrowed down after the cut.",
+          "meaning": "To reduce the range",
+          "example": "The gap narrowed down after the cut."
+        },
+        {
+          "verb": "hold down",
+          "def": "To keep at a low level",
+          "ex": "Prices were held down.",
+          "meaning": "To keep at a low level",
+          "example": "Prices were held down."
+        },
+        {
+          "verb": "ease off",
+          "def": "To become less intense",
+          "ex": "Pressure eased off.",
+          "meaning": "To become less intense",
+          "example": "Pressure eased off."
+        },
+        {
+          "verb": "pass on",
+          "def": "To transfer a cost to others",
+          "ex": "Refiners cannot pass on the duty.",
+          "meaning": "To transfer a cost to others",
+          "example": "Refiners cannot pass on the duty."
+        },
+        {
+          "verb": "phase out",
+          "def": "To withdraw gradually",
+          "ex": "The duty may be phased out.",
+          "meaning": "To withdraw gradually",
+          "example": "The duty may be phased out."
+        }
+      ]
+    },
+    "passage": "Since 27 March 2026, India has levied a special export duty on diesel and aviation turbine fuel, extended to petrol exports from 16 May, in a scheme that the government has revised, according to the reports, once every fortnight. The duty is commonly called a windfall tax. According to a report by Deccan Chronicle and others on the revision that took effect on 1 December, the duty on aviation turbine fuel fell from 12.5 to 7.5 rupees a litre, and that on diesel, made up of a special additional excise duty and a road and infrastructure cess, from 14 to 8 rupees. Petrol exports were exempt for the fortnight. The Finance Ministry said that duties on petrol and diesel sold at home were unchanged. A study digest of the 18 December edition of The Hindu, which could not be checked against the original, mentions a further cut that left the diesel duty at 50 paise a litre and the duty on aviation fuel at zero. This passage uses the scheme to examine a question of economic policy: why would a government tax an export, and what makes such a tax worth revising every two weeks?\n\nThe stated purpose, according to the report, was to increase the availability of fuel at home during the war in West Asia and to stop exporters from taking advantage of the price gap that opened as global crude prices rose. To understand this, consider what an exporter faces. A refiner can sell a litre of diesel at home or abroad, and, other things being equal, will sell where the price, after costs, is higher. If the world price rises above the domestic price, the refiner earns more by exporting. A government that has kept domestic prices from rising would then find its refiners selling abroad and its own market short. An export duty narrows the difference between the two prices that the refiner faces: it reduces what the refiner receives from exporting by the amount of the tax, so that selling at home becomes relatively more attractive.\n\nThis explains the word “windfall”, but the term can mislead. A windfall is a gain that does not come from the effort or the planning of the one who receives it, and a refiner who earns a large margin because world prices have spiked has such a gain. The tax is designed to take part of it. But the justification differs from that of a tax on profits. A profit tax takes a share of what a firm earns and leaves its decision about where to sell unchanged. An export duty is levied on the sale, and its purpose is to change the decision itself. This distinction explains why the scheme is a duty on exports, not a levy on refiners’ earnings: the government’s aim, as reported, was to keep fuel at home, and not simply to raise revenue.\n\nThe fortnightly revision follows from the nature of the target. The gap between world and domestic prices changes as world prices change, and an export duty that was right for last fortnight’s gap would be too high or too low for this fortnight’s. If the duty stays high after the gap has narrowed, exporters are discouraged from selling abroad even when export would not threaten domestic supply, which costs the country foreign exchange and the refiners their markets. If the duty is too low when the gap is wide, the diversion of fuel abroad that the duty was meant to prevent will occur. A duty that is revised on a short cycle can follow the gap more closely, and the reports show it doing so: the rates of 1 December were cuts, and the digest’s later figures, if correct, were deeper cuts, consistent with a narrowing gap.\n\nA short revision cycle has costs of its own. The refiner who must decide today whether to commit cargoes for delivery in three weeks does not know what the duty will be when they sail, and uncertainty of this kind makes it harder to plan. It encourages exporters to wait for the next announcement, when a cut is expected, and to hurry when a rise is feared, behaviour which can exaggerate the swings that the duty is intended to smooth. There is, in addition, a question of discretion. A rule that links the rate to a published formula allows firms to predict it, whereas a rate set by officials every fortnight allows them to be flexible but gives firms little to rely on. The reports consulted describe the schedule of revisions but do not describe the formula, if there is one, and the passage does not assume that there is.\n\nThe scheme can also be seen from the other side, that of firms that could sell at the higher world price. A refiner at home sells under a regime in which the government manages the domestic price, and an export duty is one of several ways in which that management places a burden on those who might otherwise sell abroad. Whether the burden is fair depends on how one regards the domestic price. If it is a public commitment, which firms are expected to help to honour in a crisis, the duty asks them to share a national cost. If it is a private market price which the government has chosen to hold down, the duty asks them to bear the cost of a policy that they did not choose. The reports consulted take neither view, and nothing in the passage assumes either.\n\nIt is possible to draw some conclusions without taking a side. The duty is an instrument to hold fuel at home during a crisis, and its fortnightly revision shows that it is meant to be temporary and to follow conditions. The fall from 14 rupees to 8 for diesel, and the further fall reported by the digest, would on that reading suggest that the crisis in prices has eased. Against that, a government that taxes exports is also, in effect, subsidising domestic buyers at the expense of foreign ones and of its own refiners, and the longer the tax lasts, the more the arrangement resembles a permanent policy. The test of a temporary measure is whether it ends when its cause does, and the pattern of cuts is, on the evidence available, at least consistent with that test.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best expresses the central argument of the passage?",
+        "options": [
+          "A) An export duty holds fuel at home by narrowing the price gap; frequent revision tracks the gap, at a cost to certainty.",
+          "B) India’s fuel export duty is a tax on refiners’ profits, and it should be abolished because the world price of crude has now fallen to a very low level.",
+          "C) A government should never tax exports, because a tax on exports always lowers the revenue of the state and raises the price of fuel at home.",
+          "D) The fortnightly revision shows that the duty has been a failure, since a successful tax would never need to be changed by the government."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The passage explains the mechanism, why revision follows the gap, and the costs of a short cycle.<br><br>• <strong>Why Option B is Wrong:</strong> The passage distinguishes the duty from a profit tax and says nothing about the price of crude being low.<br><br>• <strong>Why Option C is Wrong:</strong> The passage does not say export taxes always lower revenue or raise domestic prices.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says revision follows from the nature of the target, and does not treat it as failure.<br><br><strong>💡 Approach:</strong> Central argument: choose the option that gives mechanism, revision and cost."
+      },
+      {
+        "id": "q2",
+        "question": "According to the passage, how does an export duty differ from a tax on a refiner’s profits?",
+        "options": [
+          "A) The duty is paid only by foreign buyers, while a profit tax is paid by the refiner, who cannot pass it on to anyone",
+          "B) The duty is revised every fortnight, while a profit tax is a fixed rate that cannot be altered by the government",
+          "C) The duty aims to change where the refiner sells; a profit tax leaves that decision unchanged",
+          "D) The duty applies only to petrol, while a profit tax applies to diesel and aviation fuel at the same rate"
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The third paragraph says a profit tax leaves the decision unchanged, while an export duty is levied on the sale to change the decision.<br><br>• <strong>Why Option A is Wrong:</strong> The passage says the duty reduces what the refiner receives; it does not say foreign buyers pay it.<br><br>• <strong>Why Option B is Wrong:</strong> The passage does not say a profit tax cannot be altered.<br><br>• <strong>Why Option D is Wrong:</strong> The duty applied to diesel and aviation fuel and petrol was exempt in the fortnight reported.<br><br><strong>💡 Approach:</strong> Detail: find the distinction the author draws."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s remark that uncertainty about the duty can “exaggerate the swings” it is meant to smooth suggests that:",
+        "options": [
+          "A) the government has deliberately set the duty at a rate so high that no refiner is able to export any fuel",
+          "B) exporters may wait for expected cuts and rush before feared rises, amplifying swings",
+          "C) the duty is a certain way of making domestic prices stable, whatever the behaviour of exporters and refiners",
+          "D) refiners are unaffected by the duty, since they are able to sell all their output at home at higher prices"
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The paragraph says exporters wait for a cut and hurry before a rise, which exaggerates swings.<br><br>• <strong>Why Option A is Wrong:</strong> The passage does not say the duty is prohibitive.<br><br>• <strong>Why Option C is Wrong:</strong> The passage says behaviour can undermine the aim.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says the duty reduces what refiners receive from exporting.<br><br><strong>💡 Approach:</strong> Inference: follow the incentive described in the paragraph."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the author’s suggestion that the pattern of cuts is consistent with a temporary measure ending as its cause fades?",
+        "options": [
+          "A) World crude prices fell in the second half of the year, and the gap between world and domestic fuel prices narrowed.",
+          "B) The Finance Ministry said that duties on petrol and diesel sold at home had not changed during the fortnight.",
+          "C) The duty on diesel exports was first levied in March, and on petrol exports in May of the same year.",
+          "D) The rates were cut only because refiners lobbied, and the world–domestic price gap has in fact widened."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> If the cuts followed lobbying while the gap widened, they would not show the cause fading, which weakens the suggestion.<br><br>• <strong>Why Option A is Wrong:</strong> This supports the suggestion.<br><br>• <strong>Why Option B is Wrong:</strong> Unchanged domestic duties do not bear on whether the cause has faded.<br><br>• <strong>Why Option C is Wrong:</strong> Dates of imposition do not bear on whether cuts reflect the cause fading.<br><br><strong>💡 Approach:</strong> Weaken: give an alternative reason for the cuts."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s explanation of why an export duty makes selling at home relatively more attractive is best paralleled by which of the following?",
+        "options": [
+          "A) A farmer is taxed on produce sold in a distant city, so local sale becomes more attractive.",
+          "B) A farmer is paid a subsidy for growing rice, so that he decides to grow more rice and less wheat in the next season.",
+          "C) A farmer is told to pay a fixed rent for his land, so that he pays the same amount whatever he decides to grow.",
+          "D) A farmer is taxed on his total income, so that he keeps a fixed share of whatever he earns from his crops."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> A tax on one outlet shifts the sale to the other outlet, as the duty shifts fuel to the home market.<br><br>• <strong>Why Option B is Wrong:</strong> This is a subsidy that favours one crop, a different mechanism.<br><br>• <strong>Why Option C is Wrong:</strong> A fixed rent does not change the farmer’s choice.<br><br>• <strong>Why Option D is Wrong:</strong> A tax on total income leaves the decision unchanged, like a profit tax.<br><br><strong>💡 Approach:</strong> Parallel: abstract to ‘a tax on one channel redirects sales to the other channel’."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) The duty is justified in all circumstances, since fuel produced at home should never be sold to foreign buyers by any firm.",
+          "B) The government has no right to influence domestic prices, so it should abandon the duty and allow exports to rise freely.",
+          "C) A temporary measure should end when its cause does, and a long-lasting duty resembles permanent policy.",
+          "D) The fortnightly revision is plainly better than a fixed formula, since firms prefer to plan for rates that change every two weeks."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The final paragraph says the test of a temporary measure is whether it ends when its cause does.<br><br>• <strong>Why Option A is Wrong:</strong> The author takes no side on whether the duty is justified.<br><br>• <strong>Why Option B is Wrong:</strong> The author presents both views of the domestic price and takes no side.<br><br>• <strong>Why Option D is Wrong:</strong> The author says a formula allows firms to predict the rate, while discretion leaves them little to rely on.<br><br><strong>💡 Approach:</strong> Agree-with: the closing paragraph states the author’s test."
       }
     ]
   }
