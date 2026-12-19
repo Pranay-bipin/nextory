@@ -3977,5 +3977,728 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The sixth paragraph says each source answers a different question and that both are needed.<br><br>• <strong>Why Option B is Wrong:</strong> The author says neither source is flawed.<br><br>• <strong>Why Option C is Wrong:</strong> The author says a city’s average depends on the stations that report, so the absence of data shows nothing.<br><br>• <strong>Why Option D is Wrong:</strong> The author says neither ranking is the correct measure of harm without knowing how harm depends on level and duration.<br><br><strong>💡 Approach:</strong> Agree-with: the sixth paragraph states the position; extremes are traps."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-13",
+    "date": "2026-12-13",
+    "title": "Equal Rises, Unequal Feelings: The Arithmetic of Delimitation",
+    "genre": "Current Affairs / Polity & Governance",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1156 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "delimitation",
+          "type": "noun",
+          "def": "The fixing of the boundaries of constituencies",
+          "ex": "Delimitation follows the census.",
+          "meaning": "The fixing of the boundaries of constituencies",
+          "example": "Delimitation follows the census."
+        },
+        {
+          "word": "ratify",
+          "type": "verb",
+          "def": "To give formal consent to make valid",
+          "ex": "States must ratify the amendment.",
+          "meaning": "To give formal consent to make valid",
+          "example": "States must ratify the amendment."
+        },
+        {
+          "word": "apportion",
+          "type": "verb",
+          "def": "To distribute in shares",
+          "ex": "Seats are apportioned among states.",
+          "meaning": "To distribute in shares",
+          "example": "Seats are apportioned among states."
+        },
+        {
+          "word": "disparity",
+          "type": "noun",
+          "def": "A great difference",
+          "ex": "The disparity in population per seat remains.",
+          "meaning": "A great difference",
+          "example": "The disparity in population per seat remains."
+        },
+        {
+          "word": "proportional",
+          "type": "adjective",
+          "def": "Corresponding in size or amount",
+          "ex": "A proportional rise keeps shares fixed.",
+          "meaning": "Corresponding in size or amount",
+          "example": "A proportional rise keeps shares fixed."
+        },
+        {
+          "word": "enfranchise",
+          "type": "verb",
+          "def": "To give the right to vote or be represented",
+          "ex": "The measure aims to enfranchise women more fully.",
+          "meaning": "To give the right to vote or be represented",
+          "example": "The measure aims to enfranchise women more fully."
+        },
+        {
+          "word": "malapportionment",
+          "type": "noun",
+          "def": "Unequal representation of voters",
+          "ex": "Malapportionment gives some votes more weight.",
+          "meaning": "Unequal representation of voters",
+          "example": "Malapportionment gives some votes more weight."
+        },
+        {
+          "word": "incumbent",
+          "type": "noun",
+          "def": "A person currently holding office",
+          "ex": "Incumbents may lose their seats.",
+          "meaning": "A person currently holding office",
+          "example": "Incumbents may lose their seats."
+        },
+        {
+          "word": "quorum",
+          "type": "noun",
+          "def": "The minimum number of members needed for a meeting",
+          "ex": "The house lacked a quorum.",
+          "meaning": "The minimum number of members needed for a meeting",
+          "example": "The house lacked a quorum."
+        },
+        {
+          "word": "plenary",
+          "type": "adjective",
+          "def": "Attended by all members",
+          "ex": "A plenary session debated the bill.",
+          "meaning": "Attended by all members",
+          "example": "A plenary session debated the bill."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "a level playing field",
+          "def": "A situation that is fair to all",
+          "ex": "The reform seeks a level playing field.",
+          "meaning": "A situation that is fair to all",
+          "example": "The reform seeks a level playing field."
+        },
+        {
+          "idiom": "the thin end of the wedge",
+          "def": "A small first step towards something larger",
+          "ex": "Critics call it the thin end of the wedge.",
+          "meaning": "A small first step towards something larger",
+          "example": "Critics call it the thin end of the wedge."
+        },
+        {
+          "idiom": "a foregone conclusion",
+          "def": "A result that is certain in advance",
+          "ex": "The vote was a foregone conclusion.",
+          "meaning": "A result that is certain in advance",
+          "example": "The vote was a foregone conclusion."
+        },
+        {
+          "idiom": "by the book",
+          "def": "In strict accordance with the rules",
+          "ex": "The process was handled by the book.",
+          "meaning": "In strict accordance with the rules",
+          "example": "The process was handled by the book."
+        },
+        {
+          "idiom": "in good faith",
+          "def": "With honest intentions",
+          "ex": "Objections were raised in good faith.",
+          "meaning": "With honest intentions",
+          "example": "Objections were raised in good faith."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "freeze out",
+          "def": "To exclude",
+          "ex": "Smaller states fear being frozen out.",
+          "meaning": "To exclude",
+          "example": "Smaller states fear being frozen out."
+        },
+        {
+          "verb": "sign into",
+          "def": "To make law by signing",
+          "ex": "The President signed the bill into law.",
+          "meaning": "To make law by signing",
+          "example": "The President signed the bill into law."
+        },
+        {
+          "verb": "walk out",
+          "def": "To leave a meeting in protest",
+          "ex": "Members walked out before the vote.",
+          "meaning": "To leave a meeting in protest",
+          "example": "Members walked out before the vote."
+        },
+        {
+          "verb": "carry out",
+          "def": "To perform",
+          "ex": "The commission will carry out the exercise.",
+          "meaning": "To perform",
+          "example": "The commission will carry out the exercise."
+        },
+        {
+          "verb": "weigh up",
+          "def": "To consider carefully",
+          "ex": "Voters must weigh up the arguments.",
+          "meaning": "To consider carefully",
+          "example": "Voters must weigh up the arguments."
+        }
+      ]
+    },
+    "passage": "On 12 December 2026, according to a report by the Press Trust of India carried by Business Today, President Droupadi Murmu gave her assent to the Constitution (132nd Amendment) Bill, which provides for one-third of the seats in the Lok Sabha and the State Legislative Assemblies to be reserved for women, and for a fresh delimitation of constituencies. The bill had passed the Lok Sabha on 1 December by 363 votes to 166 and the Rajya Sabha on 3 December by 177 to 65, according to Swarajya, and it reached the required number of fourteen state ratifications on 10 December. Because an amendment of this kind needs the approval of at least half of the twenty-eight state legislatures, the ratifications mattered as much as the votes in Parliament. This passage relies on those reports and on a digest of a newspaper account, and attributes contested claims to the people who made them. Its subject is a puzzle that the figures themselves pose: how can a measure raise every state’s seats by the same proportion and still be argued over as if it divided the states unequally?\n\nThe provisions, as reported, are these. The ceiling on the size of the Lok Sabha rises from 543 to 850. Each state and Union Territory receives a fifty per cent increase in its seats in the Lok Sabha, with a matching expansion of state legislatures. The relative share of each state in parliamentary representation is to be kept as it is until 2051, while boundaries are redrawn, and women’s reservation takes effect after the first delimitation following commencement. The delimitation is to be done on the basis of the latest published census figures, which at present means the census of 2011, so that the reservation need not wait for the census due in 2027. A Delimitation Commission, headed by a serving or retired judge of the Supreme Court, is to be set up, and it is expected, according to one report, to begin work by March 2027.\n\nA first observation concerns arithmetic. If every state’s number of seats rises by fifty per cent, then every state’s share of the whole is unchanged: a state that holds one-tenth of the seats before the increase holds one-tenth after it. This is what the clause preserving relative shares until 2051 describes. It is also a deliberate design choice, because the alternative, redrawing seats in proportion to present populations, would give more seats to the states whose populations have grown fastest and fewer, in relative terms, to those which have succeeded in slowing their growth. By freezing the shares, the amendment protects the second group from the penalty that population control would otherwise impose on it. The ceiling of 850 itself is higher than the figure that a uniform fifty per cent rise would produce, which is about 815 on the base of 543, and the reports do not say how the difference is to be used. It may be a margin for adjustment; the passage cannot tell which.\n\nYet the measure has been contested. According to a digest of a newspaper account, the leader of a political party in Bihar, Prashant Kishor, called the bill’s passage a “black day” for Bihar’s voters, arguing that Bihar would get fewer Lok Sabha seats than Tamil Nadu or Kerala. In Manipur, the Congress party is reported to have questioned the state assembly’s approval, citing the fact that census work there is on hold and asking for special provisions for differences in population; in Madhya Pradesh, Congress members walked out before a voice vote. Kerala’s assembly, according to the Business Today report, rejected the ratification resolution, the first to do so, though the report does not give its reasons. A reader who wishes to judge these objections must first ask what each of them compares. Kishor’s statement, if it compares absolute numbers of seats, would be true or false both before and after the amendment, depending on figures for the states that the passage does not have. If it means that Bihar will be under-represented relative to its population, it is a different claim, to which the arithmetic of equal percentage increases gives an answer in a different way.\n\nThat second claim is the heart of the dispute, and it explains why a uniform increase can still feel uneven. Representation can be measured in two ways: by a state’s share of seats, and by the number of people each member represents. A uniform rise leaves shares unchanged, but it does nothing to change the second figure between states. If one state had a larger population per seat than another before the amendment, it will have a larger population per seat after it. The amendment therefore preserves whatever inequality already exists, and what one thinks of it depends on how one views that inequality. A state with a high population per seat may say that its voters are underrepresented, and that the freeze fixes the injustice in place for twenty-five years. A state with a low population per seat may reply that it has been rewarded for nothing except slower population growth, and that the freeze prevents it from being penalised for a policy that the Union urged on it.\n\nThe census adds a further wrinkle. The use of the 2011 figures, if reported correctly, allows the reservation for women to proceed without delay, which supporters will say is the main purpose and which the digest does not contradict. But it means that delimitation will rest on figures that are fifteen years old, and the objection from Manipur concerns the very problem of data. A set of constituencies drawn on old numbers may be fair to the year that the numbers were collected and unfair to the year in which the votes are cast. The counter-argument is that waiting for a new census would postpone women’s reservation by several years, and that a partial remedy now is better than a perfect one later. Reasonable people can weigh these differently, and nothing in the reports available supplies a measure by which to decide.\n\nIt would be a mistake to read the episode as a simple contest between a government that wants reform and states that resist it. Fourteen state legislatures have ratified the amendment, including states of different political leanings, and two others are reported by one source to have approved on 12 December. At the same time, some objections have been raised in good faith, and one state has voted against. The measure combines two aims, an increase in women’s representation and a redrawing of boundaries, which different groups value differently, and it is the combination, not either aim alone, that produces the argument. Understanding the amendment requires keeping these parts apart: what it does to shares, what it does to population per seat, and what it does for women. A person who has done so will be able to say which objection is directed at which part.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best captures the central point of the passage?",
+        "options": [
+          "A) The amendment is plainly unjust to states in the south, since it gives them fewer seats and reduces the share of their voters in Parliament.",
+          "B) A uniform rise keeps each state’s share unchanged but not population per seat, so the dispute depends on the measure used.",
+          "C) The amendment must be accepted as fair, because fourteen state legislatures ratified it and Parliament passed it by large majorities in both houses.",
+          "D) The census of 2011 is too old to be used, so delimitation and women’s reservation should both be postponed until a new census is complete."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The passage shows that equal percentage rises preserve shares but not population per seat, and that objections differ according to which measure is used.<br><br>• <strong>Why Option A is Wrong:</strong> The passage says the shares are preserved and the south is protected from a penalty; “fewer seats” is wrong.<br><br>• <strong>Why Option C is Wrong:</strong> The passage notes that ratification does not settle whether objections are reasonable, and it says some are made in good faith.<br><br>• <strong>Why Option D is Wrong:</strong> The passage presents the counter-argument that waiting would postpone reservation, and it does not call the 2011 data unusable.<br><br><strong>💡 Approach:</strong> Central point: pick the option that integrates the arithmetic and the competing measures."
+      },
+      {
+        "id": "q2",
+        "question": "Based on the passage, a uniform fifty per cent increase on a base of 543 seats would produce roughly how many seats, and what does the passage say about the ceiling of 850?",
+        "options": [
+          "A) About 815 seats, and the passage says the ceiling of 850 will be reached in full in the first delimitation under the amendment.",
+          "B) About 850 seats, and the passage says the ceiling is exactly the figure that a uniform fifty per cent rise would give.",
+          "C) About 815 seats; the ceiling is higher, and the passage cannot say how the gap will be used.",
+          "D) About 785 seats, and the passage says the ceiling is lower than the figure that the uniform fifty per cent rise would give."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> 543 × 1.5 ≈ 815, below 850; the passage says the reports do not explain the difference.<br><br>• <strong>Why Option A is Wrong:</strong> The passage does not say that the ceiling will be reached in full.<br><br>• <strong>Why Option B is Wrong:</strong> 850 is not 543 plus fifty per cent.<br><br>• <strong>Why Option D is Wrong:</strong> 543 × 1.5 is about 815, not 785, and the ceiling is higher, not lower.<br><br><strong>💡 Approach:</strong> Numerical inference: compute 543 × 1.5 and compare with 850."
+      },
+      {
+        "id": "q3",
+        "question": "The author discusses the claim that Bihar “would get fewer seats than Tamil Nadu or Kerala” in order to show that:",
+        "options": [
+          "A) a claim must be checked for what it compares, since absolute number and population per seat differ",
+          "B) the claim is false, since Bihar’s population is lower than that of Tamil Nadu or Kerala by a wide margin at present",
+          "C) the claim proves that the amendment was designed to reduce the representation of the northern states in Parliament",
+          "D) political leaders who criticise the amendment are acting in bad faith and do not believe what they say in public"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The paragraph says a reader must ask what each objection compares, and distinguishes absolute seats from relative under-representation.<br><br>• <strong>Why Option B is Wrong:</strong> The passage does not say the claim is false and gives no population comparison.<br><br>• <strong>Why Option C is Wrong:</strong> The passage does not say the amendment was designed in that way.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says some objections are made in good faith.<br><br><strong>💡 Approach:</strong> Function: identify the analytical step the author takes with the claim."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the argument that freezing relative shares protects states that slowed their population growth from a penalty?",
+        "options": [
+          "A) The reservation for one-third of seats for women applies in the same proportion in every state and Union Territory in the country.",
+          "B) Fourteen state legislatures, including some in the south, ratified the amendment before it was sent to the President for assent.",
+          "C) A Delimitation Commission headed by a judge of the Supreme Court will redraw boundaries within each state after the amendment.",
+          "D) Seats are to be redistributed by 2011 populations, so faster-growing states gain a larger share."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> If seats were to be redistributed by population, shares would change in favour of faster-growing states, so the freeze would not protect the slower-growing ones.<br><br>• <strong>Why Option A is Wrong:</strong> This concerns reservation, not the distribution of seats among states.<br><br>• <strong>Why Option B is Wrong:</strong> Ratification by southern states does not show that the freeze fails to protect them.<br><br>• <strong>Why Option C is Wrong:</strong> Redrawing boundaries within each state does not affect shares among states.<br><br><strong>💡 Approach:</strong> Weaken: remove the premise that the shares are frozen; show they would move."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s point that equal percentage increases leave the inequality in population per seat unchanged is best paralleled by which of the following?",
+        "options": [
+          "A) A teacher awards bonus marks to every pupil, so that the pupil who failed the test is now said to have passed.",
+          "B) Every employee gets a ten per cent pay rise, so the pay gap between employees remains.",
+          "C) A shop cuts every price by half, so that customers who could not afford any item can now afford all of them.",
+          "D) A bank pays all depositors the same interest, so that every depositor has earned an identical amount at year’s end."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> A uniform proportional rise preserves ratios and gaps, which is the passage’s point about shares and population per seat.<br><br>• <strong>Why Option A is Wrong:</strong> Bonus marks change who passes; they are not a uniform proportional change that preserves ratios.<br><br>• <strong>Why Option C is Wrong:</strong> Halving all prices does not preserve any inequality in the relevant sense; it is a claim about affordability.<br><br>• <strong>Why Option D is Wrong:</strong> Equal interest rates do not produce identical amounts where deposits differ.<br><br><strong>💡 Approach:</strong> Parallel: abstract to ‘a uniform proportional change preserves existing ratios’."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) The amendment is a plain contest between a reforming government and states that resist reform, so objections should be dismissed.",
+          "B) The census of 2011 is accurate enough for delimitation, so nobody should raise any objection about the age of the data.",
+          "C) Understanding it means separating its effect on shares, on population per seat and for women.",
+          "D) The freeze on relative shares until 2051 is plainly unfair to every state, and it should be removed before delimitation begins."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The final paragraph says the amendment should be understood by keeping those three parts apart so that each objection can be placed.<br><br>• <strong>Why Option A is Wrong:</strong> The author warns that it would be a mistake to read the episode that way.<br><br>• <strong>Why Option B is Wrong:</strong> The author says reasonable people weigh the question of old data differently.<br><br>• <strong>Why Option D is Wrong:</strong> The author does not condemn the freeze as unfair to every state; the passage presents arguments on both sides.<br><br><strong>💡 Approach:</strong> Agree-with: the final paragraph gives the author’s analytical stance; absolutes are traps."
+      }
+    ]
+  }.
+  {
+    "id": "rc-2026-12-14",
+    "date": "2026-12-14",
+    "title": "Ninety-Six Per Cent of What? Reading a Trade Deal’s Numbers",
+    "genre": "Current Affairs / International Trade & Data Interpretation",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1101 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "preferential",
+          "type": "adjective",
+          "def": "Giving advantage to certain parties",
+          "ex": "Preferential tariffs favour partners.",
+          "meaning": "Giving advantage to certain parties",
+          "example": "Preferential tariffs favour partners."
+        },
+        {
+          "word": "tariff",
+          "type": "noun",
+          "def": "A tax on imports or exports",
+          "ex": "The tariff fell by half.",
+          "meaning": "A tax on imports or exports",
+          "example": "The tariff fell by half."
+        },
+        {
+          "word": "quota",
+          "type": "noun",
+          "def": "A fixed limit on the quantity allowed",
+          "ex": "Cars enter under a quota.",
+          "meaning": "A fixed limit on the quantity allowed",
+          "example": "Cars enter under a quota."
+        },
+        {
+          "word": "ratify",
+          "type": "verb",
+          "def": "To give formal approval to make valid",
+          "ex": "India must ratify the pact.",
+          "meaning": "To give formal approval to make valid",
+          "example": "India must ratify the pact."
+        },
+        {
+          "word": "protectionism",
+          "type": "noun",
+          "def": "The policy of shielding domestic industry from imports",
+          "ex": "Farm exclusions reflect protectionism.",
+          "meaning": "The policy of shielding domestic industry from imports",
+          "example": "Farm exclusions reflect protectionism."
+        },
+        {
+          "word": "reciprocal",
+          "type": "adjective",
+          "def": "Given or felt by both sides",
+          "ex": "The concessions are reciprocal.",
+          "meaning": "Given or felt by both sides",
+          "example": "The concessions are reciprocal."
+        },
+        {
+          "word": "concession",
+          "type": "noun",
+          "def": "Something yielded in a negotiation",
+          "ex": "Each side made a concession.",
+          "meaning": "Something yielded in a negotiation",
+          "example": "Each side made a concession."
+        },
+        {
+          "word": "asymmetry",
+          "type": "noun",
+          "def": "Lack of equality or balance between two sides",
+          "ex": "The asymmetry favours larger exporters.",
+          "meaning": "Lack of equality or balance between two sides",
+          "example": "The asymmetry favours larger exporters."
+        },
+        {
+          "word": "remit",
+          "type": "noun",
+          "def": "The scope of authority of a body",
+          "ex": "Procurement lay outside the deal’s remit.",
+          "meaning": "The scope of authority of a body",
+          "example": "Procurement lay outside the deal’s remit."
+        },
+        {
+          "word": "phased",
+          "type": "adjective",
+          "def": "Carried out in stages",
+          "ex": "The cuts are phased over years.",
+          "meaning": "Carried out in stages",
+          "example": "The cuts are phased over years."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "the devil is in the detail",
+          "def": "Problems lie in the small print",
+          "ex": "The devil is in the detail of the quotas.",
+          "meaning": "Problems lie in the small print",
+          "example": "The devil is in the detail of the quotas."
+        },
+        {
+          "idiom": "a mixed blessing",
+          "def": "Something with both good and bad effects",
+          "ex": "The deal is a mixed blessing.",
+          "meaning": "Something with both good and bad effects",
+          "example": "The deal is a mixed blessing."
+        },
+        {
+          "idiom": "level the playing field",
+          "def": "To remove unfair advantages",
+          "ex": "The pact aims to level the playing field.",
+          "meaning": "To remove unfair advantages",
+          "example": "The pact aims to level the playing field."
+        },
+        {
+          "idiom": "a foot in the door",
+          "def": "An initial opportunity to enter",
+          "ex": "The agreement gives firms a foot in the door.",
+          "meaning": "An initial opportunity to enter",
+          "example": "The agreement gives firms a foot in the door."
+        },
+        {
+          "idiom": "up to the mark",
+          "def": "Of the expected standard",
+          "ex": "The data are not up to the mark.",
+          "meaning": "Of the expected standard",
+          "example": "The data are not up to the mark."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "open up",
+          "def": "To make accessible",
+          "ex": "The deal opens up new markets.",
+          "meaning": "To make accessible",
+          "example": "The deal opens up new markets."
+        },
+        {
+          "verb": "phase in",
+          "def": "To introduce gradually",
+          "ex": "Cuts are phased in over seven years.",
+          "meaning": "To introduce gradually",
+          "example": "Cuts are phased in over seven years."
+        },
+        {
+          "verb": "leave out",
+          "def": "To omit",
+          "ex": "Beef was left out.",
+          "meaning": "To omit",
+          "example": "Beef was left out."
+        },
+        {
+          "verb": "sign off",
+          "def": "To approve formally",
+          "ex": "Ministers signed off the text.",
+          "meaning": "To approve formally",
+          "example": "Ministers signed off the text."
+        },
+        {
+          "verb": "carve out",
+          "def": "To create by exclusion",
+          "ex": "Farm goods were carved out.",
+          "meaning": "To create by exclusion",
+          "example": "Farm goods were carved out."
+        }
+      ]
+    },
+    "passage": "On 9 December 2026, according to Euronews and other reports, the member states of the European Union, meeting in the Council, approved the signing of a free trade agreement with India. Business Today reported that the signing was set for 16 December, during Prime Minister Narendra Modi’s visit to Brussels. The agreement was concluded in New Delhi in January 2026 after nearly two decades of on-off negotiation, and the European Commission has described it as the largest trade deal that either side has made. Headlines have repeated the most impressive of its figures: India, it is said, will eliminate or reduce duties on 96.6 per cent of European goods exports, and the European Union will remove tariffs on 99.5 per cent of its tariff lines for Indian goods over seven years. These are accurate as reported, but a number of this kind describes the structure of a deal and not necessarily its effect. This passage is about how to read such figures, using the trade agreement as its example.\n\nConsider first what is being counted. The figure of 99.5 per cent refers to tariff lines, the thousands of product categories into which customs authorities divide trade. A tariff line is a unit of classification, not a unit of value. A line covering a rare industrial component counts for exactly as much, in the percentage, as one covering the product that accounts for a tenth of all exports. A trade-weighted figure, which gives each line the weight of the trade that actually passes through it, may therefore be quite different from the line-count. The Indian figure of 96.6 per cent is stated, as reported, as a share of European goods exports, which is closer to a weighted measure, and the contrast between the two figures is a reminder that they may be measuring different things. A reader should be careful not to set the two side by side as if they were the same kind of number.\n\nConsider next the phrase “eliminate or reduce”. The Indian commitment is to remove or lower duties on the stated share of goods, and the difference matters. A product whose duty falls from 150 per cent to 40 per cent is counted as reduced, though the remaining duty is high enough to keep it expensive. The reports give examples of such cases: wine duties, reportedly, fall from 150 per cent to a range of 20 to 30 per cent, and spirits move to a flat 40 per cent, where they had faced up to 150 per cent; car tariffs fall from 110 per cent to as low as 10 per cent, but subject to quotas. Each of these is a large reduction, and also a reminder that the headline percentage includes goods whose duties will remain substantial, and, in the case of cars, goods whose benefit is limited by the number that may enter at the lower rate.\n\nThird, consider what is left out. According to the Euronews report, beef, chicken, rice and sugar were excluded from the agreement in order to protect European farmers. A digest of a newspaper account adds that the European Union refused an Indian offer on government procurement similar to the one in the Indian agreement with the United Kingdom, and that India is as a result excluded from the “Made in Europe” initiative; the same digest reports critics’ view that the chapter on trade and sustainable development is weaker than the Union’s usual standard. These are claims of one secondary source, and the passage does not endorse them. They illustrate, however, a principle which applies to every trade agreement: what is excluded is chosen by the party with most to lose from competition, and it follows that the goods excluded are often those on which the other party would gain most. A deal that covers nearly all lines may still leave out the few that matter most to one side.\n\nFourth, consider timing. The European Union’s tariff cuts are to be phased in over up to seven years in the case of the lines described, and the reports say that cuts on some items would be introduced over a period of up to ten years. The agreement must still be approved by the European Parliament and ratified by India before it can enter into force, and one report suggested that it might take effect by the middle of 2027. For the benefits that the Commission has estimated, in particular savings of up to four billion euros a year for European exporters and a doubling of European goods exports to India by 2032, the dates matter. A figure of savings “up to” a sum describes a ceiling reached only when the cuts are complete, and a projection to 2032 assumes that the deal enters into force and that other things stay equal. Both are estimates by the party that negotiated the agreement, and a reader would be right to treat them as expectations.\n\nNone of this implies that the agreement is of little consequence. The trade between the two parties, which the digest puts at about 118 billion euros in goods in 2025 and 67 billion in services in 2024, is large, and a reduction of duties as steep as that on cars or wine will change what firms find it profitable to sell. The point is more limited: that the headline numbers answer the question “how comprehensive is the text?” and not the question “how much will trade increase, and who will benefit?” The second question depends on quotas, on the speed of phasing, on non-tariff barriers such as standards and procedures, which the reports mention only in passing through the Commissioner’s remark that the safety of European consumers is non-negotiable, and on the willingness of firms to use the preferences on offer.\n\nThe final lesson is about the language of announcement. A figure such as 96.6 per cent is a statement of coverage and is useful for that purpose; to treat it as a measure of benefit is to commit an error of category. The better approach is to ask, of any trade deal, four questions: what is the unit being counted, what is the remaining barrier after the cut, which sectors have been excluded, and how long before the full effect arrives. A reader who asks these will not need to doubt the figures in order to doubt the conclusions that are often drawn from them. Ministers and commissioners are entitled to be proud of a large agreement, and critics are entitled to point to its gaps, but the facts themselves allow either side to be partly right.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best captures the central argument of the passage?",
+        "options": [
+          "A) The India–EU agreement is of little consequence, because nearly all the figures quoted about it by officials are inaccurate and are intended to mislead the public.",
+          "B) A trade agreement should be judged only by the share of tariff lines that it covers, since that figure shows exactly how much trade will increase.",
+          "C) Coverage figures show a text’s comprehensiveness, not trade gains, so ask about units, barriers, exclusions and timing.",
+          "D) Excluded products show that a trade agreement is a failure, and any deal that leaves out farm products should be rejected by both parties."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The passage argues that coverage figures measure comprehensiveness and not benefit, and recommends four questions about unit, remaining barrier, exclusions and timing.<br><br>• <strong>Why Option A is Wrong:</strong> The author says none of this implies the agreement is of little consequence, and calls the figures accurate as reported.<br><br>• <strong>Why Option B is Wrong:</strong> The author says the headline numbers answer a different question from how much trade will increase.<br><br>• <strong>Why Option D is Wrong:</strong> The author says excluded products illustrate a general principle and does not call the deal a failure.<br><br><strong>💡 Approach:</strong> Central argument: take the thesis that preserves the author’s distinction; extremes are traps."
+      },
+      {
+        "id": "q2",
+        "question": "Why does the author say that the 99.5 per cent figure and the 96.6 per cent figure should not be set side by side as if identical in kind?",
+        "options": [
+          "A) Because the first applies only to Indian goods and the second applies only to European services",
+          "B) Because the first is a figure reported by the Commission and the second is invented by Indian ministers",
+          "C) Because both figures refer to the same set of goods, so that the difference between them is only a rounding error",
+          "D) Because one counts lines and the other is a share of exports, so they may differ in kind"
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The second paragraph says the first counts tariff lines, a unit of classification, and the second is stated as a share of goods exports, closer to a weighted measure.<br><br>• <strong>Why Option A is Wrong:</strong> Both figures concern goods, not services.<br><br>• <strong>Why Option B is Wrong:</strong> Both are reported figures, and none is said to be invented.<br><br>• <strong>Why Option C is Wrong:</strong> The passage says they may be measuring different things, so the difference is not a rounding error.<br><br><strong>💡 Approach:</strong> Detail: find the stated difference in what is counted."
+      },
+      {
+        "id": "q3",
+        "question": "The author mentions that a duty falling from 150 per cent to 40 per cent is counted as “reduced” in order to show that:",
+        "options": [
+          "A) the figures in the agreement are false, because a duty of 40 per cent is the same as a complete removal of the duty",
+          "B) the headline percentage includes goods whose remaining duties stay high, so it overstates openness",
+          "C) wine and spirits should not have been included in the agreement, since their duties remain higher than those on cars",
+          "D) the European Union has refused to reduce duties on any product that competes with those of its own farmers"
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The paragraph says the headline percentage includes goods whose duties will remain substantial.<br><br>• <strong>Why Option A is Wrong:</strong> The passage does not say the figures are false; it says they describe structure.<br><br>• <strong>Why Option C is Wrong:</strong> The passage makes no recommendation on wine and spirits.<br><br>• <strong>Why Option D is Wrong:</strong> The passage says farm products were excluded, not that no competing products were reduced.<br><br><strong>💡 Approach:</strong> Function: the example shows a limit of the headline figure."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the author’s claim that a high coverage figure may still leave out the goods that matter most to one side?",
+        "options": [
+          "A) The excluded products together account for under one per cent of the trade either side wants.",
+          "B) Beef, chicken, rice and sugar were excluded from the agreement in order to protect farmers in the European Union.",
+          "C) The European Parliament has not yet approved the agreement, and India has not yet ratified it as the process requires.",
+          "D) A digest says the European Union refused an Indian offer on government procurement and excluded India from an initiative."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> If the excluded goods are a negligible share of the trade that either side wants, the coverage figure would not hide anything important.<br><br>• <strong>Why Option B is Wrong:</strong> The exclusions listed are consistent with the claim.<br><br>• <strong>Why Option C is Wrong:</strong> Approval status does not bear on what the coverage figure leaves out.<br><br>• <strong>Why Option D is Wrong:</strong> The procurement dispute concerns another gap and supports the claim.<br><br><strong>💡 Approach:</strong> Weaken: show that what is excluded is trivial."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s warning about reading a coverage percentage as a measure of benefit is most closely paralleled by which of the following?",
+        "options": [
+          "A) A restaurant boasts that its menu is cooked fresh each day, and every customer is served within five minutes of ordering.",
+          "B) A shop boasts that it opened early, and it records a higher turnover than any other shop in the neighbourhood.",
+          "C) A university boasts that its library lists 99 per cent of subjects, without saying how many books it holds on each.",
+          "D) A railway boasts that its trains run on time, and its fares are lower than those of the buses on the same routes."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> A coverage statistic (subjects listed) says nothing about benefit (books actually available), as the tariff-line share says nothing about trade gains.<br><br>• <strong>Why Option A is Wrong:</strong> This is a claim about speed and freshness, not a coverage figure mistaken for benefit.<br><br>• <strong>Why Option B is Wrong:</strong> This compares a time and a turnover; neither is a coverage statistic.<br><br>• <strong>Why Option D is Wrong:</strong> This compares punctuality and fare, not coverage and benefit.<br><br><strong>💡 Approach:</strong> Parallel: abstract to ‘breadth of coverage mistaken for depth of benefit’."
+      },
+      {
+        "id": "q6",
+        "question": "Which of the following is NOT stated or implied in the passage?",
+        "options": [
+          "A) The agreement has already entered into force, with every tariff cut fully effective from signing.",
+          "B) The European Commission estimates that European exporters could save up to four billion euros a year in customs duties.",
+          "C) Beef, chicken, rice and sugar were excluded from the agreement, according to the Euronews report cited in the passage.",
+          "D) The agreement must still be approved by the European Parliament and ratified by India before it can enter into force."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The passage says the agreement still needs approval and ratification before entry into force, and that cuts are phased in.<br><br>• <strong>Why Option B is Wrong:</strong> This is stated in the fifth paragraph.<br><br>• <strong>Why Option C is Wrong:</strong> This is stated in the fourth paragraph.<br><br>• <strong>Why Option D is Wrong:</strong> This is stated in the fifth paragraph.<br><br><strong>💡 Approach:</strong> EXCEPT: three options appear in the passage; one reverses a fact."
+      }
+    ]
+  },
+  {
+    "id": "rc-2026-12-15",
+    "date": "2026-12-15",
+    "title": "Playing Different Games on One Board: The Structure of a Title Match",
+    "genre": "Current Affairs / Sport, Strategy & Reasoning",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1099 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "asymmetry",
+          "type": "noun",
+          "def": "Lack of equality or balance between two sides",
+          "ex": "The match had an asymmetry of incentives.",
+          "meaning": "Lack of equality or balance between two sides",
+          "example": "The match had an asymmetry of incentives."
+        },
+        {
+          "word": "deficit",
+          "type": "noun",
+          "def": "A shortfall; the amount by which something is behind",
+          "ex": "He faced a two-point deficit.",
+          "meaning": "A shortfall; the amount by which something is behind",
+          "example": "He faced a two-point deficit."
+        },
+        {
+          "word": "repetition",
+          "type": "noun",
+          "def": "A recurrence of a position, which can end a game in a draw",
+          "ex": "Repetition suited the leader.",
+          "meaning": "A recurrence of a position, which can end a game in a draw",
+          "example": "Repetition suited the leader."
+        },
+        {
+          "word": "blunder",
+          "type": "noun",
+          "def": "A stupid or careless mistake",
+          "ex": "A single blunder decided the game.",
+          "meaning": "A stupid or careless mistake",
+          "example": "A single blunder decided the game."
+        },
+        {
+          "word": "incentive",
+          "type": "noun",
+          "def": "A thing that motivates action",
+          "ex": "Each player faced a different incentive.",
+          "meaning": "A thing that motivates action",
+          "example": "Each player faced a different incentive."
+        },
+        {
+          "word": "fortitude",
+          "type": "noun",
+          "def": "Courage in pain or adversity",
+          "ex": "He showed fortitude in defeat.",
+          "meaning": "Courage in pain or adversity",
+          "example": "He showed fortitude in defeat."
+        },
+        {
+          "word": "equanimity",
+          "type": "noun",
+          "def": "Calmness of mind under stress",
+          "ex": "He kept his equanimity.",
+          "meaning": "Calmness of mind under stress",
+          "example": "He kept his equanimity."
+        },
+        {
+          "word": "neutralise",
+          "type": "verb",
+          "def": "To counteract or cancel the effect of",
+          "ex": "A good defender can neutralise an attacker.",
+          "meaning": "To counteract or cancel the effect of",
+          "example": "A good defender can neutralise an attacker."
+        },
+        {
+          "word": "tenacity",
+          "type": "noun",
+          "def": "Persistence; determination",
+          "ex": "His tenacity was admired.",
+          "meaning": "Persistence; determination",
+          "example": "His tenacity was admired."
+        },
+        {
+          "word": "capitulate",
+          "type": "verb",
+          "def": "To surrender",
+          "ex": "He refused to capitulate.",
+          "meaning": "To surrender",
+          "example": "He refused to capitulate."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "on the back foot",
+          "def": "In a defensive position",
+          "ex": "Gukesh was on the back foot after game six.",
+          "meaning": "In a defensive position",
+          "example": "Gukesh was on the back foot after game six."
+        },
+        {
+          "idiom": "with a game to spare",
+          "def": "Having won before the final game",
+          "ex": "He clinched the title with a game to spare.",
+          "meaning": "Having won before the final game",
+          "example": "He clinched the title with a game to spare."
+        },
+        {
+          "idiom": "play it safe",
+          "def": "To avoid risk",
+          "ex": "The leader can play it safe.",
+          "meaning": "To avoid risk",
+          "example": "The leader can play it safe."
+        },
+        {
+          "idiom": "throw caution to the wind",
+          "def": "To take a great risk",
+          "ex": "The trailer had to throw caution to the wind.",
+          "meaning": "To take a great risk",
+          "example": "The trailer had to throw caution to the wind."
+        },
+        {
+          "idiom": "a tall order",
+          "def": "A difficult task",
+          "ex": "Winning two games was a tall order.",
+          "meaning": "A difficult task",
+          "example": "Winning two games was a tall order."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "wear down",
+          "def": "To exhaust gradually",
+          "ex": "Defence wore him down.",
+          "meaning": "To exhaust gradually",
+          "example": "Defence wore him down."
+        },
+        {
+          "verb": "hold on",
+          "def": "To maintain a position",
+          "ex": "He held on to the lead.",
+          "meaning": "To maintain a position",
+          "example": "He held on to the lead."
+        },
+        {
+          "verb": "press on",
+          "def": "To continue with determination",
+          "ex": "The challenger pressed on.",
+          "meaning": "To continue with determination",
+          "example": "The challenger pressed on."
+        },
+        {
+          "verb": "give up",
+          "def": "To surrender or abandon",
+          "ex": "He gave up the open file.",
+          "meaning": "To surrender or abandon",
+          "example": "He gave up the open file."
+        },
+        {
+          "verb": "make up",
+          "def": "To compensate for",
+          "ex": "He could not make up the deficit.",
+          "meaning": "To compensate for",
+          "example": "He could not make up the deficit."
+        }
+      ]
+    },
+    "passage": "On 11 December 2026, in a museum and library in the Geneva suburb of Cologny, the Uzbek grandmaster Javokhir Sindarov drew the thirteenth game of the World Chess Championship against India’s D. Gukesh and became the 19th undisputed world champion. According to Al Jazeera, citing the news agency AFP and Chess.com, the final score was 7.5 to 5.5, the match was scheduled for fourteen games, and Sindarov, who had turned twenty-one on the preceding Tuesday, clinched the title with a game to spare. Gukesh, who is twenty, had held the title for two years. He was reported to have called those years “the most challenging time I’ve faced in my life so far”, and, of the defeat, to have said: “It hurts a lot, but sometimes that’s how it goes.” This passage uses the match to examine something that fans and commentators often describe loosely, the way in which the structure of a contest changes what its players should do and what their mistakes mean.\n\nBegin with arithmetic. A fourteen-game match offers fourteen points, one for each game, with a win scoring one, a draw half a point and a loss nothing. A player who reaches 7.5 has more than half of the total and cannot be overtaken, so 7.5 is the winning score. On the reports’ account, the match stood at 7–5 after game twelve, a lead of two points with two games left. At that moment Sindarov needed only half a point, and a draw in the next game would give it to him. Gukesh, for his part, could reach at most seven points by winning both remaining games, which would level the match at seven points each and not win it. A drawn match would have been resolved by some further procedure, whose details the reports consulted do not give, and so the position after game twelve was one in which the leader needed one draw and the trailing player needed two wins.\n\nThis asymmetry explains why the thirteenth game, which ended in a draw after more than five hours, was in an important sense a decisive game although it produced no decisive result. For the leader, a draw is a victory, and he can play in a way that minimises risk: he can avoid complicated positions, trade pieces, and accept repetition. For the trailing player, a draw is a defeat, and he must create complications, avoid trades and decline repetition. The two players are therefore playing different games on the same board, one trying to simplify and the other to complicate, and a skilled defender can usually neutralise a player who is obliged to attack. That is why the final draw, which looks like a failure of both players to win, can be read as the success of one player’s strategy and the failure of the other’s.\n\nThe reports of earlier games illustrate the opposite danger, which is that necessity may harm the player who is in need. According to FIDE’s report of game twelve, Gukesh gave up control of an open file with one move when another would have kept the balance, and then made two king moves toward the centre which the report calls “inexplicable”. It quotes him as saying that he had lost his sense of danger. Sindarov, playing Black, sacrificed a queen and Gukesh resigned after thirty-three moves. A digest of a newspaper account reported that Gukesh had lost games five and six on consecutive days, largely, as the digest put it, because of time pressure. On a single source, however, such a claim should be treated carefully. A chess game lost with time on the clock is not a game lost to time, and the reports are not specific on how much time was left in each case.\n\nWhat can a reader fairly infer about the relation between stakes and error? One plausible reading is that pressure causes mistakes: a player who must win is more likely to take risks that he would not otherwise take, and to misjudge them. There is some support for this in Gukesh’s own admission about danger. But the evidence permits a second reading, which is that the pressure arose because of the earlier losses and not the reverse. A player who has lost two games in two days is behind, and a player who is behind must take risks. On this view the errors of game twelve were an effect of the position that the earlier defeats had created, not an independent cause of defeat. The two readings are not exclusive, and the reports do not allow a clean separation. What can be said is that the structure of the match turned an early deficit into a requirement to take chances, and that taking chances is, on average, how players lose.\n\nThe response of the winner is also instructive. According to the reports, Sindarov said, “I’m very happy that it ends today. It was really stressful for me,” and called it his best year in chess. The champion of a match who has been ahead for most of it is under pressure of a different kind, the pressure not to lose a lead. Such pressure can push a player toward passive moves and toward accepting draws that give an opponent time to recover, and a player who handles it well, as Sindarov apparently did by drawing the final game, shows a skill that is distinct from calculating variations. A match is not only a succession of positions. It is a test of how a player manages his own state across weeks, and that is part of why the result after fourteen games is a better guide to a player’s quality than the result of any one.\n\nA last point concerns what a match result proves. Seven and a half points to five and a half is a clear margin, but the reports note that Gukesh won game eleven, which, according to a digest, cut Sindarov’s lead to a single point before game twelve restored it to two. In a format with so few games, and with a draw so common at this level, a single win or loss may account for much of the final margin. A prudent reader will therefore attribute to the champion the result of this match and not an unqualified superiority, which a longer series of games might have shown or not. The fair statement is that Sindarov was the better player over these games, and that two years of Gukesh’s reign ended in a contest whose structure, as much as its moves, decided who had to take the risks.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best expresses the central argument of the passage?",
+        "options": [
+          "A) Sindarov won because Gukesh lost games five and six on time, so the result proves that time pressure alone decides chess matches at the top level.",
+          "B) Gukesh was a weak champion who should never have held the title, since he lost the match by two points and lost game twelve by blundering.",
+          "C) The match was settled by luck, because a draw in the final game gave Sindarov the title without his winning a single game in the last three.",
+          "D) Match structure shapes what players must do and what errors mean: the leader plays for draws, the trailer takes risks."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The passage argues that the scoring structure creates asymmetric incentives, with the leader simplifying and the trailer complicating, and that errors should be read in that light.<br><br>• <strong>Why Option A is Wrong:</strong> The passage treats the time-pressure claim as single-sourced and says that a game lost with time left is not lost to time.<br><br>• <strong>Why Option B is Wrong:</strong> The passage does not judge Gukesh as a weak champion, and it presents his own comments on pressure.<br><br>• <strong>Why Option C is Wrong:</strong> The passage does not call the result luck; it calls the draw a successful strategy for the leader.<br><br><strong>💡 Approach:</strong> Central argument: choose the structural thesis; verdicts on players are traps."
+      },
+      {
+        "id": "q2",
+        "question": "According to the passage, why was a draw in game thirteen enough to give Sindarov the title?",
+        "options": [
+          "A) Because the rules say that the champion keeps the title in any match that is drawn after the first twelve games",
+          "B) Because a draw gave him 7.5 of 14 points, more than half, which could not be overtaken",
+          "C) Because Gukesh had resigned the match after game twelve, and a draw was therefore a formality in the thirteenth game",
+          "D) Because he had already won more games than Gukesh, and the number of wins decides the match before total points"
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> After game twelve the score was 7–5; a draw added half a point to make 7.5, more than half of 14, which Gukesh could no longer reach in the one remaining game.<br><br>• <strong>Why Option A is Wrong:</strong> The passage says nothing of such a rule, and the final score was 7.5 to 5.5, not a drawn match.<br><br>• <strong>Why Option C is Wrong:</strong> Gukesh resigned game twelve, not the match, and the passage says he stood to reach at most seven.<br><br>• <strong>Why Option D is Wrong:</strong> The match is decided by total points, with draws counting half.<br><br><strong>💡 Approach:</strong> Numerical inference: add up the points; 7.5 of 14 cannot be overtaken."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s remark that the two players are “playing different games on the same board” is intended to show that:",
+        "options": [
+          "A) Sindarov and Gukesh used different openings in the early games, because each had prepared a different set of moves before the match",
+          "B) the match was organised unfairly, since only one of the players was allowed to play for a draw in the final games",
+          "C) the players had different incentives: one sought to simplify, the other to complicate",
+          "D) the game of chess cannot be judged by results, since players of equal skill obtain results that are quite different from one another"
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The paragraph says the leader can minimise risk and accept repetition while the trailing player must create complications.<br><br>• <strong>Why Option A is Wrong:</strong> The passage says nothing of preparation or openings in the early games.<br><br>• <strong>Why Option B is Wrong:</strong> Nothing in the rules forbade the trailing player from playing for a draw; a draw simply would not help him.<br><br>• <strong>Why Option D is Wrong:</strong> The passage does not claim that results are meaningless.<br><br><strong>💡 Approach:</strong> Function: the phrase summarises the asymmetric incentives."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the author’s second reading, that Gukesh’s errors in game twelve resulted from the pressure created by earlier defeats?",
+        "options": [
+          "A) Gukesh made equally serious errors in earlier games when the match was level.",
+          "B) Gukesh had lost games five and six on consecutive days and was behind in the match when game twelve began.",
+          "C) Sindarov sacrificed a queen in game twelve and Gukesh resigned the game after thirty-three moves, as FIDE reported.",
+          "D) Gukesh said in a press conference after game twelve that the match was not yet mathematically over."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> If he erred as much when there was no pressure, the errors cannot be put down to the pressure created by the deficit.<br><br>• <strong>Why Option B is Wrong:</strong> This is the premise of the author’s reading, and it supports it.<br><br>• <strong>Why Option C is Wrong:</strong> This describes how the game ended and does not bear on the cause of the errors.<br><br>• <strong>Why Option D is Wrong:</strong> A statement that the match was not over does not show the cause of earlier errors.<br><br><strong>💡 Approach:</strong> Weaken: show the errors occurred without the pressure."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s observation about the leader and the trailing player is most closely paralleled by which of the following?",
+        "options": [
+          "A) Two runners in a race both prefer to win, and each runs at the speed that gives him the best chance of a medal.",
+          "B) Two students prepare for an examination, and the one who studies longer is more likely to receive the better mark.",
+          "C) A team ahead by a goal late in a match defends and wastes time, while the team behind sends every player forward.",
+          "D) A shopkeeper and a customer disagree about a price, and the sale is made at a figure between the two."
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The team ahead plays for the status quo and the team behind must take risks, as in the passage’s leader and trailer.<br><br>• <strong>Why Option A is Wrong:</strong> Both runners have the same incentive, so there is no asymmetry.<br><br>• <strong>Why Option B is Wrong:</strong> Both students have the same incentive; the contrast is in effort, not in need.<br><br>• <strong>Why Option D is Wrong:</strong> This describes bargaining over price and not a contest in which one side’s tie is the other’s defeat.<br><br><strong>💡 Approach:</strong> Parallel: abstract the skeleton (the leader wants stability, the trailer needs change)."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) Sindarov’s victory proves that he is superior to Gukesh over any series of games, and no further games would change the verdict.",
+          "B) The result after fourteen games is a better guide to quality than a single game, though a short match leaves some doubt.",
+          "C) A claim that Gukesh lost games five and six on time is certainly true, since the digest that reported it was reliable.",
+          "D) Time pressure is the only cause of error in chess, so Gukesh’s admitted loss of a sense of danger is of no importance."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> The sixth paragraph says the result after fourteen games is a better guide than any one game, and the seventh says a short match leaves room for doubt.<br><br>• <strong>Why Option A is Wrong:</strong> The author says the margin in a short match cannot show unqualified superiority.<br><br>• <strong>Why Option C is Wrong:</strong> The author says a single-source claim of this kind should be treated carefully.<br><br>• <strong>Why Option D is Wrong:</strong> The author does not say that time pressure is the only cause, and takes Gukesh’s comment on danger seriously.<br><br><strong>💡 Approach:</strong> Agree-with: combine the sixth and seventh paragraphs; extremes are traps."
+      }
+    ]
   }
 ]
