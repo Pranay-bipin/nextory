@@ -3736,5 +3736,246 @@
         "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The passage says no replacement had been agreed and no formal negotiation had begun.<br><br>• <strong>Why Option A is Wrong:</strong> This is stated in the third paragraph, with the caveat that it is conditional.<br><br>• <strong>Why Option B is Wrong:</strong> This is stated in the fourth paragraph.<br><br>• <strong>Why Option C is Wrong:</strong> This is stated in the fifth paragraph.<br><br><strong>💡 Approach:</strong> EXCEPT: three options are in the passage; one is invented."
       }
     ]
+  },
+  {
+    "id": "rc-2026-12-12",
+    "date": "2026-12-12",
+    "title": "A Pollutant Nobody Makes: Reading the Ozone Numbers",
+    "genre": "Current Affairs / Environment & Data Interpretation",
+    "difficulty": "IPMAT Extreme Standard",
+    "wordCount": "1083 words",
+    "vocab": {
+      "words": [
+        {
+          "word": "secondary",
+          "type": "adjective",
+          "def": "Resulting from something else, not directly produced",
+          "ex": "Ozone is a secondary pollutant.",
+          "meaning": "Resulting from something else, not directly produced",
+          "example": "Ozone is a secondary pollutant."
+        },
+        {
+          "word": "precursor",
+          "type": "noun",
+          "def": "A substance from which another is formed",
+          "ex": "Precursor gases drive ozone formation.",
+          "meaning": "A substance from which another is formed",
+          "example": "Precursor gases drive ozone formation."
+        },
+        {
+          "word": "exceedance",
+          "type": "noun",
+          "def": "An instance of going beyond a set limit",
+          "ex": "Night-time exceedances were recorded.",
+          "meaning": "An instance of going beyond a set limit",
+          "example": "Night-time exceedances were recorded."
+        },
+        {
+          "word": "benchmark",
+          "type": "noun",
+          "def": "A standard against which things are measured",
+          "ex": "The WHO guideline is a stricter benchmark.",
+          "meaning": "A standard against which things are measured",
+          "example": "The WHO guideline is a stricter benchmark."
+        },
+        {
+          "word": "ambient",
+          "type": "adjective",
+          "def": "Relating to the surrounding environment",
+          "ex": "Ambient air was monitored.",
+          "meaning": "Relating to the surrounding environment",
+          "example": "Ambient air was monitored."
+        },
+        {
+          "word": "attribute",
+          "type": "verb",
+          "def": "To regard as caused by",
+          "ex": "Do not attribute the rise to weather alone.",
+          "meaning": "To regard as caused by",
+          "example": "Do not attribute the rise to weather alone."
+        },
+        {
+          "word": "ubiquitous",
+          "type": "adjective",
+          "def": "Present everywhere",
+          "ex": "Ozone was ubiquitous in the spring.",
+          "meaning": "Present everywhere",
+          "example": "Ozone was ubiquitous in the spring."
+        },
+        {
+          "word": "conflate",
+          "type": "verb",
+          "def": "To combine into one, confusing different things",
+          "ex": "Do not conflate a guideline with a standard.",
+          "meaning": "To combine into one, confusing different things",
+          "example": "Do not conflate a guideline with a standard."
+        },
+        {
+          "word": "tractable",
+          "type": "adjective",
+          "def": "Easy to control or deal with",
+          "ex": "Soot is more tractable than ozone.",
+          "meaning": "Easy to control or deal with",
+          "example": "Soot is more tractable than ozone."
+        },
+        {
+          "word": "corroborate",
+          "type": "verb",
+          "def": "To confirm with additional evidence",
+          "ex": "Satellite data corroborate the station readings.",
+          "meaning": "To confirm with additional evidence",
+          "example": "Satellite data corroborate the station readings."
+        }
+      ],
+      "idioms": [
+        {
+          "idiom": "move the goalposts",
+          "def": "To change the criteria after the fact",
+          "ex": "Changing the benchmark moves the goalposts.",
+          "meaning": "To change the criteria after the fact",
+          "example": "Changing the benchmark moves the goalposts."
+        },
+        {
+          "idiom": "the tip of the iceberg",
+          "def": "A small visible part of a much larger problem",
+          "ex": "The reported cities are the tip of the iceberg.",
+          "meaning": "A small visible part of a much larger problem",
+          "example": "The reported cities are the tip of the iceberg."
+        },
+        {
+          "idiom": "a vicious circle",
+          "def": "A situation in which problems feed one another",
+          "ex": "Heat and ozone form a vicious circle.",
+          "meaning": "A situation in which problems feed one another",
+          "example": "Heat and ozone form a vicious circle."
+        },
+        {
+          "idiom": "read between the lines",
+          "def": "To find a hidden meaning",
+          "ex": "One must read between the lines of the figures.",
+          "meaning": "To find a hidden meaning",
+          "example": "One must read between the lines of the figures."
+        },
+        {
+          "idiom": "take with a pinch of salt",
+          "def": "To treat with scepticism",
+          "ex": "Take single-year data with a pinch of salt.",
+          "meaning": "To treat with scepticism",
+          "example": "Take single-year data with a pinch of salt."
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "verb": "give off",
+          "def": "To emit",
+          "ex": "Vehicles give off nitrogen oxides.",
+          "meaning": "To emit",
+          "example": "Vehicles give off nitrogen oxides."
+        },
+        {
+          "verb": "build up",
+          "def": "To accumulate",
+          "ex": "Ozone builds up in the afternoon.",
+          "meaning": "To accumulate",
+          "example": "Ozone builds up in the afternoon."
+        },
+        {
+          "verb": "break down",
+          "def": "To decompose or analyse",
+          "ex": "Fresh emissions break down ozone nearby.",
+          "meaning": "To decompose or analyse",
+          "example": "Fresh emissions break down ozone nearby."
+        },
+        {
+          "verb": "point to",
+          "def": "To indicate",
+          "ex": "The data point to a wider problem.",
+          "meaning": "To indicate",
+          "example": "The data point to a wider problem."
+        },
+        {
+          "verb": "rule out",
+          "def": "To exclude",
+          "ex": "Weather cannot be ruled out.",
+          "meaning": "To exclude",
+          "example": "Weather cannot be ruled out."
+        }
+      ]
+    },
+    "passage": "Ground-level ozone is the pollutant that is hardest to explain to a person who has been taught that pollution comes out of chimneys and exhausts. Nothing emits it directly. In an analysis published on 30 June 2026, covering 25 Indian cities between 1 March and 10 May of that year, the Centre for Science and Environment described it as a secondary pollutant, formed when nitrogen oxides, volatile organic compounds and carbon monoxide react in strong heat and sunlight. A further report, a data feature in The Hindu on 9 December, as summarised by a study digest, used European satellite-assimilated data to claim that about seventy per cent of India faced “extremely poor” ozone levels across the six most polluted consecutive months up to 15 September, and that no part of the country met the World Health Organization’s peak-season guideline of 60 micrograms per cubic metre. The Indian standard for a maximum eight-hour exposure is 100. This passage is concerned with a question that these figures raise but do not answer: what does it mean for a city to have “too much” of a pollutant that nobody makes?\n\nBegin with what the figures show. According to the CSE analysis, fifteen of the twenty-five cities had summer averages well above the Indian standard. Chandigarh was highest, at 173 micrograms per cubic metre, followed by Jaipur at 120, Ahmedabad at 115 and Bhopal at 109. Bhopal had the longest daily period above safe limits, about seventeen hours, and Lucknow, Mumbai and Bengaluru were not far behind. The Delhi region recorded forty-six nights of night-time exceedance, more than any other region. On the figures as reported, Chandigarh’s average was therefore about seventy-three per cent above the standard of 100, whereas Bhopal’s was nine per cent above. A reader should notice that the cities are ranked by two different yardsticks: the level of the summer average, on which Chandigarh leads, and the length of exposure, on which Bhopal leads. A city may rank high on one and lower on the other, and neither ranking is the correct measure of harm without knowing how the harm depends on level and duration.\n\nThe reason that ozone cannot be tackled like soot is its chemistry. Ozone is made in the air from other gases, so reducing it means reducing those gases, and the relationship is not simple. In some conditions, ozone formation is limited mainly by the supply of volatile organic compounds, and in others by the supply of nitrogen oxides. Where the former is true, a cut in nitrogen oxides can, perhaps surprisingly, raise local ozone for a time, because nitrogen oxide freshly emitted from a vehicle destroys ozone in its immediate neighbourhood. This general point of atmospheric chemistry does not come from the reports cited here, and its effect in any given Indian city would have to be measured, not assumed. What it implies is that a policy aimed at cleaning one pollutant may make a second one worse, and that a city may need a strategy that addresses the gases that form ozone together, not one at a time.\n\nThe reports also point to a feedback. Ozone traps heat, and the CSE analysis is reported to say that higher temperatures encourage the formation of more ozone. If that is so, the pollutant and the climate reinforce one another, and a hot year produces more of it. This has a consequence for how the data should be read. An unusually high reading in a hot spring may reflect weather as much as emissions, and a comparison of one year with another may mistake the first for the second. The CSE analysis covers six years of data, which is a sensible guard against this error, but the summer of 2026 on its own cannot tell us whether the underlying problem is worsening.\n\nStandards raise a different difficulty. The Indian eight-hour standard of 100 is higher than the WHO guideline of 60, and a country need not adopt the latter. A standard is a political and administrative choice as well as a scientific one: it states how much risk a society is willing to tolerate, and what it can afford to enforce. The Hindu report’s statement that no part of India met the WHO guideline is therefore a statement about the distance between two benchmarks, and it should not be read as saying that most of the country’s air was dangerous by India’s own definition. The first claim is nearly certain to be true almost everywhere, since 60 is a demanding figure; the second depends on the Indian standard, on which the reports give only the figure of seventy per cent being “extremely poor”, a category whose definition they do not set out. The distinction is not a quibble. A reader who confuses the two will either alarm or reassure herself without reason.\n\nThe most important gap in the reports is not chemical but practical. Measuring ozone requires monitors, and monitors are few. A city’s average is the average of the stations that report, and a city with five stations may be mapped differently from one with fifty. Satellite-assimilated data, used in The Hindu’s feature, give wide coverage but at a coarser resolution than a street, so they describe the region and not the pavement. Neither source is flawed by this. Each answers a different question, and both are needed: the stations to tell what a person at a particular place breathes, the satellite model to tell how far the problem extends where there are no stations. A policy that rests on one alone will be accurate in one way and blind in another.\n\nThe lesson for a reader is that a pollution headline is a compound claim. It involves a substance, a measure, a benchmark, a period and a method of observation, and it can mislead by confusing any two. The reports cited here supply the figures, and the figures are serious enough, since a spring with nearly every city above the standard is a concern for health, for crops and for the climate, which the CSE statement names without quantifying. But the right response to a figure is to ask what it is a figure of: level or duration, an average or a peak, an Indian limit or a global guideline, a station or a region. A reader who asks these questions will be in a position to tell a real worsening from a more careful measurement, and to see that the first and second are not the same.",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Which of the following best captures the central point of the passage?",
+        "options": [
+          "A) Ozone is a harmless pollutant, because it is not emitted directly and cities can therefore ignore the measurements that exceed the Indian standard.",
+          "B) Ozone levels in Indian cities have clearly risen over the past six years, so the standard of 100 should be replaced by the WHO guideline of 60.",
+          "C) Cities with the highest summer averages are always the cities where the harm to health is greatest, since level is the only measure that matters.",
+          "D) A pollution headline is a compound claim, so readers should ask what a figure measures, against what benchmark, and by what method."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> The final paragraph says a headline involves a substance, a measure, a benchmark, a period and a method, and that readers should ask what it is a figure of.<br><br>• <strong>Why Option A is Wrong:</strong> The passage says the figures are serious, and it names harm to health, crops and climate.<br><br>• <strong>Why Option B is Wrong:</strong> The passage says the summer of 2026 alone cannot show whether the problem is worsening, and it says a standard is a choice, not that one must be replaced.<br><br>• <strong>Why Option C is Wrong:</strong> The passage says neither level nor duration ranking is a correct measure of harm without knowing how harm depends on them.<br><br><strong>💡 Approach:</strong> Central point: choose the option that holds the method the author recommends; absolutes are traps."
+      },
+      {
+        "id": "q2",
+        "question": "According to the figures in the passage, Chandigarh’s summer average of 173 micrograms per cubic metre was roughly how far above the Indian standard?",
+        "options": [
+          "A) About seventy-three per cent above, since the standard is 100",
+          "B) About forty per cent above, since the standard is 120",
+          "C) About sixty per cent above, since the standard is 108",
+          "D) About one hundred and seventy-three per cent above, since the standard is 100"
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> (173 − 100)/100 = 73 per cent.<br><br>• <strong>Why Option B is Wrong:</strong> The standard is 100, not 120; 120 was Jaipur’s average.<br><br>• <strong>Why Option C is Wrong:</strong> The standard is 100, not 108.<br><br>• <strong>Why Option D is Wrong:</strong> 173 is the level, not the excess; the excess over 100 is 73.<br><br><strong>💡 Approach:</strong> Numerical inference: compute the excess over the standard, not the level itself."
+      },
+      {
+        "id": "q3",
+        "question": "The author’s discussion of nitrogen oxides in the third paragraph is intended to:",
+        "options": [
+          "A) prove that Indian cities should cut emissions of nitrogen oxides at once because doing so will always lower ozone in every district",
+          "B) show that reports on ozone are unreliable, since the chemistry that governs it has never been understood by any scientist",
+          "C) illustrate that cleaning one pollutant can worsen another, and that the effect in a given city must be measured and not assumed",
+          "D) argue that vehicles are not an important source of the gases that react to form ozone in the air of Indian cities"
+        ],
+        "answer": 2,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option C is Correct:</strong> The paragraph says a cut in nitrogen oxides can raise local ozone in some conditions and that the effect in a given city would have to be measured.<br><br>• <strong>Why Option A is Wrong:</strong> The passage says the effect can be the opposite in some conditions.<br><br>• <strong>Why Option B is Wrong:</strong> The passage does not say the chemistry is not understood; it explains it as general background.<br><br>• <strong>Why Option D is Wrong:</strong> The passage mentions fresh vehicle emissions of nitrogen oxide and does not deny their importance.<br><br><strong>💡 Approach:</strong> Function: identify what the example is meant to show, namely a counter-intuitive interaction."
+      },
+      {
+        "id": "q4",
+        "question": "Which of the following, if true, would most weaken the author’s caution that one hot spring cannot show whether ozone pollution is worsening?",
+        "options": [
+          "A) Ozone formation depends largely on temperature and sunlight, and the spring of 2026 was warmer than most springs of the previous decade.",
+          "B) Readings from the same stations show ozone rising in each of the last six years, including in years that were cooler than average.",
+          "C) Satellite-assimilated data cover a wide area but are coarser than the readings of ground stations in the same city.",
+          "D) The Indian standard of 100 micrograms is higher than the World Health Organization guideline of 60 micrograms."
+        ],
+        "answer": 1,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option B is Correct:</strong> If ozone rose year after year, including in cooler years, the rise cannot be put down to weather alone, so the caution is less needed.<br><br>• <strong>Why Option A is Wrong:</strong> A warm spring strengthens the caution.<br><br>• <strong>Why Option C is Wrong:</strong> The difference in resolution does not bear on whether a trend exists.<br><br>• <strong>Why Option D is Wrong:</strong> The difference between standards does not bear on the trend.<br><br><strong>💡 Approach:</strong> Weaken: provide evidence that separates the trend from the weather."
+      },
+      {
+        "id": "q5",
+        "question": "The author’s warning about confusing the WHO guideline with the Indian standard is most closely paralleled by which of the following?",
+        "options": [
+          "A) A student who scores 55 per cent is told that she is the best in the class, though two others have scored more.",
+          "B) A student who scores 55 per cent is told that the examination was easy, though most pupils have scored lower.",
+          "C) A student who scores 55 per cent is told that her result is average, though no mean has been calculated.",
+          "D) A student scoring 55 per cent is told she failed, though her board’s pass mark is 40."
+        ],
+        "answer": 3,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option D is Correct:</strong> Failing against a stricter benchmark that is not her own board’s pass mark mirrors judging Indian air by the stricter WHO guideline.<br><br>• <strong>Why Option A is Wrong:</strong> This is a factual error about rank, unrelated to a choice of benchmark.<br><br>• <strong>Why Option B is Wrong:</strong> This is a claim about difficulty, not about two different benchmarks.<br><br>• <strong>Why Option C is Wrong:</strong> This is an unsupported claim about an average, not a benchmark confusion.<br><br><strong>💡 Approach:</strong> Parallel: abstract the skeleton (a result judged against a stricter benchmark that is not the one in force)."
+      },
+      {
+        "id": "q6",
+        "question": "With which of the following would the author most likely agree?",
+        "options": [
+          "A) Ground stations and satellite models answer different questions, so policy should use both.",
+          "B) Satellite-assimilated data are inferior to ground stations, so a policy should be made on the basis of station readings only.",
+          "C) Cities with few monitors should be assumed to have clean air, because the absence of readings shows the absence of ozone.",
+          "D) A city’s rank by summer average is the correct measure of harm, since duration of exposure has no bearing on health."
+        ],
+        "answer": 0,
+        "explanation": "<strong>🧠 Detailed Option Analysis:</strong><br><br>• <strong>Why Option A is Correct:</strong> The sixth paragraph says each source answers a different question and that both are needed.<br><br>• <strong>Why Option B is Wrong:</strong> The author says neither source is flawed.<br><br>• <strong>Why Option C is Wrong:</strong> The author says a city’s average depends on the stations that report, so the absence of data shows nothing.<br><br>• <strong>Why Option D is Wrong:</strong> The author says neither ranking is the correct measure of harm without knowing how harm depends on level and duration.<br><br><strong>💡 Approach:</strong> Agree-with: the sixth paragraph states the position; extremes are traps."
+      }
+    ]
   }
 ]
